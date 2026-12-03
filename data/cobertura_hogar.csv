@@ -1,0 +1,337 @@
+﻿anio,nivel,dominio,indicador,universo,n_universo,n,pct,li95,ls95,cv_pct,estratos_unica_upm,estado
+2020,Nacional,Perú,vaso_leche_hogar,Hogares,34403.000000,17111.000000,12.307565,11.465559,13.149570,3.490492,0,Publicable
+2020,Nacional,Perú,comedor_popular_hogar,Hogares,34403.000000,17119.000000,1.550624,1.247006,1.854241,9.989971,0,Publicable
+2020,area,Rural,vaso_leche_hogar,Hogares,12030.000000,5554.000000,25.424066,23.700497,27.147634,3.458816,0,Publicable
+2020,area,Rural,comedor_popular_hogar,Hogares,12030.000000,5557.000000,4.090508,3.029778,5.151239,13.230363,0,Publicable
+2020,area,Urbana,vaso_leche_hogar,Hogares,22373.000000,11557.000000,8.888425,7.975081,9.801769,5.242680,0,Publicable
+2020,area,Urbana,comedor_popular_hogar,Hogares,22373.000000,11562.000000,0.888460,0.630313,1.146607,14.824275,0,Publicable
+2020,departamento,Amazonas,vaso_leche_hogar,Hogares,1427.000000,611.000000,23.799164,19.170717,28.427612,9.922419,0,Publicable
+2020,departamento,Amazonas,comedor_popular_hogar,Hogares,1427.000000,611.000000,1.228050,0.000000,2.484094,52.183469,0,Precisión limitada
+2020,departamento,Apurímac,vaso_leche_hogar,Hogares,1279.000000,594.000000,26.913316,22.100647,31.725986,9.123527,0,Publicable
+2020,departamento,Apurímac,comedor_popular_hogar,Hogares,1279.000000,595.000000,9.223874,4.571559,13.876189,25.733546,0,Publicable
+2020,departamento,Arequipa,vaso_leche_hogar,Hogares,1166.000000,614.000000,9.201466,6.635798,11.767133,14.226146,0,Publicable
+2020,departamento,Arequipa,comedor_popular_hogar,Hogares,,,,,,,0,Suprimido por tamaño
+2020,departamento,Ayacucho,vaso_leche_hogar,Hogares,1448.000000,661.000000,16.639478,12.761930,20.517026,11.889441,0,Publicable
+2020,departamento,Ayacucho,comedor_popular_hogar,Hogares,1448.000000,661.000000,7.630087,2.771706,12.488468,32.486729,0,Precisión limitada
+2020,departamento,Cajamarca,vaso_leche_hogar,Hogares,1302.000000,589.000000,24.584505,20.121286,29.047724,9.262552,0,Publicable
+2020,departamento,Cajamarca,comedor_popular_hogar,Hogares,1302.000000,591.000000,4.503745,0.965871,8.041618,40.078598,0,Precisión limitada
+2020,departamento,Callao,vaso_leche_hogar,Hogares,1212.000000,705.000000,12.033823,8.551734,15.515912,14.763188,0,Publicable
+2020,departamento,Callao,comedor_popular_hogar,Hogares,1212.000000,705.000000,0.993092,0.179370,1.806815,41.805218,0,Precisión limitada
+2020,departamento,Cusco,vaso_leche_hogar,Hogares,1198.000000,525.000000,12.203271,8.944259,15.462283,13.625537,0,Publicable
+2020,departamento,Cusco,comedor_popular_hogar,Hogares,1198.000000,524.000000,2.474701,0.460632,4.488770,41.523660,0,Precisión limitada
+2020,departamento,Huancavelica,vaso_leche_hogar,Hogares,1335.000000,611.000000,27.482018,22.843685,32.120350,8.611071,0,Publicable
+2020,departamento,Huancavelica,comedor_popular_hogar,Hogares,1335.000000,612.000000,7.847745,4.043580,11.651909,24.731951,0,Publicable
+2020,departamento,Huánuco,vaso_leche_hogar,Hogares,1419.000000,625.000000,22.301722,17.985454,26.617990,9.874472,0,Publicable
+2020,departamento,Huánuco,comedor_popular_hogar,Hogares,1419.000000,625.000000,1.602173,0.293495,2.910851,41.674196,0,Precisión limitada
+2020,departamento,Ica,vaso_leche_hogar,Hogares,1253.000000,570.000000,7.145435,4.531940,9.758930,18.661085,0,Publicable
+2020,departamento,Ica,comedor_popular_hogar,Hogares,1253.000000,570.000000,1.534286,0.000000,3.669490,71.003052,0,Precisión limitada
+2020,departamento,Junín,vaso_leche_hogar,Hogares,1218.000000,595.000000,14.357410,10.771031,17.943788,12.744535,0,Publicable
+2020,departamento,Junín,comedor_popular_hogar,Hogares,,,,,,,0,Suprimido por tamaño
+2020,departamento,La Libertad,vaso_leche_hogar,Hogares,1236.000000,589.000000,9.560237,6.459848,12.660625,16.545939,0,Publicable
+2020,departamento,La Libertad,comedor_popular_hogar,Hogares,1236.000000,590.000000,0.424658,0.000000,0.909219,58.217361,0,Precisión limitada
+2020,departamento,Lambayeque,vaso_leche_hogar,Hogares,1196.000000,663.000000,7.225789,4.737594,9.713984,17.568838,0,Publicable
+2020,departamento,Lambayeque,comedor_popular_hogar,Hogares,1196.000000,663.000000,1.670640,0.697869,2.643410,29.707865,0,Publicable
+2020,departamento,Lima,vaso_leche_hogar,Hogares,4104.000000,2279.000000,8.899117,7.183464,10.614771,9.836182,0,Publicable
+2020,departamento,Lima,comedor_popular_hogar,Hogares,4104.000000,2280.000000,0.888657,0.421583,1.355731,26.816101,0,Publicable
+2020,departamento,Loreto,vaso_leche_hogar,Hogares,1260.000000,703.000000,21.118715,16.377483,25.859947,11.454276,0,Publicable
+2020,departamento,Loreto,comedor_popular_hogar,Hogares,,,,,,,0,Suprimido por tamaño
+2020,departamento,Madre de Dios,vaso_leche_hogar,Hogares,1173.000000,536.000000,9.335049,5.053886,13.616211,23.398557,0,Publicable
+2020,departamento,Madre de Dios,comedor_popular_hogar,Hogares,,,,,,,0,Suprimido por tamaño
+2020,departamento,Moquegua,vaso_leche_hogar,Hogares,1199.000000,562.000000,5.565280,3.190853,7.939707,21.767860,0,Publicable
+2020,departamento,Moquegua,comedor_popular_hogar,Hogares,,,,,,,0,Suprimido por tamaño
+2020,departamento,Pasco,vaso_leche_hogar,Hogares,1206.000000,554.000000,31.062757,25.800084,36.325430,8.643911,0,Publicable
+2020,departamento,Pasco,comedor_popular_hogar,Hogares,1206.000000,556.000000,3.747843,1.083481,6.412206,36.270688,0,Precisión limitada
+2020,departamento,Piura,vaso_leche_hogar,Hogares,1289.000000,728.000000,12.546375,9.704514,15.388236,11.556559,0,Publicable
+2020,departamento,Piura,comedor_popular_hogar,Hogares,1289.000000,728.000000,2.029007,0.764573,3.293442,31.794833,0,Precisión limitada
+2020,departamento,Puno,vaso_leche_hogar,Hogares,1280.000000,597.000000,16.084861,12.886771,19.282952,10.144190,0,Publicable
+2020,departamento,Puno,comedor_popular_hogar,Hogares,1280.000000,597.000000,1.708318,0.303271,3.113364,41.962940,0,Precisión limitada
+2020,departamento,San Martín,vaso_leche_hogar,Hogares,1305.000000,725.000000,19.197220,15.478420,22.916020,9.883446,0,Publicable
+2020,departamento,San Martín,comedor_popular_hogar,Hogares,1305.000000,725.000000,1.366876,0.269389,2.464363,40.965112,0,Precisión limitada
+2020,departamento,Tacna,vaso_leche_hogar,Hogares,1186.000000,556.000000,4.930176,2.714605,7.145746,22.928051,0,Publicable
+2020,departamento,Tacna,comedor_popular_hogar,Hogares,1186.000000,556.000000,1.163735,0.000000,2.999863,80.499366,0,Precisión limitada
+2020,departamento,Tumbes,vaso_leche_hogar,Hogares,1220.000000,676.000000,8.143650,5.635970,10.651329,15.710747,0,Publicable
+2020,departamento,Tumbes,comedor_popular_hogar,Hogares,1220.000000,675.000000,6.792558,3.887082,9.698033,21.823670,0,Publicable
+2020,departamento,Ucayali,vaso_leche_hogar,Hogares,1236.000000,666.000000,11.693458,8.377673,15.009242,14.467293,0,Publicable
+2020,departamento,Ucayali,comedor_popular_hogar,Hogares,,,,,,,0,Suprimido por tamaño
+2020,departamento,Áncash,vaso_leche_hogar,Hogares,1256.000000,577.000000,10.985979,7.875319,14.096639,14.446336,0,Publicable
+2020,departamento,Áncash,comedor_popular_hogar,Hogares,1256.000000,577.000000,1.556141,0.327970,2.784312,40.267408,0,Precisión limitada
+2021,Nacional,Perú,vaso_leche_hogar,Hogares,34115.000000,31673.000000,11.936046,11.332806,12.539285,2.578537,17,Precisión limitada
+2021,Nacional,Perú,comedor_popular_hogar,Hogares,34115.000000,31677.000000,1.949140,1.634595,2.263686,8.233501,17,Precisión limitada
+2021,area,Rural,vaso_leche_hogar,Hogares,11818.000000,10981.000000,24.707946,23.487358,25.928534,2.520440,17,Precisión limitada
+2021,area,Rural,comedor_popular_hogar,Hogares,11818.000000,10982.000000,4.477962,3.546782,5.409142,10.609559,17,Precisión limitada
+2021,area,Urbana,vaso_leche_hogar,Hogares,22297.000000,20692.000000,8.341186,7.647060,9.035312,4.245750,17,Precisión limitada
+2021,area,Urbana,comedor_popular_hogar,Hogares,22297.000000,20695.000000,1.237212,0.931220,1.543203,12.618529,17,Precisión limitada
+2021,departamento,Amazonas,vaso_leche_hogar,Hogares,1387.000000,1340.000000,20.205029,18.211750,22.198309,5.033297,17,Precisión limitada
+2021,departamento,Amazonas,comedor_popular_hogar,Hogares,1387.000000,1339.000000,1.977144,0.928872,3.025416,27.050774,17,Precisión limitada
+2021,departamento,Apurímac,vaso_leche_hogar,Hogares,1245.000000,1019.000000,22.176872,19.084363,25.269381,7.114667,17,Precisión limitada
+2021,departamento,Apurímac,comedor_popular_hogar,Hogares,1245.000000,1019.000000,6.149560,3.384798,8.914321,22.938107,17,Precisión limitada
+2021,departamento,Arequipa,vaso_leche_hogar,Hogares,1160.000000,1092.000000,9.303232,7.136846,11.469617,11.880804,17,Precisión limitada
+2021,departamento,Arequipa,comedor_popular_hogar,Hogares,1160.000000,1092.000000,0.309879,0.000000,0.705046,65.062851,17,Precisión limitada
+2021,departamento,Ayacucho,vaso_leche_hogar,Hogares,1419.000000,1382.000000,18.454543,16.183348,20.725737,6.279065,17,Precisión limitada
+2021,departamento,Ayacucho,comedor_popular_hogar,Hogares,1419.000000,1383.000000,5.827898,3.670899,7.984897,18.883474,17,Precisión limitada
+2021,departamento,Cajamarca,vaso_leche_hogar,Hogares,1258.000000,1257.000000,23.745302,21.071692,26.418913,5.744661,17,Precisión limitada
+2021,departamento,Cajamarca,comedor_popular_hogar,Hogares,1258.000000,1258.000000,4.670222,1.881325,7.459119,30.467643,17,Precisión limitada
+2021,departamento,Callao,vaso_leche_hogar,Hogares,1241.000000,1078.000000,9.274032,7.085606,11.462458,12.039465,17,Precisión limitada
+2021,departamento,Callao,comedor_popular_hogar,Hogares,1241.000000,1079.000000,2.177880,1.086379,3.269381,25.570195,17,Precisión limitada
+2021,departamento,Cusco,vaso_leche_hogar,Hogares,1193.000000,1183.000000,10.008740,8.301954,11.715525,8.700486,17,Precisión limitada
+2021,departamento,Cusco,comedor_popular_hogar,Hogares,1193.000000,1183.000000,2.872100,0.934398,4.809802,34.421629,17,Precisión limitada
+2021,departamento,Huancavelica,vaso_leche_hogar,Hogares,1307.000000,1123.000000,25.640969,22.732348,28.549590,5.787575,17,Precisión limitada
+2021,departamento,Huancavelica,comedor_popular_hogar,Hogares,1307.000000,1123.000000,11.244375,7.624201,14.864549,16.426236,17,Precisión limitada
+2021,departamento,Huánuco,vaso_leche_hogar,Hogares,1368.000000,1134.000000,19.990459,17.135244,22.845675,7.287189,17,Precisión limitada
+2021,departamento,Huánuco,comedor_popular_hogar,Hogares,1368.000000,1134.000000,0.901479,0.108658,1.694300,44.870790,17,Precisión limitada
+2021,departamento,Ica,vaso_leche_hogar,Hogares,1219.000000,1042.000000,7.440036,5.661942,9.218130,12.193369,17,Precisión limitada
+2021,departamento,Ica,comedor_popular_hogar,Hogares,1219.000000,1042.000000,0.864204,0.114930,1.613477,44.235228,17,Precisión limitada
+2021,departamento,Junín,vaso_leche_hogar,Hogares,1197.000000,1015.000000,11.909254,9.315657,14.502850,11.111219,17,Precisión limitada
+2021,departamento,Junín,comedor_popular_hogar,Hogares,1197.000000,1016.000000,0.531136,0.000000,1.070825,51.842078,17,Precisión limitada
+2021,departamento,La Libertad,vaso_leche_hogar,Hogares,1212.000000,1212.000000,10.262141,8.570493,11.953790,8.410390,17,Precisión limitada
+2021,departamento,La Libertad,comedor_popular_hogar,Hogares,1212.000000,1212.000000,1.703256,0.524569,2.881943,35.307145,17,Precisión limitada
+2021,departamento,Lambayeque,vaso_leche_hogar,Hogares,1229.000000,1229.000000,8.820532,6.762287,10.878778,11.905466,17,Precisión limitada
+2021,departamento,Lambayeque,comedor_popular_hogar,Hogares,1229.000000,1228.000000,2.991659,1.554985,4.428332,24.501347,17,Precisión limitada
+2021,departamento,Lima,vaso_leche_hogar,Hogares,4300.000000,3813.000000,9.389631,7.899079,10.880184,8.099210,17,Precisión limitada
+2021,departamento,Lima,comedor_popular_hogar,Hogares,4300.000000,3815.000000,1.569665,0.903973,2.235357,21.637648,17,Precisión limitada
+2021,departamento,Loreto,vaso_leche_hogar,Hogares,1217.000000,1113.000000,16.745713,13.648720,19.842705,9.435838,17,Precisión limitada
+2021,departamento,Loreto,comedor_popular_hogar,Hogares,,,,,,,17,Suprimido por tamaño
+2021,departamento,Madre de Dios,vaso_leche_hogar,Hogares,1191.000000,1189.000000,7.488373,5.811842,9.164904,11.422678,17,Precisión limitada
+2021,departamento,Madre de Dios,comedor_popular_hogar,Hogares,1191.000000,1190.000000,0.355011,0.020300,0.689721,48.102938,17,Precisión limitada
+2021,departamento,Moquegua,vaso_leche_hogar,Hogares,1213.000000,1144.000000,6.021106,4.519464,7.522748,12.724307,17,Precisión limitada
+2021,departamento,Moquegua,comedor_popular_hogar,Hogares,1213.000000,1144.000000,0.926456,0.163924,1.688987,41.993043,17,Precisión limitada
+2021,departamento,Pasco,vaso_leche_hogar,Hogares,1143.000000,965.000000,22.323620,18.337776,26.309465,9.109607,17,Precisión limitada
+2021,departamento,Pasco,comedor_popular_hogar,Hogares,1143.000000,966.000000,2.859160,1.107779,4.610540,31.252590,17,Precisión limitada
+2021,departamento,Piura,vaso_leche_hogar,Hogares,1247.000000,1247.000000,14.263017,11.789910,16.736125,8.846582,17,Precisión limitada
+2021,departamento,Piura,comedor_popular_hogar,Hogares,1247.000000,1246.000000,2.293847,1.106304,3.481389,26.413664,17,Precisión limitada
+2021,departamento,Puno,vaso_leche_hogar,Hogares,1235.000000,1145.000000,12.886603,10.456055,15.317152,9.622983,17,Precisión limitada
+2021,departamento,Puno,comedor_popular_hogar,Hogares,1235.000000,1145.000000,0.629721,0.000000,1.350022,58.359300,17,Precisión limitada
+2021,departamento,San Martín,vaso_leche_hogar,Hogares,1232.000000,1232.000000,13.679039,11.438805,15.919274,8.355681,17,Precisión limitada
+2021,departamento,San Martín,comedor_popular_hogar,Hogares,,,,,,,17,Suprimido por tamaño
+2021,departamento,Tacna,vaso_leche_hogar,Hogares,1220.000000,1129.000000,6.029248,4.431901,7.626595,13.516992,17,Precisión limitada
+2021,departamento,Tacna,comedor_popular_hogar,Hogares,1220.000000,1129.000000,1.090744,0.276871,1.904618,38.069565,17,Precisión limitada
+2021,departamento,Tumbes,vaso_leche_hogar,Hogares,1231.000000,1231.000000,8.049361,6.367305,9.731417,10.661617,17,Precisión limitada
+2021,departamento,Tumbes,comedor_popular_hogar,Hogares,1231.000000,1231.000000,4.240944,2.495242,5.986645,21.001553,17,Precisión limitada
+2021,departamento,Ucayali,vaso_leche_hogar,Hogares,1240.000000,1240.000000,9.234507,7.322704,11.146310,10.562660,17,Precisión limitada
+2021,departamento,Ucayali,comedor_popular_hogar,Hogares,1240.000000,1240.000000,0.395343,0.000000,0.847355,58.333633,17,Precisión limitada
+2021,departamento,Áncash,vaso_leche_hogar,Hogares,1211.000000,1119.000000,10.114299,8.204848,12.023751,9.632007,17,Precisión limitada
+2021,departamento,Áncash,comedor_popular_hogar,Hogares,1211.000000,1119.000000,2.657268,1.146692,4.167843,29.003552,17,Precisión limitada
+2022,Nacional,Perú,vaso_leche_hogar,Hogares,34301.000000,34281.000000,11.526039,10.983317,12.068760,2.402376,17,Precisión limitada
+2022,Nacional,Perú,comedor_popular_hogar,Hogares,34301.000000,34292.000000,2.090204,1.796521,2.383886,7.168582,17,Precisión limitada
+2022,area,Rural,vaso_leche_hogar,Hogares,11794.000000,11788.000000,22.958299,21.834955,24.081643,2.496417,17,Precisión limitada
+2022,area,Rural,comedor_popular_hogar,Hogares,11794.000000,11792.000000,5.097306,4.267625,5.926987,8.304516,17,Precisión limitada
+2022,area,Urbana,vaso_leche_hogar,Hogares,22507.000000,22493.000000,8.422527,7.798605,9.046450,3.779481,17,Precisión limitada
+2022,area,Urbana,comedor_popular_hogar,Hogares,22507.000000,22500.000000,1.273479,0.975580,1.571379,11.934981,17,Precisión limitada
+2022,departamento,Amazonas,vaso_leche_hogar,Hogares,1393.000000,1393.000000,19.377378,16.897472,21.857285,6.529564,17,Precisión limitada
+2022,departamento,Amazonas,comedor_popular_hogar,Hogares,1393.000000,1393.000000,2.314134,1.158816,3.469452,25.471642,17,Precisión limitada
+2022,departamento,Apurímac,vaso_leche_hogar,Hogares,1229.000000,1229.000000,20.202365,17.408786,22.995945,7.055093,17,Precisión limitada
+2022,departamento,Apurímac,comedor_popular_hogar,Hogares,1229.000000,1229.000000,9.275438,6.587761,11.963115,14.783818,17,Precisión limitada
+2022,departamento,Arequipa,vaso_leche_hogar,Hogares,1239.000000,1236.000000,8.595488,6.813054,10.377922,10.580030,17,Precisión limitada
+2022,departamento,Arequipa,comedor_popular_hogar,Hogares,1239.000000,1238.000000,1.326448,0.398277,2.254619,35.701115,17,Precisión limitada
+2022,departamento,Ayacucho,vaso_leche_hogar,Hogares,1433.000000,1432.000000,21.523660,18.870801,24.176519,6.288426,17,Precisión limitada
+2022,departamento,Ayacucho,comedor_popular_hogar,Hogares,1433.000000,1433.000000,11.014664,7.600760,14.428568,15.813354,17,Precisión limitada
+2022,departamento,Cajamarca,vaso_leche_hogar,Hogares,1279.000000,1277.000000,19.366099,17.169292,21.562905,5.787534,17,Precisión limitada
+2022,departamento,Cajamarca,comedor_popular_hogar,Hogares,1279.000000,1279.000000,5.444726,2.857999,8.031453,24.239209,17,Precisión limitada
+2022,departamento,Callao,vaso_leche_hogar,Hogares,1247.000000,1246.000000,10.139626,7.885901,12.393351,11.340257,17,Precisión limitada
+2022,departamento,Callao,comedor_popular_hogar,Hogares,1247.000000,1246.000000,1.651958,0.621699,2.682217,31.819344,17,Precisión limitada
+2022,departamento,Cusco,vaso_leche_hogar,Hogares,1154.000000,1153.000000,11.553834,9.486769,13.620899,9.127922,17,Precisión limitada
+2022,departamento,Cusco,comedor_popular_hogar,Hogares,1154.000000,1153.000000,1.090130,0.253910,1.926350,39.136876,17,Precisión limitada
+2022,departamento,Huancavelica,vaso_leche_hogar,Hogares,1297.000000,1297.000000,23.602046,20.996746,26.207346,5.631862,17,Precisión limitada
+2022,departamento,Huancavelica,comedor_popular_hogar,Hogares,1297.000000,1297.000000,14.127119,10.193816,18.060421,14.205211,17,Precisión limitada
+2022,departamento,Huánuco,vaso_leche_hogar,Hogares,1365.000000,1363.000000,19.401836,16.963915,21.839757,6.410926,17,Precisión limitada
+2022,departamento,Huánuco,comedor_popular_hogar,Hogares,1365.000000,1365.000000,0.512333,0.000000,1.027922,51.344677,17,Precisión limitada
+2022,departamento,Ica,vaso_leche_hogar,Hogares,1215.000000,1215.000000,7.883021,5.968092,9.797951,12.393786,17,Precisión limitada
+2022,departamento,Ica,comedor_popular_hogar,Hogares,1215.000000,1215.000000,0.999251,0.216389,1.782112,39.971848,17,Precisión limitada
+2022,departamento,Junín,vaso_leche_hogar,Hogares,1206.000000,1206.000000,10.876735,8.887699,12.865771,9.330138,17,Precisión limitada
+2022,departamento,Junín,comedor_popular_hogar,Hogares,1206.000000,1205.000000,0.427307,0.000000,0.880598,54.122976,17,Precisión limitada
+2022,departamento,La Libertad,vaso_leche_hogar,Hogares,1195.000000,1195.000000,9.253593,7.342687,11.164499,10.535930,17,Precisión limitada
+2022,departamento,La Libertad,comedor_popular_hogar,Hogares,1195.000000,1195.000000,2.062562,0.854730,3.270393,29.877433,17,Precisión limitada
+2022,departamento,Lambayeque,vaso_leche_hogar,Hogares,1257.000000,1257.000000,7.600021,5.543208,9.656834,13.807780,17,Precisión limitada
+2022,departamento,Lambayeque,comedor_popular_hogar,Hogares,1257.000000,1257.000000,2.393396,0.973290,3.813502,30.272633,17,Precisión limitada
+2022,departamento,Lima,vaso_leche_hogar,Hogares,4339.000000,4336.000000,9.183779,7.882820,10.484739,7.227469,17,Precisión limitada
+2022,departamento,Lima,comedor_popular_hogar,Hogares,4339.000000,4337.000000,1.477093,0.911875,2.042311,19.523245,17,Precisión limitada
+2022,departamento,Loreto,vaso_leche_hogar,Hogares,1258.000000,1256.000000,20.663423,17.560874,23.765972,7.660557,17,Precisión limitada
+2022,departamento,Loreto,comedor_popular_hogar,Hogares,,,,,,,17,Suprimido por tamaño
+2022,departamento,Madre de Dios,vaso_leche_hogar,Hogares,1163.000000,1160.000000,5.988380,4.364218,7.612541,13.837700,17,Precisión limitada
+2022,departamento,Madre de Dios,comedor_popular_hogar,Hogares,1163.000000,1161.000000,0.420539,0.000000,0.973744,67.115658,17,Precisión limitada
+2022,departamento,Moquegua,vaso_leche_hogar,Hogares,1176.000000,1175.000000,5.911162,4.597519,7.224805,11.338310,17,Precisión limitada
+2022,departamento,Moquegua,comedor_popular_hogar,Hogares,1176.000000,1176.000000,2.066555,0.668941,3.464170,34.505180,17,Precisión limitada
+2022,departamento,Pasco,vaso_leche_hogar,Hogares,1177.000000,1177.000000,23.878755,20.820287,26.937222,6.534857,17,Precisión limitada
+2022,departamento,Pasco,comedor_popular_hogar,Hogares,1177.000000,1177.000000,2.108896,1.104568,3.113225,24.297666,17,Precisión limitada
+2022,departamento,Piura,vaso_leche_hogar,Hogares,1273.000000,1273.000000,12.802771,10.902514,14.703028,7.572727,17,Precisión limitada
+2022,departamento,Piura,comedor_popular_hogar,Hogares,1273.000000,1273.000000,3.164916,1.430048,4.899783,27.967140,17,Precisión limitada
+2022,departamento,Puno,vaso_leche_hogar,Hogares,1213.000000,1212.000000,14.064280,12.078490,16.050070,7.203770,17,Precisión limitada
+2022,departamento,Puno,comedor_popular_hogar,Hogares,1213.000000,1213.000000,0.444326,0.045747,0.842904,45.767391,17,Precisión limitada
+2022,departamento,San Martín,vaso_leche_hogar,Hogares,1241.000000,1241.000000,11.177138,9.235402,13.118873,8.863461,17,Precisión limitada
+2022,departamento,San Martín,comedor_popular_hogar,Hogares,,,,,,,17,Suprimido por tamaño
+2022,departamento,Tacna,vaso_leche_hogar,Hogares,1229.000000,1229.000000,5.322312,4.086354,6.558270,11.848065,17,Precisión limitada
+2022,departamento,Tacna,comedor_popular_hogar,Hogares,1229.000000,1229.000000,0.692904,0.023671,1.362138,49.277456,17,Precisión limitada
+2022,departamento,Tumbes,vaso_leche_hogar,Hogares,1230.000000,1230.000000,6.022868,4.553995,7.491741,12.442990,17,Precisión limitada
+2022,departamento,Tumbes,comedor_popular_hogar,Hogares,1230.000000,1230.000000,4.844317,3.052196,6.636438,18.874640,17,Precisión limitada
+2022,departamento,Ucayali,vaso_leche_hogar,Hogares,1248.000000,1248.000000,8.538803,6.599959,10.477647,11.584835,17,Precisión limitada
+2022,departamento,Ucayali,comedor_popular_hogar,Hogares,1248.000000,1248.000000,0.254597,0.026367,0.482827,45.736577,17,Precisión limitada
+2022,departamento,Áncash,vaso_leche_hogar,Hogares,1245.000000,1245.000000,11.124963,9.190177,13.059749,8.873161,17,Precisión limitada
+2022,departamento,Áncash,comedor_popular_hogar,Hogares,1245.000000,1245.000000,2.024910,0.861392,3.188429,29.316456,17,Precisión limitada
+2023,Nacional,Perú,vaso_leche_hogar,Hogares,34536.000000,34523.000000,11.074982,10.541945,11.608018,2.455601,17,Precisión limitada
+2023,Nacional,Perú,comedor_popular_hogar,Hogares,34536.000000,34531.000000,2.385014,2.050269,2.719758,7.160881,17,Precisión limitada
+2023,area,Rural,vaso_leche_hogar,Hogares,11964.000000,11961.000000,21.800683,20.743216,22.858150,2.474803,17,Precisión limitada
+2023,area,Rural,comedor_popular_hogar,Hogares,11964.000000,11963.000000,5.509352,4.529924,6.488779,9.070176,17,Precisión limitada
+2023,area,Urbana,vaso_leche_hogar,Hogares,22572.000000,22562.000000,8.136047,7.523644,8.748450,3.840326,17,Precisión limitada
+2023,area,Urbana,comedor_popular_hogar,Hogares,22572.000000,22568.000000,1.529056,1.199098,1.859015,11.009813,17,Precisión limitada
+2023,departamento,Amazonas,vaso_leche_hogar,Hogares,1393.000000,1393.000000,18.028659,15.957820,20.099498,5.860394,17,Precisión limitada
+2023,departamento,Amazonas,comedor_popular_hogar,Hogares,1393.000000,1393.000000,2.682541,1.345803,4.019278,25.424000,17,Precisión limitada
+2023,departamento,Apurímac,vaso_leche_hogar,Hogares,1266.000000,1266.000000,21.251774,18.382913,24.120634,6.887446,17,Precisión limitada
+2023,departamento,Apurímac,comedor_popular_hogar,Hogares,1266.000000,1266.000000,8.437862,5.936830,10.938894,15.122748,17,Precisión limitada
+2023,departamento,Arequipa,vaso_leche_hogar,Hogares,1249.000000,1248.000000,7.819186,6.196731,9.441640,10.586561,17,Precisión limitada
+2023,departamento,Arequipa,comedor_popular_hogar,Hogares,1249.000000,1248.000000,0.839996,0.233145,1.446846,36.859420,17,Precisión limitada
+2023,departamento,Ayacucho,vaso_leche_hogar,Hogares,1454.000000,1453.000000,19.215954,16.673991,21.757916,6.749182,17,Precisión limitada
+2023,departamento,Ayacucho,comedor_popular_hogar,Hogares,1454.000000,1454.000000,7.938798,5.607003,10.270593,14.985788,17,Precisión limitada
+2023,departamento,Cajamarca,vaso_leche_hogar,Hogares,1247.000000,1247.000000,19.657406,17.373752,21.941059,5.927178,17,Precisión limitada
+2023,departamento,Cajamarca,comedor_popular_hogar,Hogares,1247.000000,1246.000000,6.840339,3.931181,9.749496,21.698693,17,Precisión limitada
+2023,departamento,Callao,vaso_leche_hogar,Hogares,1227.000000,1227.000000,9.264701,6.887929,11.641474,13.088806,17,Precisión limitada
+2023,departamento,Callao,comedor_popular_hogar,Hogares,1227.000000,1227.000000,2.206146,1.050992,3.361300,26.714657,17,Precisión limitada
+2023,departamento,Cusco,vaso_leche_hogar,Hogares,1181.000000,1180.000000,10.790599,8.675201,12.905997,10.002082,17,Precisión limitada
+2023,departamento,Cusco,comedor_popular_hogar,Hogares,1181.000000,1181.000000,2.714991,1.174982,4.255001,28.940023,17,Precisión limitada
+2023,departamento,Huancavelica,vaso_leche_hogar,Hogares,1326.000000,1326.000000,23.238264,20.802865,25.673663,5.347002,17,Precisión limitada
+2023,departamento,Huancavelica,comedor_popular_hogar,Hogares,1326.000000,1326.000000,15.812724,11.516013,20.109436,13.863518,17,Precisión limitada
+2023,departamento,Huánuco,vaso_leche_hogar,Hogares,1422.000000,1421.000000,20.234523,17.952490,22.516556,5.754040,17,Precisión limitada
+2023,departamento,Huánuco,comedor_popular_hogar,Hogares,1422.000000,1422.000000,1.487488,0.314383,2.660592,40.237160,17,Precisión limitada
+2023,departamento,Ica,vaso_leche_hogar,Hogares,1239.000000,1238.000000,6.786630,5.236926,8.336333,11.650334,17,Precisión limitada
+2023,departamento,Ica,comedor_popular_hogar,Hogares,1239.000000,1239.000000,0.899995,0.231579,1.568411,37.892258,17,Precisión limitada
+2023,departamento,Junín,vaso_leche_hogar,Hogares,1213.000000,1213.000000,9.762462,8.072673,11.452251,8.831143,17,Precisión limitada
+2023,departamento,Junín,comedor_popular_hogar,Hogares,1213.000000,1213.000000,0.956428,0.132490,1.780366,43.952767,17,Precisión limitada
+2023,departamento,La Libertad,vaso_leche_hogar,Hogares,1272.000000,1272.000000,10.450307,8.443242,12.457371,9.798877,17,Precisión limitada
+2023,departamento,La Libertad,comedor_popular_hogar,Hogares,1272.000000,1272.000000,1.336335,0.622551,2.050120,27.251830,17,Precisión limitada
+2023,departamento,Lambayeque,vaso_leche_hogar,Hogares,1270.000000,1270.000000,7.676833,5.857875,9.495791,12.088839,17,Precisión limitada
+2023,departamento,Lambayeque,comedor_popular_hogar,Hogares,1270.000000,1270.000000,2.218533,0.753282,3.683783,33.696903,17,Precisión limitada
+2023,departamento,Lima,vaso_leche_hogar,Hogares,4235.000000,4231.000000,8.421532,7.192634,9.650431,7.445070,17,Precisión limitada
+2023,departamento,Lima,comedor_popular_hogar,Hogares,4235.000000,4234.000000,1.865390,1.176110,2.554670,18.852550,17,Precisión limitada
+2023,departamento,Loreto,vaso_leche_hogar,Hogares,1243.000000,1243.000000,17.350312,14.264985,20.435640,9.072729,17,Precisión limitada
+2023,departamento,Loreto,comedor_popular_hogar,Hogares,1243.000000,1243.000000,0.477085,0.000000,1.043437,60.566747,17,Precisión limitada
+2023,departamento,Madre de Dios,vaso_leche_hogar,Hogares,1193.000000,1192.000000,4.552117,3.158359,5.945875,15.621326,17,Precisión limitada
+2023,departamento,Madre de Dios,comedor_popular_hogar,Hogares,1193.000000,1192.000000,0.302667,0.000000,0.686837,64.759190,17,Precisión limitada
+2023,departamento,Moquegua,vaso_leche_hogar,Hogares,1209.000000,1209.000000,5.757548,4.368413,7.146684,12.309801,17,Precisión limitada
+2023,departamento,Moquegua,comedor_popular_hogar,Hogares,1209.000000,1209.000000,1.312919,0.406872,2.218965,35.209256,17,Precisión limitada
+2023,departamento,Pasco,vaso_leche_hogar,Hogares,1189.000000,1189.000000,23.373426,20.127151,26.619701,7.086093,17,Precisión limitada
+2023,departamento,Pasco,comedor_popular_hogar,Hogares,1189.000000,1189.000000,2.474795,1.065703,3.883888,29.049862,17,Precisión limitada
+2023,departamento,Piura,vaso_leche_hogar,Hogares,1297.000000,1296.000000,13.172411,10.695258,15.649564,9.594702,17,Precisión limitada
+2023,departamento,Piura,comedor_popular_hogar,Hogares,1297.000000,1297.000000,3.930668,1.870015,5.991322,26.747452,17,Precisión limitada
+2023,departamento,Puno,vaso_leche_hogar,Hogares,1217.000000,1217.000000,12.930222,10.938668,14.921776,7.858326,17,Precisión limitada
+2023,departamento,Puno,comedor_popular_hogar,Hogares,1217.000000,1217.000000,0.428389,0.000000,0.913642,57.792915,17,Precisión limitada
+2023,departamento,San Martín,vaso_leche_hogar,Hogares,1269.000000,1268.000000,11.499809,9.655450,13.344169,8.182741,17,Precisión limitada
+2023,departamento,San Martín,comedor_popular_hogar,Hogares,1269.000000,1269.000000,0.331285,0.000000,0.753469,65.019556,17,Precisión limitada
+2023,departamento,Tacna,vaso_leche_hogar,Hogares,1206.000000,1206.000000,5.902764,4.459895,7.345633,12.471402,17,Precisión limitada
+2023,departamento,Tacna,comedor_popular_hogar,Hogares,1206.000000,1206.000000,1.357071,0.426126,2.288016,34.999795,17,Precisión limitada
+2023,departamento,Tumbes,vaso_leche_hogar,Hogares,1230.000000,1229.000000,5.983792,4.273012,7.694572,14.586849,17,Precisión limitada
+2023,departamento,Tumbes,comedor_popular_hogar,Hogares,1230.000000,1229.000000,4.175655,2.709355,5.641955,17.916047,17,Precisión limitada
+2023,departamento,Ucayali,vaso_leche_hogar,Hogares,1242.000000,1242.000000,8.225328,5.904142,10.546514,14.397949,17,Precisión limitada
+2023,departamento,Ucayali,comedor_popular_hogar,Hogares,1242.000000,1242.000000,0.685925,0.000000,1.384854,51.987685,17,Precisión limitada
+2023,departamento,Áncash,vaso_leche_hogar,Hogares,1247.000000,1247.000000,12.193222,10.368159,14.018286,7.636659,17,Precisión limitada
+2023,departamento,Áncash,comedor_popular_hogar,Hogares,1247.000000,1247.000000,2.775680,1.296732,4.254629,27.184880,17,Precisión limitada
+2024,Nacional,Perú,vaso_leche_hogar,Hogares,34018.000000,34011.000000,11.783029,11.173867,12.392192,2.637668,17,Precisión limitada
+2024,Nacional,Perú,comedor_popular_hogar,Hogares,34018.000000,34014.000000,2.558592,2.188358,2.928826,7.382772,17,Precisión limitada
+2024,area,Rural,vaso_leche_hogar,Hogares,11919.000000,11918.000000,24.102585,22.977820,25.227349,2.380904,17,Precisión limitada
+2024,area,Rural,comedor_popular_hogar,Hogares,11919.000000,11916.000000,6.106421,5.130409,7.082433,8.154783,17,Precisión limitada
+2024,area,Urbana,vaso_leche_hogar,Hogares,22099.000000,22093.000000,8.479088,7.767723,9.190453,4.280428,17,Precisión limitada
+2024,area,Urbana,comedor_popular_hogar,Hogares,22099.000000,22098.000000,1.607433,1.217424,1.997442,12.379006,17,Precisión limitada
+2024,departamento,Amazonas,vaso_leche_hogar,Hogares,1409.000000,1409.000000,21.647550,19.172241,24.122858,5.833974,17,Precisión limitada
+2024,departamento,Amazonas,comedor_popular_hogar,Hogares,1409.000000,1409.000000,2.788112,1.482725,4.093499,23.887632,17,Precisión limitada
+2024,departamento,Apurímac,vaso_leche_hogar,Hogares,1246.000000,1246.000000,22.003987,18.936059,25.071915,7.113572,17,Precisión limitada
+2024,departamento,Apurímac,comedor_popular_hogar,Hogares,1246.000000,1245.000000,8.085651,5.537694,10.633609,16.077597,17,Precisión limitada
+2024,departamento,Arequipa,vaso_leche_hogar,Hogares,1198.000000,1197.000000,7.270156,5.721222,8.819091,10.870091,17,Precisión limitada
+2024,departamento,Arequipa,comedor_popular_hogar,Hogares,1198.000000,1198.000000,0.876220,0.063846,1.688594,47.302783,17,Precisión limitada
+2024,departamento,Ayacucho,vaso_leche_hogar,Hogares,1450.000000,1450.000000,18.292700,15.948768,20.636633,6.537493,17,Precisión limitada
+2024,departamento,Ayacucho,comedor_popular_hogar,Hogares,1450.000000,1450.000000,10.813096,7.688594,13.937598,14.742619,17,Precisión limitada
+2024,departamento,Cajamarca,vaso_leche_hogar,Hogares,1254.000000,1254.000000,19.930530,17.296756,22.564304,6.742229,17,Precisión limitada
+2024,departamento,Cajamarca,comedor_popular_hogar,Hogares,1254.000000,1254.000000,3.608715,1.800966,5.416464,25.558160,17,Precisión limitada
+2024,departamento,Callao,vaso_leche_hogar,Hogares,1189.000000,1188.000000,6.789056,4.912776,8.665337,14.100426,17,Precisión limitada
+2024,departamento,Callao,comedor_popular_hogar,Hogares,1189.000000,1189.000000,2.243862,0.812822,3.674902,32.538659,17,Precisión limitada
+2024,departamento,Cusco,vaso_leche_hogar,Hogares,1199.000000,1199.000000,12.088566,9.653665,14.523466,10.276624,17,Precisión limitada
+2024,departamento,Cusco,comedor_popular_hogar,Hogares,1199.000000,1199.000000,3.434749,1.622555,5.246943,26.918674,17,Precisión limitada
+2024,departamento,Huancavelica,vaso_leche_hogar,Hogares,1321.000000,1321.000000,22.554906,19.952505,25.157306,5.886770,17,Precisión limitada
+2024,departamento,Huancavelica,comedor_popular_hogar,Hogares,1321.000000,1320.000000,15.812432,11.730478,19.894386,13.170836,17,Precisión limitada
+2024,departamento,Huánuco,vaso_leche_hogar,Hogares,1385.000000,1385.000000,18.756622,16.229667,21.283577,6.873641,17,Precisión limitada
+2024,departamento,Huánuco,comedor_popular_hogar,Hogares,1385.000000,1385.000000,1.357992,0.368047,2.347937,37.192698,17,Precisión limitada
+2024,departamento,Ica,vaso_leche_hogar,Hogares,1254.000000,1254.000000,7.772353,5.836982,9.707724,12.704444,17,Precisión limitada
+2024,departamento,Ica,comedor_popular_hogar,Hogares,1254.000000,1254.000000,0.780948,0.076010,1.485886,46.054557,17,Precisión limitada
+2024,departamento,Junín,vaso_leche_hogar,Hogares,1227.000000,1227.000000,11.108344,9.097724,13.118965,9.234741,17,Precisión limitada
+2024,departamento,Junín,comedor_popular_hogar,Hogares,1227.000000,1225.000000,1.468426,0.660764,2.276088,28.062187,17,Precisión limitada
+2024,departamento,La Libertad,vaso_leche_hogar,Hogares,1238.000000,1237.000000,11.214699,9.236241,13.193158,9.000843,17,Precisión limitada
+2024,departamento,La Libertad,comedor_popular_hogar,Hogares,1238.000000,1238.000000,4.871446,2.759724,6.983169,22.116831,17,Precisión limitada
+2024,departamento,Lambayeque,vaso_leche_hogar,Hogares,1220.000000,1220.000000,9.348785,7.363782,11.333788,10.833028,17,Precisión limitada
+2024,departamento,Lambayeque,comedor_popular_hogar,Hogares,1220.000000,1220.000000,1.463876,0.530559,2.397194,32.528876,17,Precisión limitada
+2024,departamento,Lima,vaso_leche_hogar,Hogares,4098.000000,4096.000000,9.555632,8.056044,11.055220,8.006753,17,Precisión limitada
+2024,departamento,Lima,comedor_popular_hogar,Hogares,4098.000000,4098.000000,1.974179,1.158026,2.790332,21.092547,17,Precisión limitada
+2024,departamento,Loreto,vaso_leche_hogar,Hogares,1196.000000,1196.000000,21.153407,18.146030,24.160783,7.253564,17,Precisión limitada
+2024,departamento,Loreto,comedor_popular_hogar,Hogares,,,,,,,17,Suprimido por tamaño
+2024,departamento,Madre de Dios,vaso_leche_hogar,Hogares,1145.000000,1145.000000,5.089251,3.484077,6.694425,16.092081,17,Precisión limitada
+2024,departamento,Madre de Dios,comedor_popular_hogar,Hogares,1145.000000,1145.000000,1.094892,0.000000,2.341589,58.094248,17,Precisión limitada
+2024,departamento,Moquegua,vaso_leche_hogar,Hogares,1185.000000,1184.000000,4.527603,3.212822,5.842384,14.815934,17,Precisión limitada
+2024,departamento,Moquegua,comedor_popular_hogar,Hogares,1185.000000,1185.000000,1.674709,0.554122,2.795295,34.138937,17,Precisión limitada
+2024,departamento,Pasco,vaso_leche_hogar,Hogares,1206.000000,1206.000000,25.695777,22.207317,29.184236,6.926533,17,Precisión limitada
+2024,departamento,Pasco,comedor_popular_hogar,Hogares,1206.000000,1206.000000,3.102903,1.413623,4.792183,27.776485,17,Precisión limitada
+2024,departamento,Piura,vaso_leche_hogar,Hogares,1265.000000,1265.000000,13.531822,11.231020,15.832623,8.674948,17,Precisión limitada
+2024,departamento,Piura,comedor_popular_hogar,Hogares,1265.000000,1265.000000,4.012408,1.985564,6.039252,25.772656,17,Precisión limitada
+2024,departamento,Puno,vaso_leche_hogar,Hogares,1219.000000,1219.000000,14.315513,12.013985,16.617041,8.202634,17,Precisión limitada
+2024,departamento,Puno,comedor_popular_hogar,Hogares,1219.000000,1219.000000,1.947450,0.693671,3.201230,32.847226,17,Precisión limitada
+2024,departamento,San Martín,vaso_leche_hogar,Hogares,1244.000000,1244.000000,12.821472,10.951294,14.691649,7.441987,17,Precisión limitada
+2024,departamento,San Martín,comedor_popular_hogar,Hogares,1244.000000,1244.000000,0.668102,0.044771,1.291433,47.601381,17,Precisión limitada
+2024,departamento,Tacna,vaso_leche_hogar,Hogares,1159.000000,1159.000000,5.736590,4.275921,7.197259,12.990980,17,Precisión limitada
+2024,departamento,Tacna,comedor_popular_hogar,Hogares,1159.000000,1159.000000,0.671836,0.000000,1.518221,64.275878,17,Precisión limitada
+2024,departamento,Tumbes,vaso_leche_hogar,Hogares,1239.000000,1239.000000,4.643755,3.350465,5.937044,14.209225,17,Precisión limitada
+2024,departamento,Tumbes,comedor_popular_hogar,Hogares,1239.000000,1239.000000,3.608500,1.966590,5.250409,23.214883,17,Precisión limitada
+2024,departamento,Ucayali,vaso_leche_hogar,Hogares,1234.000000,1234.000000,8.800747,6.800741,10.800753,11.594597,17,Precisión limitada
+2024,departamento,Ucayali,comedor_popular_hogar,Hogares,1234.000000,1234.000000,0.839377,0.000000,1.722841,53.700128,17,Precisión limitada
+2024,departamento,Áncash,vaso_leche_hogar,Hogares,1238.000000,1237.000000,11.888480,9.965075,13.811886,8.254456,17,Precisión limitada
+2024,departamento,Áncash,comedor_popular_hogar,Hogares,1238.000000,1238.000000,1.551426,0.707773,2.395079,27.744490,17,Precisión limitada
+2025,Nacional,Perú,vaso_leche_hogar,Hogares,33569.000000,33555.000000,10.602987,10.019338,11.186636,2.808454,17,Precisión limitada
+2025,Nacional,Perú,comedor_popular_hogar,Hogares,33569.000000,33561.000000,2.299311,1.988424,2.610198,6.898408,17,Precisión limitada
+2025,area,Rural,vaso_leche_hogar,Hogares,11819.000000,11813.000000,21.234244,20.217286,22.251201,2.443487,17,Precisión limitada
+2025,area,Rural,comedor_popular_hogar,Hogares,11819.000000,11814.000000,7.088473,5.897828,8.279118,8.569858,17,Precisión limitada
+2025,area,Urbana,vaso_leche_hogar,Hogares,21750.000000,21742.000000,7.756863,7.065542,8.448185,4.547135,17,Precisión limitada
+2025,area,Urbana,comedor_popular_hogar,Hogares,21750.000000,21747.000000,1.017626,0.788722,1.246531,11.476507,17,Precisión limitada
+2025,departamento,Amazonas,vaso_leche_hogar,Hogares,1400.000000,1400.000000,19.649528,17.470374,21.828683,5.658220,17,Precisión limitada
+2025,departamento,Amazonas,comedor_popular_hogar,Hogares,1400.000000,1399.000000,2.198194,0.943424,3.452964,29.123403,17,Precisión limitada
+2025,departamento,Apurímac,vaso_leche_hogar,Hogares,1218.000000,1218.000000,18.087125,15.196141,20.978110,8.154929,17,Precisión limitada
+2025,departamento,Apurímac,comedor_popular_hogar,Hogares,1218.000000,1218.000000,12.178677,8.720987,15.636366,14.485376,17,Precisión limitada
+2025,departamento,Arequipa,vaso_leche_hogar,Hogares,1149.000000,1147.000000,6.747308,4.849120,8.645496,14.353326,17,Precisión limitada
+2025,departamento,Arequipa,comedor_popular_hogar,Hogares,1149.000000,1149.000000,0.687680,0.000000,1.535743,62.919611,17,Precisión limitada
+2025,departamento,Ayacucho,vaso_leche_hogar,Hogares,1421.000000,1419.000000,15.927469,13.767684,18.087255,6.918433,17,Precisión limitada
+2025,departamento,Ayacucho,comedor_popular_hogar,Hogares,1421.000000,1420.000000,9.030519,5.869469,12.191568,17.859223,17,Precisión limitada
+2025,departamento,Cajamarca,vaso_leche_hogar,Hogares,1228.000000,1227.000000,17.120712,14.967914,19.273510,6.415423,17,Precisión limitada
+2025,departamento,Cajamarca,comedor_popular_hogar,Hogares,1228.000000,1226.000000,5.298518,2.257452,8.339585,29.282990,17,Precisión limitada
+2025,departamento,Callao,vaso_leche_hogar,Hogares,1162.000000,1162.000000,6.501401,4.464731,8.538071,15.982973,17,Precisión limitada
+2025,departamento,Callao,comedor_popular_hogar,Hogares,1162.000000,1162.000000,2.330995,1.132349,3.529640,26.235746,17,Precisión limitada
+2025,departamento,Cusco,vaso_leche_hogar,Hogares,1177.000000,1176.000000,11.346963,9.352118,13.341807,8.969604,17,Precisión limitada
+2025,departamento,Cusco,comedor_popular_hogar,Hogares,1177.000000,1176.000000,2.472316,1.120202,3.824431,27.903155,17,Precisión limitada
+2025,departamento,Huancavelica,vaso_leche_hogar,Hogares,1302.000000,1301.000000,23.025934,20.727904,25.323964,5.091929,17,Precisión limitada
+2025,departamento,Huancavelica,comedor_popular_hogar,Hogares,1302.000000,1300.000000,13.458404,9.701606,17.215202,14.241909,17,Precisión limitada
+2025,departamento,Huánuco,vaso_leche_hogar,Hogares,1406.000000,1406.000000,18.476212,16.354744,20.597680,5.858244,17,Precisión limitada
+2025,departamento,Huánuco,comedor_popular_hogar,Hogares,1406.000000,1406.000000,1.807451,0.669853,2.945050,32.111921,17,Precisión limitada
+2025,departamento,Ica,vaso_leche_hogar,Hogares,1250.000000,1249.000000,5.511186,4.212006,6.810366,12.027301,17,Precisión limitada
+2025,departamento,Ica,comedor_popular_hogar,Hogares,1250.000000,1250.000000,1.247835,0.096065,2.399605,47.092603,17,Precisión limitada
+2025,departamento,Junín,vaso_leche_hogar,Hogares,1193.000000,1192.000000,10.642544,8.559254,12.725834,9.987302,17,Precisión limitada
+2025,departamento,Junín,comedor_popular_hogar,Hogares,1193.000000,1193.000000,0.692362,0.065339,1.319384,46.205561,17,Precisión limitada
+2025,departamento,La Libertad,vaso_leche_hogar,Hogares,1227.000000,1227.000000,9.837252,8.315763,11.358740,7.891124,17,Precisión limitada
+2025,departamento,La Libertad,comedor_popular_hogar,Hogares,1227.000000,1227.000000,6.348133,4.117690,8.578577,17.926235,17,Precisión limitada
+2025,departamento,Lambayeque,vaso_leche_hogar,Hogares,1226.000000,1226.000000,8.967746,6.832149,11.103343,12.150101,17,Precisión limitada
+2025,departamento,Lambayeque,comedor_popular_hogar,Hogares,1226.000000,1226.000000,1.554618,0.476151,2.633084,35.393793,17,Precisión limitada
+2025,departamento,Lima,vaso_leche_hogar,Hogares,4084.000000,4080.000000,7.852809,6.444781,9.260836,9.148081,17,Precisión limitada
+2025,departamento,Lima,comedor_popular_hogar,Hogares,4084.000000,4084.000000,0.913160,0.491837,1.334482,23.540316,17,Precisión limitada
+2025,departamento,Loreto,vaso_leche_hogar,Hogares,1234.000000,1234.000000,19.984572,16.681500,23.287645,8.432710,17,Precisión limitada
+2025,departamento,Loreto,comedor_popular_hogar,Hogares,,,,,,,17,Suprimido por tamaño
+2025,departamento,Madre de Dios,vaso_leche_hogar,Hogares,1161.000000,1160.000000,5.446257,4.140641,6.751873,12.230979,17,Precisión limitada
+2025,departamento,Madre de Dios,comedor_popular_hogar,Hogares,1161.000000,1161.000000,0.499734,0.000000,1.350497,86.858697,17,Precisión limitada
+2025,departamento,Moquegua,vaso_leche_hogar,Hogares,1161.000000,1161.000000,6.225569,4.655551,7.795587,12.866769,17,Precisión limitada
+2025,departamento,Moquegua,comedor_popular_hogar,Hogares,1161.000000,1161.000000,0.170038,0.022635,0.317442,44.228872,17,Precisión limitada
+2025,departamento,Pasco,vaso_leche_hogar,Hogares,1125.000000,1125.000000,22.209924,19.217469,25.202379,6.874238,17,Precisión limitada
+2025,departamento,Pasco,comedor_popular_hogar,Hogares,1125.000000,1125.000000,5.401261,3.143168,7.659355,21.329988,17,Precisión limitada
+2025,departamento,Piura,vaso_leche_hogar,Hogares,1253.000000,1253.000000,13.074465,10.708286,15.440644,9.233526,17,Precisión limitada
+2025,departamento,Piura,comedor_popular_hogar,Hogares,1253.000000,1253.000000,3.054650,1.130081,4.979219,32.145184,17,Precisión limitada
+2025,departamento,Puno,vaso_leche_hogar,Hogares,1191.000000,1191.000000,12.697667,10.580314,14.815019,8.507719,17,Precisión limitada
+2025,departamento,Puno,comedor_popular_hogar,Hogares,1191.000000,1191.000000,0.787315,0.000000,1.854957,69.186522,17,Precisión limitada
+2025,departamento,San Martín,vaso_leche_hogar,Hogares,1244.000000,1244.000000,12.456051,10.157666,14.754436,9.414264,17,Precisión limitada
+2025,departamento,San Martín,comedor_popular_hogar,Hogares,1244.000000,1244.000000,0.380552,0.148995,0.612109,31.044763,17,Precisión limitada
+2025,departamento,Tacna,vaso_leche_hogar,Hogares,1111.000000,1111.000000,7.154093,5.719725,8.588462,10.229398,17,Precisión limitada
+2025,departamento,Tacna,comedor_popular_hogar,Hogares,1111.000000,1111.000000,1.247761,0.552162,1.943359,28.442720,17,Precisión limitada
+2025,departamento,Tumbes,vaso_leche_hogar,Hogares,1217.000000,1217.000000,5.702485,3.861998,7.542973,16.466929,17,Precisión limitada
+2025,departamento,Tumbes,comedor_popular_hogar,Hogares,1217.000000,1217.000000,4.486955,2.501419,6.472490,22.577193,17,Precisión limitada
+2025,departamento,Ucayali,vaso_leche_hogar,Hogares,1226.000000,1226.000000,9.675006,7.610586,11.739427,10.886565,17,Precisión limitada
+2025,departamento,Ucayali,comedor_popular_hogar,Hogares,1226.000000,1226.000000,0.521719,0.000000,1.083390,54.927434,17,Precisión limitada
+2025,departamento,Áncash,vaso_leche_hogar,Hogares,1203.000000,1203.000000,12.781508,10.238998,15.324018,10.149031,17,Precisión limitada
+2025,departamento,Áncash,comedor_popular_hogar,Hogares,1203.000000,1203.000000,3.464550,1.819375,5.109725,24.227531,17,Precisión limitada

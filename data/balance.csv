@@ -1,0 +1,2297 @@
+﻿indicador,inicio,fin,recorte,modelo,estimando,covariable,dme_cruda,dme_ponderada
+anemia_oms,2022,2025,0.050000,Logística,ATE,anio_2023,-0.028891,0.020225
+anemia_oms,2022,2025,0.050000,Logística,ATE,anio_2024,0.030787,-0.014129
+anemia_oms,2022,2025,0.050000,Logística,ATE,anio_2025,0.045522,0.008401
+anemia_oms,2022,2025,0.050000,Logística,ATE,departamento_Apurímac,0.105263,-0.006849
+anemia_oms,2022,2025,0.050000,Logística,ATE,departamento_Arequipa,-0.063666,-0.007012
+anemia_oms,2022,2025,0.050000,Logística,ATE,departamento_Ayacucho,0.119400,-0.005300
+anemia_oms,2022,2025,0.050000,Logística,ATE,departamento_Cajamarca,0.273850,-0.006100
+anemia_oms,2022,2025,0.050000,Logística,ATE,departamento_Callao,-0.113032,0.005080
+anemia_oms,2022,2025,0.050000,Logística,ATE,departamento_Cusco,0.048840,-0.018237
+anemia_oms,2022,2025,0.050000,Logística,ATE,departamento_Huancavelica,0.166753,-0.005508
+anemia_oms,2022,2025,0.050000,Logística,ATE,departamento_Huánuco,0.148817,-0.007814
+anemia_oms,2022,2025,0.050000,Logística,ATE,departamento_Ica,-0.117043,0.014142
+anemia_oms,2022,2025,0.050000,Logística,ATE,departamento_Junín,0.017888,-0.002846
+anemia_oms,2022,2025,0.050000,Logística,ATE,departamento_La Libertad,-0.011347,-0.003744
+anemia_oms,2022,2025,0.050000,Logística,ATE,departamento_Lambayeque,-0.077435,0.011943
+anemia_oms,2022,2025,0.050000,Logística,ATE,departamento_Lima,-0.399240,0.039567
+anemia_oms,2022,2025,0.050000,Logística,ATE,departamento_Loreto,0.051814,-0.012425
+anemia_oms,2022,2025,0.050000,Logística,ATE,departamento_Madre de Dios,-0.062932,-0.004640
+anemia_oms,2022,2025,0.050000,Logística,ATE,departamento_Moquegua,-0.021951,0.002712
+anemia_oms,2022,2025,0.050000,Logística,ATE,departamento_Pasco,0.075012,-0.004771
+anemia_oms,2022,2025,0.050000,Logística,ATE,departamento_Piura,0.024063,-0.009055
+anemia_oms,2022,2025,0.050000,Logística,ATE,departamento_Puno,0.173115,-0.006979
+anemia_oms,2022,2025,0.050000,Logística,ATE,departamento_San Martín,0.007719,-0.008290
+anemia_oms,2022,2025,0.050000,Logística,ATE,departamento_Tacna,-0.044992,-0.002401
+anemia_oms,2022,2025,0.050000,Logística,ATE,departamento_Tumbes,-0.084232,0.004292
+anemia_oms,2022,2025,0.050000,Logística,ATE,departamento_Ucayali,-0.103428,-0.004899
+anemia_oms,2022,2025,0.050000,Logística,ATE,departamento_Áncash,0.074661,-0.015240
+anemia_oms,2022,2025,0.050000,Logística,ATE,area_Urbana,-0.871168,0.006648
+anemia_oms,2022,2025,0.050000,Logística,ATE,HC27_2,0.011590,-0.008585
+anemia_oms,2022,2025,0.050000,Logística,ATE,V106_1,0.358202,-0.000429
+anemia_oms,2022,2025,0.050000,Logística,ATE,V106_2,0.157350,0.002002
+anemia_oms,2022,2025,0.050000,Logística,ATE,V106_3,-0.488037,-0.004087
+anemia_oms,2022,2025,0.050000,Logística,ATE,V106_Sin dato,-0.040010,0.005485
+anemia_oms,2022,2025,0.050000,Logística,ATE,HV270_2,0.034188,-0.002594
+anemia_oms,2022,2025,0.050000,Logística,ATE,HV270_3,-0.266194,-0.002543
+anemia_oms,2022,2025,0.050000,Logística,ATE,HV270_4,-0.423785,-0.004309
+anemia_oms,2022,2025,0.050000,Logística,ATE,HV270_5,-0.422715,0.018092
+anemia_oms,2022,2025,0.050000,Logística,ATE,HV201_12,0.084230,-0.003054
+anemia_oms,2022,2025,0.050000,Logística,ATE,HV201_13,0.044237,0.001048
+anemia_oms,2022,2025,0.050000,Logística,ATE,HV201_21,0.052586,-0.007010
+anemia_oms,2022,2025,0.050000,Logística,ATE,HV201_22,0.062635,0.001610
+anemia_oms,2022,2025,0.050000,Logística,ATE,HV201_41,0.139156,-0.000973
+anemia_oms,2022,2025,0.050000,Logística,ATE,HV201_43,0.156338,-0.002792
+anemia_oms,2022,2025,0.050000,Logística,ATE,HV201_51,0.061583,0.001835
+anemia_oms,2022,2025,0.050000,Logística,ATE,HV201_61,-0.038279,0.004804
+anemia_oms,2022,2025,0.050000,Logística,ATE,HV201_71,-0.324649,-0.011495
+anemia_oms,2022,2025,0.050000,Logística,ATE,HV201_96,0.107883,0.002842
+anemia_oms,2022,2025,0.050000,Logística,ATE,HV205_12,0.012160,-0.001828
+anemia_oms,2022,2025,0.050000,Logística,ATE,HV205_21,0.091686,0.001314
+anemia_oms,2022,2025,0.050000,Logística,ATE,HV205_22,0.151938,-0.001662
+anemia_oms,2022,2025,0.050000,Logística,ATE,HV205_23,0.372459,-0.001810
+anemia_oms,2022,2025,0.050000,Logística,ATE,HV205_24,0.013701,0.000341
+anemia_oms,2022,2025,0.050000,Logística,ATE,HV205_31,0.017062,0.006036
+anemia_oms,2022,2025,0.050000,Logística,ATE,HV205_32,0.246977,0.001427
+anemia_oms,2022,2025,0.050000,Logística,ATE,HV205_96,0.011668,-0.001680
+anemia_oms,2022,2025,0.050000,Logística,ATE,HV206_1,-0.175185,-0.004036
+anemia_oms,2022,2025,0.050000,Logística,ATE,edad_faltante,0.000000,0.000000
+anemia_oms,2022,2025,0.050000,Logística,ATE,HV040_faltante,0.000000,0.000000
+anemia_oms,2022,2025,0.050000,Logística,ATE,HV009_faltante,0.000000,0.000000
+anemia_oms,2022,2025,0.050000,Logística,ATE,V012_faltante,-0.040010,0.005485
+anemia_oms,2022,2025,0.050000,Logística,ATE,edad,0.039851,0.003552
+anemia_oms,2022,2025,0.050000,Logística,ATE,HV040,0.579927,-0.026932
+anemia_oms,2022,2025,0.050000,Logística,ATE,HV009,-0.028572,0.045697
+anemia_oms,2022,2025,0.050000,Logística,ATE,V012,-0.046130,-0.017331
+anemia_oms,2022,2025,0.050000,Logística,ATT,anio_2023,-0.028891,-0.002727
+anemia_oms,2022,2025,0.050000,Logística,ATT,anio_2024,0.030787,0.007150
+anemia_oms,2022,2025,0.050000,Logística,ATT,anio_2025,0.045522,0.001624
+anemia_oms,2022,2025,0.050000,Logística,ATT,departamento_Apurímac,0.105263,0.010830
+anemia_oms,2022,2025,0.050000,Logística,ATT,departamento_Arequipa,-0.063666,-0.006292
+anemia_oms,2022,2025,0.050000,Logística,ATT,departamento_Ayacucho,0.119400,0.004386
+anemia_oms,2022,2025,0.050000,Logística,ATT,departamento_Cajamarca,0.273850,0.019244
+anemia_oms,2022,2025,0.050000,Logística,ATT,departamento_Callao,-0.113032,-0.003853
+anemia_oms,2022,2025,0.050000,Logística,ATT,departamento_Cusco,0.048840,0.006181
+anemia_oms,2022,2025,0.050000,Logística,ATT,departamento_Huancavelica,0.166753,-0.005382
+anemia_oms,2022,2025,0.050000,Logística,ATT,departamento_Huánuco,0.148817,0.004895
+anemia_oms,2022,2025,0.050000,Logística,ATT,departamento_Ica,-0.117043,-0.005881
+anemia_oms,2022,2025,0.050000,Logística,ATT,departamento_Junín,0.017888,-0.019743
+anemia_oms,2022,2025,0.050000,Logística,ATT,departamento_La Libertad,-0.011347,0.000232
+anemia_oms,2022,2025,0.050000,Logística,ATT,departamento_Lambayeque,-0.077435,-0.018257
+anemia_oms,2022,2025,0.050000,Logística,ATT,departamento_Lima,-0.399240,-0.020399
+anemia_oms,2022,2025,0.050000,Logística,ATT,departamento_Loreto,0.051814,0.004752
+anemia_oms,2022,2025,0.050000,Logística,ATT,departamento_Madre de Dios,-0.062932,-0.000959
+anemia_oms,2022,2025,0.050000,Logística,ATT,departamento_Moquegua,-0.021951,-0.001008
+anemia_oms,2022,2025,0.050000,Logística,ATT,departamento_Pasco,0.075012,-0.013583
+anemia_oms,2022,2025,0.050000,Logística,ATT,departamento_Piura,0.024063,0.010684
+anemia_oms,2022,2025,0.050000,Logística,ATT,departamento_Puno,0.173115,-0.002503
+anemia_oms,2022,2025,0.050000,Logística,ATT,departamento_San Martín,0.007719,-0.011331
+anemia_oms,2022,2025,0.050000,Logística,ATT,departamento_Tacna,-0.044992,-0.004982
+anemia_oms,2022,2025,0.050000,Logística,ATT,departamento_Tumbes,-0.084232,-0.002997
+anemia_oms,2022,2025,0.050000,Logística,ATT,departamento_Ucayali,-0.103428,0.003414
+anemia_oms,2022,2025,0.050000,Logística,ATT,departamento_Áncash,0.074661,0.040730
+anemia_oms,2022,2025,0.050000,Logística,ATT,area_Urbana,-0.871168,-0.011417
+anemia_oms,2022,2025,0.050000,Logística,ATT,HC27_2,0.011590,0.009391
+anemia_oms,2022,2025,0.050000,Logística,ATT,V106_1,0.358202,-0.006382
+anemia_oms,2022,2025,0.050000,Logística,ATT,V106_2,0.157350,0.014047
+anemia_oms,2022,2025,0.050000,Logística,ATT,V106_3,-0.488037,-0.004973
+anemia_oms,2022,2025,0.050000,Logística,ATT,V106_Sin dato,-0.040010,-0.011325
+anemia_oms,2022,2025,0.050000,Logística,ATT,HV270_2,0.034188,-0.004413
+anemia_oms,2022,2025,0.050000,Logística,ATT,HV270_3,-0.266194,-0.005849
+anemia_oms,2022,2025,0.050000,Logística,ATT,HV270_4,-0.423785,-0.002806
+anemia_oms,2022,2025,0.050000,Logística,ATT,HV270_5,-0.422715,0.004303
+anemia_oms,2022,2025,0.050000,Logística,ATT,HV201_12,0.084230,0.001529
+anemia_oms,2022,2025,0.050000,Logística,ATT,HV201_13,0.044237,-0.008563
+anemia_oms,2022,2025,0.050000,Logística,ATT,HV201_21,0.052586,-0.011185
+anemia_oms,2022,2025,0.050000,Logística,ATT,HV201_22,0.062635,-0.002583
+anemia_oms,2022,2025,0.050000,Logística,ATT,HV201_41,0.139156,0.007549
+anemia_oms,2022,2025,0.050000,Logística,ATT,HV201_43,0.156338,-0.010645
+anemia_oms,2022,2025,0.050000,Logística,ATT,HV201_51,0.061583,-0.001354
+anemia_oms,2022,2025,0.050000,Logística,ATT,HV201_61,-0.038279,-0.007892
+anemia_oms,2022,2025,0.050000,Logística,ATT,HV201_71,-0.324649,0.005897
+anemia_oms,2022,2025,0.050000,Logística,ATT,HV201_96,0.107883,-0.006585
+anemia_oms,2022,2025,0.050000,Logística,ATT,HV205_12,0.012160,0.005583
+anemia_oms,2022,2025,0.050000,Logística,ATT,HV205_21,0.091686,-0.003561
+anemia_oms,2022,2025,0.050000,Logística,ATT,HV205_22,0.151938,0.009220
+anemia_oms,2022,2025,0.050000,Logística,ATT,HV205_23,0.372459,-0.009752
+anemia_oms,2022,2025,0.050000,Logística,ATT,HV205_24,0.013701,-0.003690
+anemia_oms,2022,2025,0.050000,Logística,ATT,HV205_31,0.017062,-0.004896
+anemia_oms,2022,2025,0.050000,Logística,ATT,HV205_32,0.246977,-0.006126
+anemia_oms,2022,2025,0.050000,Logística,ATT,HV205_96,0.011668,-0.001490
+anemia_oms,2022,2025,0.050000,Logística,ATT,HV206_1,-0.175185,0.004483
+anemia_oms,2022,2025,0.050000,Logística,ATT,edad_faltante,0.000000,0.000000
+anemia_oms,2022,2025,0.050000,Logística,ATT,HV040_faltante,0.000000,0.000000
+anemia_oms,2022,2025,0.050000,Logística,ATT,HV009_faltante,0.000000,0.000000
+anemia_oms,2022,2025,0.050000,Logística,ATT,V012_faltante,-0.040010,-0.011325
+anemia_oms,2022,2025,0.050000,Logística,ATT,edad,0.039851,0.000670
+anemia_oms,2022,2025,0.050000,Logística,ATT,HV040,0.579927,0.019078
+anemia_oms,2022,2025,0.050000,Logística,ATT,HV009,-0.028572,-0.029628
+anemia_oms,2022,2025,0.050000,Logística,ATT,V012,-0.046130,0.014437
+anemia_oms,2022,2025,0.100000,Logística,ATE,anio_2023,-0.031068,-0.005767
+anemia_oms,2022,2025,0.100000,Logística,ATE,anio_2024,0.036936,0.007473
+anemia_oms,2022,2025,0.100000,Logística,ATE,anio_2025,0.037977,0.006254
+anemia_oms,2022,2025,0.100000,Logística,ATE,departamento_Apurímac,0.092364,-0.003595
+anemia_oms,2022,2025,0.100000,Logística,ATE,departamento_Arequipa,-0.070345,0.008540
+anemia_oms,2022,2025,0.100000,Logística,ATE,departamento_Ayacucho,0.101092,-0.003611
+anemia_oms,2022,2025,0.100000,Logística,ATE,departamento_Cajamarca,0.253261,-0.000906
+anemia_oms,2022,2025,0.100000,Logística,ATE,departamento_Callao,-0.113455,0.006486
+anemia_oms,2022,2025,0.100000,Logística,ATE,departamento_Cusco,0.034079,-0.007633
+anemia_oms,2022,2025,0.100000,Logística,ATE,departamento_Huancavelica,0.157863,-0.004191
+anemia_oms,2022,2025,0.100000,Logística,ATE,departamento_Huánuco,0.133139,-0.003858
+anemia_oms,2022,2025,0.100000,Logística,ATE,departamento_Ica,-0.116054,0.003913
+anemia_oms,2022,2025,0.100000,Logística,ATE,departamento_Junín,-0.002758,0.002382
+anemia_oms,2022,2025,0.100000,Logística,ATE,departamento_La Libertad,0.008838,0.002372
+anemia_oms,2022,2025,0.100000,Logística,ATE,departamento_Lambayeque,-0.065740,0.021570
+anemia_oms,2022,2025,0.100000,Logística,ATE,departamento_Lima,-0.365522,-0.004325
+anemia_oms,2022,2025,0.100000,Logística,ATE,departamento_Loreto,0.029664,-0.003053
+anemia_oms,2022,2025,0.100000,Logística,ATE,departamento_Madre de Dios,-0.047603,0.004048
+anemia_oms,2022,2025,0.100000,Logística,ATE,departamento_Moquegua,-0.022781,0.000735
+anemia_oms,2022,2025,0.100000,Logística,ATE,departamento_Pasco,0.062976,-0.003477
+anemia_oms,2022,2025,0.100000,Logística,ATE,departamento_Piura,0.006825,-0.004945
+anemia_oms,2022,2025,0.100000,Logística,ATE,departamento_Puno,0.151207,-0.004631
+anemia_oms,2022,2025,0.100000,Logística,ATE,departamento_San Martín,-0.000727,0.001714
+anemia_oms,2022,2025,0.100000,Logística,ATE,departamento_Tacna,-0.041669,0.006577
+anemia_oms,2022,2025,0.100000,Logística,ATE,departamento_Tumbes,-0.078470,0.001113
+anemia_oms,2022,2025,0.100000,Logística,ATE,departamento_Ucayali,-0.088467,-0.000765
+anemia_oms,2022,2025,0.100000,Logística,ATE,departamento_Áncash,0.074406,-0.009076
+anemia_oms,2022,2025,0.100000,Logística,ATE,area_Urbana,-0.813181,-0.002332
+anemia_oms,2022,2025,0.100000,Logística,ATE,HC27_2,0.013241,0.002429
+anemia_oms,2022,2025,0.100000,Logística,ATE,V106_1,0.307114,0.000673
+anemia_oms,2022,2025,0.100000,Logística,ATE,V106_2,0.046463,-0.002393
+anemia_oms,2022,2025,0.100000,Logística,ATE,V106_3,-0.346040,0.003452
+anemia_oms,2022,2025,0.100000,Logística,ATE,V106_Sin dato,-0.033758,-0.003854
+anemia_oms,2022,2025,0.100000,Logística,ATE,HV270_2,-0.052366,0.002947
+anemia_oms,2022,2025,0.100000,Logística,ATE,HV270_3,-0.342077,-0.000092
+anemia_oms,2022,2025,0.100000,Logística,ATE,HV270_4,-0.418998,0.005255
+anemia_oms,2022,2025,0.100000,Logística,ATE,HV270_5,-0.207014,-0.036534
+anemia_oms,2022,2025,0.100000,Logística,ATE,HV201_12,0.052000,0.000529
+anemia_oms,2022,2025,0.100000,Logística,ATE,HV201_13,0.023856,0.003636
+anemia_oms,2022,2025,0.100000,Logística,ATE,HV201_21,0.039373,-0.003452
+anemia_oms,2022,2025,0.100000,Logística,ATE,HV201_22,0.050067,0.000858
+anemia_oms,2022,2025,0.100000,Logística,ATE,HV201_41,0.127350,0.000690
+anemia_oms,2022,2025,0.100000,Logística,ATE,HV201_43,0.140648,-0.000794
+anemia_oms,2022,2025,0.100000,Logística,ATE,HV201_51,0.053445,0.003035
+anemia_oms,2022,2025,0.100000,Logística,ATE,HV201_61,-0.066732,0.005709
+anemia_oms,2022,2025,0.100000,Logística,ATE,HV201_71,-0.257755,-0.008866
+anemia_oms,2022,2025,0.100000,Logística,ATE,HV201_96,0.084582,0.007341
+anemia_oms,2022,2025,0.100000,Logística,ATE,HV205_12,-0.019520,-0.000630
+anemia_oms,2022,2025,0.100000,Logística,ATE,HV205_21,0.056013,0.004668
+anemia_oms,2022,2025,0.100000,Logística,ATE,HV205_22,0.137750,0.003791
+anemia_oms,2022,2025,0.100000,Logística,ATE,HV205_23,0.324728,0.001244
+anemia_oms,2022,2025,0.100000,Logística,ATE,HV205_24,0.010988,0.000789
+anemia_oms,2022,2025,0.100000,Logística,ATE,HV205_31,0.008487,-0.003521
+anemia_oms,2022,2025,0.100000,Logística,ATE,HV205_32,0.217165,0.003474
+anemia_oms,2022,2025,0.100000,Logística,ATE,HV205_96,0.006205,-0.001299
+anemia_oms,2022,2025,0.100000,Logística,ATE,HV206_1,-0.147937,-0.004674
+anemia_oms,2022,2025,0.100000,Logística,ATE,edad_faltante,0.000000,0.000000
+anemia_oms,2022,2025,0.100000,Logística,ATE,HV040_faltante,0.000000,0.000000
+anemia_oms,2022,2025,0.100000,Logística,ATE,HV009_faltante,0.000000,0.000000
+anemia_oms,2022,2025,0.100000,Logística,ATE,V012_faltante,-0.033758,-0.003854
+anemia_oms,2022,2025,0.100000,Logística,ATE,edad,0.028840,0.004867
+anemia_oms,2022,2025,0.100000,Logística,ATE,HV040,0.519441,-0.011750
+anemia_oms,2022,2025,0.100000,Logística,ATE,HV009,-0.041623,-0.006249
+anemia_oms,2022,2025,0.100000,Logística,ATE,V012,-0.009758,0.005593
+anemia_oms,2022,2025,0.100000,Logística,ATT,anio_2023,-0.031068,-0.008781
+anemia_oms,2022,2025,0.100000,Logística,ATT,anio_2024,0.036936,0.012598
+anemia_oms,2022,2025,0.100000,Logística,ATT,anio_2025,0.037977,0.000590
+anemia_oms,2022,2025,0.100000,Logística,ATT,departamento_Apurímac,0.092364,0.011956
+anemia_oms,2022,2025,0.100000,Logística,ATT,departamento_Arequipa,-0.070345,-0.002377
+anemia_oms,2022,2025,0.100000,Logística,ATT,departamento_Ayacucho,0.101092,0.005070
+anemia_oms,2022,2025,0.100000,Logística,ATT,departamento_Cajamarca,0.253261,0.021098
+anemia_oms,2022,2025,0.100000,Logística,ATT,departamento_Callao,-0.113455,-0.004096
+anemia_oms,2022,2025,0.100000,Logística,ATT,departamento_Cusco,0.034079,0.008973
+anemia_oms,2022,2025,0.100000,Logística,ATT,departamento_Huancavelica,0.157863,-0.004884
+anemia_oms,2022,2025,0.100000,Logística,ATT,departamento_Huánuco,0.133139,0.006103
+anemia_oms,2022,2025,0.100000,Logística,ATT,departamento_Ica,-0.116054,-0.010892
+anemia_oms,2022,2025,0.100000,Logística,ATT,departamento_Junín,-0.002758,-0.018923
+anemia_oms,2022,2025,0.100000,Logística,ATT,departamento_La Libertad,0.008838,0.001269
+anemia_oms,2022,2025,0.100000,Logística,ATT,departamento_Lambayeque,-0.065740,-0.017585
+anemia_oms,2022,2025,0.100000,Logística,ATT,departamento_Lima,-0.365522,-0.036237
+anemia_oms,2022,2025,0.100000,Logística,ATT,departamento_Loreto,0.029664,0.006903
+anemia_oms,2022,2025,0.100000,Logística,ATT,departamento_Madre de Dios,-0.047603,0.001605
+anemia_oms,2022,2025,0.100000,Logística,ATT,departamento_Moquegua,-0.022781,-0.001646
+anemia_oms,2022,2025,0.100000,Logística,ATT,departamento_Pasco,0.062976,-0.013402
+anemia_oms,2022,2025,0.100000,Logística,ATT,departamento_Piura,0.006825,0.012180
+anemia_oms,2022,2025,0.100000,Logística,ATT,departamento_Puno,0.151207,-0.001678
+anemia_oms,2022,2025,0.100000,Logística,ATT,departamento_San Martín,-0.000727,-0.009332
+anemia_oms,2022,2025,0.100000,Logística,ATT,departamento_Tacna,-0.041669,-0.003328
+anemia_oms,2022,2025,0.100000,Logística,ATT,departamento_Tumbes,-0.078470,-0.005083
+anemia_oms,2022,2025,0.100000,Logística,ATT,departamento_Ucayali,-0.088467,0.004083
+anemia_oms,2022,2025,0.100000,Logística,ATT,departamento_Áncash,0.074406,0.043686
+anemia_oms,2022,2025,0.100000,Logística,ATT,area_Urbana,-0.813181,-0.015569
+anemia_oms,2022,2025,0.100000,Logística,ATT,HC27_2,0.013241,0.012217
+anemia_oms,2022,2025,0.100000,Logística,ATT,V106_1,0.307114,-0.005631
+anemia_oms,2022,2025,0.100000,Logística,ATT,V106_2,0.046463,0.013141
+anemia_oms,2022,2025,0.100000,Logística,ATT,V106_3,-0.346040,-0.003529
+anemia_oms,2022,2025,0.100000,Logística,ATT,V106_Sin dato,-0.033758,-0.014191
+anemia_oms,2022,2025,0.100000,Logística,ATT,HV270_2,-0.052366,-0.003120
+anemia_oms,2022,2025,0.100000,Logística,ATT,HV270_3,-0.342077,-0.006327
+anemia_oms,2022,2025,0.100000,Logística,ATT,HV270_4,-0.418998,-0.000981
+anemia_oms,2022,2025,0.100000,Logística,ATT,HV270_5,-0.207014,-0.023711
+anemia_oms,2022,2025,0.100000,Logística,ATT,HV201_12,0.052000,0.002526
+anemia_oms,2022,2025,0.100000,Logística,ATT,HV201_13,0.023856,-0.008154
+anemia_oms,2022,2025,0.100000,Logística,ATT,HV201_21,0.039373,-0.010454
+anemia_oms,2022,2025,0.100000,Logística,ATT,HV201_22,0.050067,-0.002665
+anemia_oms,2022,2025,0.100000,Logística,ATT,HV201_41,0.127350,0.008225
+anemia_oms,2022,2025,0.100000,Logística,ATT,HV201_43,0.140648,-0.010133
+anemia_oms,2022,2025,0.100000,Logística,ATT,HV201_51,0.053445,-0.001068
+anemia_oms,2022,2025,0.100000,Logística,ATT,HV201_61,-0.066732,-0.007950
+anemia_oms,2022,2025,0.100000,Logística,ATT,HV201_71,-0.257755,0.005991
+anemia_oms,2022,2025,0.100000,Logística,ATT,HV201_96,0.084582,-0.005640
+anemia_oms,2022,2025,0.100000,Logística,ATT,HV205_12,-0.019520,0.005929
+anemia_oms,2022,2025,0.100000,Logística,ATT,HV205_21,0.056013,-0.002663
+anemia_oms,2022,2025,0.100000,Logística,ATT,HV205_22,0.137750,0.010550
+anemia_oms,2022,2025,0.100000,Logística,ATT,HV205_23,0.324728,-0.008568
+anemia_oms,2022,2025,0.100000,Logística,ATT,HV205_24,0.010988,-0.003638
+anemia_oms,2022,2025,0.100000,Logística,ATT,HV205_31,0.008487,-0.007470
+anemia_oms,2022,2025,0.100000,Logística,ATT,HV205_32,0.217165,-0.005456
+anemia_oms,2022,2025,0.100000,Logística,ATT,HV205_96,0.006205,-0.001381
+anemia_oms,2022,2025,0.100000,Logística,ATT,HV206_1,-0.147937,0.004040
+anemia_oms,2022,2025,0.100000,Logística,ATT,edad_faltante,0.000000,0.000000
+anemia_oms,2022,2025,0.100000,Logística,ATT,HV040_faltante,0.000000,0.000000
+anemia_oms,2022,2025,0.100000,Logística,ATT,HV009_faltante,0.000000,0.000000
+anemia_oms,2022,2025,0.100000,Logística,ATT,V012_faltante,-0.033758,-0.014191
+anemia_oms,2022,2025,0.100000,Logística,ATT,edad,0.028840,0.001032
+anemia_oms,2022,2025,0.100000,Logística,ATT,HV040,0.519441,0.024859
+anemia_oms,2022,2025,0.100000,Logística,ATT,HV009,-0.041623,-0.043472
+anemia_oms,2022,2025,0.100000,Logística,ATT,V012,-0.009758,0.019556
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,anio_2023,-0.033599,-0.006965
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,anio_2024,0.034905,0.017055
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,anio_2025,0.046081,0.031109
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,departamento_Apurímac,0.105778,-0.015190
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,departamento_Arequipa,-0.060762,0.001289
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,departamento_Ayacucho,0.120328,0.011154
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,departamento_Cajamarca,0.276114,0.028327
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,departamento_Callao,-0.103936,0.036344
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,departamento_Cusco,0.051317,-0.036085
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,departamento_Huancavelica,0.167057,0.023564
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,departamento_Huánuco,0.151261,0.027327
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,departamento_Ica,-0.116645,-0.005637
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,departamento_Junín,0.019512,-0.022634
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,departamento_La Libertad,-0.013404,-0.020779
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,departamento_Lambayeque,-0.087501,-0.030546
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,departamento_Lima,-0.400789,-0.003967
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,departamento_Loreto,0.053137,0.008026
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,departamento_Madre de Dios,-0.074077,-0.039046
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,departamento_Moquegua,-0.017170,0.017387
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,departamento_Pasco,0.075740,0.026493
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,departamento_Piura,0.030909,0.019279
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,departamento_Puno,0.174254,0.009078
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,departamento_San Martín,0.009230,-0.002756
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,departamento_Tacna,-0.045138,-0.021101
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,departamento_Tumbes,-0.087948,-0.021095
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,departamento_Ucayali,-0.119501,-0.035617
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,departamento_Áncash,0.079334,-0.009727
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,area_Urbana,-0.873288,-0.026207
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,HC27_2,0.010982,-0.012884
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,V106_1,0.359577,0.028883
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,V106_2,0.159657,0.027583
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,V106_3,-0.488018,-0.040586
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,V106_Sin dato,-0.048393,-0.025897
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,HV270_2,0.037172,-0.001774
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,HV270_3,-0.266290,-0.025167
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,HV270_4,-0.433413,-0.035387
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,HV270_5,-0.416533,-0.028334
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,HV201_12,0.085246,-0.002004
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,HV201_13,0.044932,0.021575
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,HV201_21,0.051900,-0.027816
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,HV201_22,0.063023,0.000119
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,HV201_41,0.139546,-0.017183
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,HV201_43,0.156853,0.022498
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,HV201_51,0.061848,0.008311
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,HV201_61,-0.037517,-0.011526
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,HV201_71,-0.341909,-0.040674
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,HV201_96,0.108715,0.004761
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,HV205_12,0.012763,-0.021769
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,HV205_21,0.091127,0.020583
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,HV205_22,0.148839,-0.016960
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,HV205_23,0.373699,0.022444
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,HV205_24,0.013793,0.002647
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,HV205_31,0.017273,0.005164
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,HV205_32,0.247961,0.025426
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,HV205_96,0.011841,-0.008579
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,HV206_1,-0.174597,0.012841
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,edad_faltante,0.000000,0.000000
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,HV040_faltante,0.000000,0.000000
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,HV009_faltante,0.000000,0.000000
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,V012_faltante,-0.048393,-0.025897
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,edad,0.043712,0.013305
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,HV040,0.585563,0.013264
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,HV009,-0.032222,0.017167
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATE,V012,-0.037883,0.007587
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,anio_2023,-0.033599,-0.022098
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,anio_2024,0.034905,0.035095
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,anio_2025,0.046081,0.026228
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,departamento_Apurímac,0.105778,-0.013704
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,departamento_Arequipa,-0.060762,-0.023116
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,departamento_Ayacucho,0.120328,0.011802
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,departamento_Cajamarca,0.276114,0.046704
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,departamento_Callao,-0.103936,0.015228
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,departamento_Cusco,0.051317,-0.030926
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,departamento_Huancavelica,0.167057,0.024518
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,departamento_Huánuco,0.151261,0.034037
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,departamento_Ica,-0.116645,-0.017710
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,departamento_Junín,0.019512,-0.043360
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,departamento_La Libertad,-0.013404,-0.030721
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,departamento_Lambayeque,-0.087501,-0.039818
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,departamento_Lima,-0.400789,-0.025200
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,departamento_Loreto,0.053137,0.024325
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,departamento_Madre de Dios,-0.074077,-0.025896
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,departamento_Moquegua,-0.017170,0.005910
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,departamento_Pasco,0.075740,0.013081
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,departamento_Piura,0.030909,0.022678
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,departamento_Puno,0.174254,0.002264
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,departamento_San Martín,0.009230,-0.002110
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,departamento_Tacna,-0.045138,-0.021004
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,departamento_Tumbes,-0.087948,-0.018124
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,departamento_Ucayali,-0.119501,-0.030359
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,departamento_Áncash,0.079334,0.025093
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,area_Urbana,-0.873288,-0.018196
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,HC27_2,0.010982,0.000454
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,V106_1,0.359577,0.017207
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,V106_2,0.159657,0.027648
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,V106_3,-0.488018,-0.032363
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,V106_Sin dato,-0.048393,-0.033782
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,HV270_2,0.037172,-0.030606
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,HV270_3,-0.266290,-0.034991
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,HV270_4,-0.433413,-0.031754
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,HV270_5,-0.416533,-0.019877
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,HV201_12,0.085246,-0.005632
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,HV201_13,0.044932,0.012757
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,HV201_21,0.051900,-0.042136
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,HV201_22,0.063023,-0.009509
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,HV201_41,0.139546,-0.027786
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,HV201_43,0.156853,0.023131
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,HV201_51,0.061848,0.008054
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,HV201_61,-0.037517,-0.019196
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,HV201_71,-0.341909,-0.027475
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,HV201_96,0.108715,-0.013290
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,HV205_12,0.012763,-0.020862
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,HV205_21,0.091127,0.011058
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,HV205_22,0.148839,-0.015641
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,HV205_23,0.373699,0.004407
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,HV205_24,0.013793,0.002413
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,HV205_31,0.017273,-0.004315
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,HV205_32,0.247961,0.009606
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,HV205_96,0.011841,-0.004866
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,HV206_1,-0.174597,0.028923
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,edad_faltante,0.000000,0.000000
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,HV040_faltante,0.000000,0.000000
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,HV009_faltante,0.000000,0.000000
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,V012_faltante,-0.048393,-0.033782
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,edad,0.043712,0.007513
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,HV040,0.585563,0.012845
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,HV009,-0.032222,-0.021419
+anemia_oms,2022,2025,0.050000,Gradient boosting,ATT,V012,-0.037883,0.026697
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,anio_2023,-0.036824,-0.016873
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,anio_2024,0.045209,0.031709
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,anio_2025,0.042491,0.027686
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,departamento_Apurímac,0.098888,-0.015224
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,departamento_Arequipa,-0.049750,0.003506
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,departamento_Ayacucho,0.110098,0.009660
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,departamento_Cajamarca,0.270083,0.029139
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,departamento_Callao,-0.097805,0.027511
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,departamento_Cusco,0.042235,-0.035202
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,departamento_Huancavelica,0.160797,0.023387
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,departamento_Huánuco,0.145967,0.024937
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,departamento_Ica,-0.111396,-0.001720
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,departamento_Junín,0.003859,-0.029974
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,departamento_La Libertad,-0.009185,-0.019408
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,departamento_Lambayeque,-0.092052,-0.027383
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,departamento_Lima,-0.387119,-0.013912
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,departamento_Loreto,0.038981,0.011504
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,departamento_Madre de Dios,-0.072039,-0.035685
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,departamento_Moquegua,-0.014659,0.012557
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,departamento_Pasco,0.065963,0.022997
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,departamento_Piura,0.024562,0.018619
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,departamento_Puno,0.160654,0.008882
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,departamento_San Martín,0.005149,0.002794
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,departamento_Tacna,-0.044689,-0.014730
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,departamento_Tumbes,-0.087639,-0.016575
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,departamento_Ucayali,-0.104685,-0.026935
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,departamento_Áncash,0.081690,-0.004646
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,area_Urbana,-0.819451,-0.014884
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,HC27_2,0.011017,-0.006521
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,V106_1,0.314864,0.020510
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,V106_2,0.054918,0.013168
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,V106_3,-0.349710,-0.020065
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,V106_Sin dato,-0.053832,-0.024908
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,HV270_2,-0.039454,-0.014611
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,HV270_3,-0.323956,-0.025708
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,HV270_4,-0.431356,-0.028100
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,HV270_5,-0.217853,-0.012236
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,HV201_12,0.057596,-0.006480
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,HV201_13,0.028250,0.019924
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,HV201_21,0.038325,-0.030437
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,HV201_22,0.052775,-0.001781
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,HV201_41,0.129321,-0.020615
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,HV201_43,0.143332,0.020654
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,HV201_51,0.054863,0.007325
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,HV201_61,-0.063548,-0.014729
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,HV201_71,-0.264928,-0.011917
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,HV201_96,0.087379,0.001537
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,HV205_12,-0.015414,-0.025879
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,HV205_21,0.057247,0.014923
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,HV205_22,0.135597,-0.018724
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,HV205_23,0.329870,0.014388
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,HV205_24,0.011368,0.002350
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,HV205_31,0.009629,-0.006275
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,HV205_32,0.222291,0.021051
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,HV205_96,0.007289,-0.009716
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,HV206_1,-0.149356,0.019121
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,edad_faltante,0.000000,0.000000
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,HV040_faltante,0.000000,0.000000
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,HV009_faltante,0.000000,0.000000
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,V012_faltante,-0.053832,-0.024908
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,edad,0.033963,0.010895
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,HV040,0.558493,0.008581
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,HV009,-0.057864,0.002527
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATE,V012,0.009981,0.022335
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,anio_2023,-0.036824,-0.024537
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,anio_2024,0.045209,0.038422
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,anio_2025,0.042491,0.025096
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,departamento_Apurímac,0.098888,-0.014207
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,departamento_Arequipa,-0.049750,-0.023323
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,departamento_Ayacucho,0.110098,0.011223
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,departamento_Cajamarca,0.270083,0.046439
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,departamento_Callao,-0.097805,0.012964
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,departamento_Cusco,0.042235,-0.031250
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,departamento_Huancavelica,0.160797,0.024141
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,departamento_Huánuco,0.145967,0.033413
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,departamento_Ica,-0.111396,-0.016664
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,departamento_Junín,0.003859,-0.045360
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,departamento_La Libertad,-0.009185,-0.030472
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,departamento_Lambayeque,-0.092052,-0.039274
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,departamento_Lima,-0.387119,-0.027050
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,departamento_Loreto,0.038981,0.025024
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,departamento_Madre de Dios,-0.072039,-0.024593
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,departamento_Moquegua,-0.014659,0.004483
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,departamento_Pasco,0.065963,0.012081
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,departamento_Piura,0.024562,0.022636
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,departamento_Puno,0.160654,0.001661
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,departamento_San Martín,0.005149,-0.000887
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,departamento_Tacna,-0.044689,-0.019602
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,departamento_Tumbes,-0.087639,-0.016068
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,departamento_Ucayali,-0.104685,-0.027897
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,departamento_Áncash,0.081690,0.026504
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,area_Urbana,-0.819451,-0.013325
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,HC27_2,0.011017,0.001678
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,V106_1,0.314864,0.014404
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,V106_2,0.054918,0.024298
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,V106_3,-0.349710,-0.025545
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,V106_Sin dato,-0.053832,-0.033799
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,HV270_2,-0.039454,-0.034164
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,HV270_3,-0.323956,-0.034052
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,HV270_4,-0.431356,-0.027257
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,HV270_5,-0.217853,-0.013567
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,HV201_12,0.057596,-0.006890
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,HV201_13,0.028250,0.012229
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,HV201_21,0.038325,-0.043129
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,HV201_22,0.052775,-0.010175
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,HV201_41,0.129321,-0.028954
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,HV201_43,0.143332,0.022458
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,HV201_51,0.054863,0.007721
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,HV201_61,-0.063548,-0.019989
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,HV201_71,-0.264928,-0.016653
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,HV201_96,0.087379,-0.014458
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,HV205_12,-0.015414,-0.021853
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,HV205_21,0.057247,0.009481
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,HV205_22,0.135597,-0.016494
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,HV205_23,0.329870,0.001525
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,HV205_24,0.011368,0.002318
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,HV205_31,0.009629,-0.007261
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,HV205_32,0.222291,0.007966
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,HV205_96,0.007289,-0.005117
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,HV206_1,-0.149356,0.030988
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,edad_faltante,0.000000,0.000000
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,HV040_faltante,0.000000,0.000000
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,HV009_faltante,0.000000,0.000000
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,V012_faltante,-0.053832,-0.033799
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,edad,0.033963,0.006378
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,HV040,0.558493,0.009892
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,HV009,-0.057864,-0.024942
+anemia_oms,2022,2025,0.100000,Gradient boosting,ATT,V012,0.009981,0.030232
+anemia_oms,2020,2025,0.050000,Logística,ATE,anio_2021,-0.027817,-0.003496
+anemia_oms,2020,2025,0.050000,Logística,ATE,anio_2022,-0.012185,-0.009906
+anemia_oms,2020,2025,0.050000,Logística,ATE,anio_2023,-0.001748,0.018518
+anemia_oms,2020,2025,0.050000,Logística,ATE,anio_2024,0.043928,-0.009644
+anemia_oms,2020,2025,0.050000,Logística,ATE,anio_2025,0.055140,0.011703
+anemia_oms,2020,2025,0.050000,Logística,ATE,departamento_Apurímac,0.111760,-0.006272
+anemia_oms,2020,2025,0.050000,Logística,ATE,departamento_Arequipa,-0.053476,-0.009147
+anemia_oms,2020,2025,0.050000,Logística,ATE,departamento_Ayacucho,0.109235,-0.005262
+anemia_oms,2020,2025,0.050000,Logística,ATE,departamento_Cajamarca,0.282623,-0.004490
+anemia_oms,2020,2025,0.050000,Logística,ATE,departamento_Callao,-0.114997,0.008249
+anemia_oms,2020,2025,0.050000,Logística,ATE,departamento_Cusco,0.048145,-0.009954
+anemia_oms,2020,2025,0.050000,Logística,ATE,departamento_Huancavelica,0.161856,-0.004807
+anemia_oms,2020,2025,0.050000,Logística,ATE,departamento_Huánuco,0.151256,-0.006857
+anemia_oms,2020,2025,0.050000,Logística,ATE,departamento_Ica,-0.112822,0.017028
+anemia_oms,2020,2025,0.050000,Logística,ATE,departamento_Junín,0.025769,-0.007243
+anemia_oms,2020,2025,0.050000,Logística,ATE,departamento_La Libertad,-0.006983,-0.002191
+anemia_oms,2020,2025,0.050000,Logística,ATE,departamento_Lambayeque,-0.093898,0.021817
+anemia_oms,2020,2025,0.050000,Logística,ATE,departamento_Lima,-0.406537,0.033603
+anemia_oms,2020,2025,0.050000,Logística,ATE,departamento_Loreto,0.050491,-0.015694
+anemia_oms,2020,2025,0.050000,Logística,ATE,departamento_Madre de Dios,-0.055462,-0.007301
+anemia_oms,2020,2025,0.050000,Logística,ATE,departamento_Moquegua,-0.027017,0.005552
+anemia_oms,2020,2025,0.050000,Logística,ATE,departamento_Pasco,0.081309,-0.005020
+anemia_oms,2020,2025,0.050000,Logística,ATE,departamento_Piura,0.031650,-0.010829
+anemia_oms,2020,2025,0.050000,Logística,ATE,departamento_Puno,0.163939,-0.008995
+anemia_oms,2020,2025,0.050000,Logística,ATE,departamento_San Martín,0.014626,-0.006388
+anemia_oms,2020,2025,0.050000,Logística,ATE,departamento_Tacna,-0.051126,-0.004323
+anemia_oms,2020,2025,0.050000,Logística,ATE,departamento_Tumbes,-0.071887,0.003901
+anemia_oms,2020,2025,0.050000,Logística,ATE,departamento_Ucayali,-0.088009,-0.003158
+anemia_oms,2020,2025,0.050000,Logística,ATE,departamento_Áncash,0.069026,-0.020494
+anemia_oms,2020,2025,0.050000,Logística,ATE,area_Urbana,-0.876416,0.006767
+anemia_oms,2020,2025,0.050000,Logística,ATE,HC27_2,0.012541,-0.007023
+anemia_oms,2020,2025,0.050000,Logística,ATE,V106_1,0.378331,0.000508
+anemia_oms,2020,2025,0.050000,Logística,ATE,V106_2,0.136712,0.005267
+anemia_oms,2020,2025,0.050000,Logística,ATE,V106_3,-0.494408,-0.007855
+anemia_oms,2020,2025,0.050000,Logística,ATE,V106_Sin dato,-0.037887,0.003453
+anemia_oms,2020,2025,0.050000,Logística,ATE,HV270_2,0.045149,-0.002379
+anemia_oms,2020,2025,0.050000,Logística,ATE,HV270_3,-0.270334,-0.003663
+anemia_oms,2020,2025,0.050000,Logística,ATE,HV270_4,-0.421405,-0.003666
+anemia_oms,2020,2025,0.050000,Logística,ATE,HV270_5,-0.424751,0.018109
+anemia_oms,2020,2025,0.050000,Logística,ATE,HV201_12,0.079432,-0.004694
+anemia_oms,2020,2025,0.050000,Logística,ATE,HV201_13,0.045826,0.000136
+anemia_oms,2020,2025,0.050000,Logística,ATE,HV201_21,0.042089,-0.002934
+anemia_oms,2020,2025,0.050000,Logística,ATE,HV201_22,0.072527,-0.001107
+anemia_oms,2020,2025,0.050000,Logística,ATE,HV201_41,0.145010,0.002642
+anemia_oms,2020,2025,0.050000,Logística,ATE,HV201_43,0.156081,-0.002903
+anemia_oms,2020,2025,0.050000,Logística,ATE,HV201_51,0.057556,-0.002296
+anemia_oms,2020,2025,0.050000,Logística,ATE,HV201_61,-0.041304,0.011918
+anemia_oms,2020,2025,0.050000,Logística,ATE,HV201_71,-0.294089,-0.009673
+anemia_oms,2020,2025,0.050000,Logística,ATE,HV201_96,0.102261,0.001238
+anemia_oms,2020,2025,0.050000,Logística,ATE,HV205_12,0.011026,-0.000316
+anemia_oms,2020,2025,0.050000,Logística,ATE,HV205_21,0.100989,-0.000352
+anemia_oms,2020,2025,0.050000,Logística,ATE,HV205_22,0.168693,-0.000625
+anemia_oms,2020,2025,0.050000,Logística,ATE,HV205_23,0.381081,-0.001645
+anemia_oms,2020,2025,0.050000,Logística,ATE,HV205_24,0.002814,-0.000179
+anemia_oms,2020,2025,0.050000,Logística,ATE,HV205_31,0.021564,0.006715
+anemia_oms,2020,2025,0.050000,Logística,ATE,HV205_32,0.244681,0.001377
+anemia_oms,2020,2025,0.050000,Logística,ATE,HV205_96,0.016889,-0.000999
+anemia_oms,2020,2025,0.050000,Logística,ATE,HV206_1,-0.188474,-0.000783
+anemia_oms,2020,2025,0.050000,Logística,ATE,edad_faltante,0.000000,0.000000
+anemia_oms,2020,2025,0.050000,Logística,ATE,HV040_faltante,0.000000,0.000000
+anemia_oms,2020,2025,0.050000,Logística,ATE,HV009_faltante,0.000000,0.000000
+anemia_oms,2020,2025,0.050000,Logística,ATE,V012_faltante,-0.037887,0.003453
+anemia_oms,2020,2025,0.050000,Logística,ATE,edad,0.047276,0.006083
+anemia_oms,2020,2025,0.050000,Logística,ATE,HV040,0.587801,-0.024661
+anemia_oms,2020,2025,0.050000,Logística,ATE,HV009,-0.042344,0.038979
+anemia_oms,2020,2025,0.050000,Logística,ATE,V012,-0.049516,-0.019581
+anemia_oms,2020,2025,0.050000,Logística,ATT,anio_2021,-0.027817,0.003692
+anemia_oms,2020,2025,0.050000,Logística,ATT,anio_2022,-0.012185,-0.006867
+anemia_oms,2020,2025,0.050000,Logística,ATT,anio_2023,-0.001748,-0.004503
+anemia_oms,2020,2025,0.050000,Logística,ATT,anio_2024,0.043928,0.004604
+anemia_oms,2020,2025,0.050000,Logística,ATT,anio_2025,0.055140,-0.002136
+anemia_oms,2020,2025,0.050000,Logística,ATT,departamento_Apurímac,0.111760,0.006448
+anemia_oms,2020,2025,0.050000,Logística,ATT,departamento_Arequipa,-0.053476,-0.002836
+anemia_oms,2020,2025,0.050000,Logística,ATT,departamento_Ayacucho,0.109235,0.002039
+anemia_oms,2020,2025,0.050000,Logística,ATT,departamento_Cajamarca,0.282623,0.016986
+anemia_oms,2020,2025,0.050000,Logística,ATT,departamento_Callao,-0.114997,-0.003426
+anemia_oms,2020,2025,0.050000,Logística,ATT,departamento_Cusco,0.048145,0.001384
+anemia_oms,2020,2025,0.050000,Logística,ATT,departamento_Huancavelica,0.161856,-0.005406
+anemia_oms,2020,2025,0.050000,Logística,ATT,departamento_Huánuco,0.151256,0.009427
+anemia_oms,2020,2025,0.050000,Logística,ATT,departamento_Ica,-0.112822,-0.006735
+anemia_oms,2020,2025,0.050000,Logística,ATT,departamento_Junín,0.025769,-0.017594
+anemia_oms,2020,2025,0.050000,Logística,ATT,departamento_La Libertad,-0.006983,0.006882
+anemia_oms,2020,2025,0.050000,Logística,ATT,departamento_Lambayeque,-0.093898,-0.011874
+anemia_oms,2020,2025,0.050000,Logística,ATT,departamento_Lima,-0.406537,-0.019476
+anemia_oms,2020,2025,0.050000,Logística,ATT,departamento_Loreto,0.050491,0.000242
+anemia_oms,2020,2025,0.050000,Logística,ATT,departamento_Madre de Dios,-0.055462,0.000735
+anemia_oms,2020,2025,0.050000,Logística,ATT,departamento_Moquegua,-0.027017,0.000016
+anemia_oms,2020,2025,0.050000,Logística,ATT,departamento_Pasco,0.081309,-0.013265
+anemia_oms,2020,2025,0.050000,Logística,ATT,departamento_Piura,0.031650,0.014774
+anemia_oms,2020,2025,0.050000,Logística,ATT,departamento_Puno,0.163939,-0.013981
+anemia_oms,2020,2025,0.050000,Logística,ATT,departamento_San Martín,0.014626,-0.012515
+anemia_oms,2020,2025,0.050000,Logística,ATT,departamento_Tacna,-0.051126,-0.001770
+anemia_oms,2020,2025,0.050000,Logística,ATT,departamento_Tumbes,-0.071887,-0.003375
+anemia_oms,2020,2025,0.050000,Logística,ATT,departamento_Ucayali,-0.088009,0.005019
+anemia_oms,2020,2025,0.050000,Logística,ATT,departamento_Áncash,0.069026,0.040516
+anemia_oms,2020,2025,0.050000,Logística,ATT,area_Urbana,-0.876416,-0.006512
+anemia_oms,2020,2025,0.050000,Logística,ATT,HC27_2,0.012541,0.010680
+anemia_oms,2020,2025,0.050000,Logística,ATT,V106_1,0.378331,-0.000078
+anemia_oms,2020,2025,0.050000,Logística,ATT,V106_2,0.136712,0.003887
+anemia_oms,2020,2025,0.050000,Logística,ATT,V106_3,-0.494408,-0.001840
+anemia_oms,2020,2025,0.050000,Logística,ATT,V106_Sin dato,-0.037887,-0.008010
+anemia_oms,2020,2025,0.050000,Logística,ATT,HV270_2,0.045149,-0.005814
+anemia_oms,2020,2025,0.050000,Logística,ATT,HV270_3,-0.270334,-0.005405
+anemia_oms,2020,2025,0.050000,Logística,ATT,HV270_4,-0.421405,-0.002517
+anemia_oms,2020,2025,0.050000,Logística,ATT,HV270_5,-0.424751,0.006171
+anemia_oms,2020,2025,0.050000,Logística,ATT,HV201_12,0.079432,0.008669
+anemia_oms,2020,2025,0.050000,Logística,ATT,HV201_13,0.045826,-0.003444
+anemia_oms,2020,2025,0.050000,Logística,ATT,HV201_21,0.042089,-0.007716
+anemia_oms,2020,2025,0.050000,Logística,ATT,HV201_22,0.072527,-0.006667
+anemia_oms,2020,2025,0.050000,Logística,ATT,HV201_41,0.145010,0.005013
+anemia_oms,2020,2025,0.050000,Logística,ATT,HV201_43,0.156081,-0.009392
+anemia_oms,2020,2025,0.050000,Logística,ATT,HV201_51,0.057556,-0.007094
+anemia_oms,2020,2025,0.050000,Logística,ATT,HV201_61,-0.041304,-0.009456
+anemia_oms,2020,2025,0.050000,Logística,ATT,HV201_71,-0.294089,0.006941
+anemia_oms,2020,2025,0.050000,Logística,ATT,HV201_96,0.102261,-0.003172
+anemia_oms,2020,2025,0.050000,Logística,ATT,HV205_12,0.011026,0.006786
+anemia_oms,2020,2025,0.050000,Logística,ATT,HV205_21,0.100989,-0.006423
+anemia_oms,2020,2025,0.050000,Logística,ATT,HV205_22,0.168693,0.005352
+anemia_oms,2020,2025,0.050000,Logística,ATT,HV205_23,0.381081,-0.009718
+anemia_oms,2020,2025,0.050000,Logística,ATT,HV205_24,0.002814,-0.005642
+anemia_oms,2020,2025,0.050000,Logística,ATT,HV205_31,0.021564,-0.008852
+anemia_oms,2020,2025,0.050000,Logística,ATT,HV205_32,0.244681,-0.005290
+anemia_oms,2020,2025,0.050000,Logística,ATT,HV205_96,0.016889,0.002598
+anemia_oms,2020,2025,0.050000,Logística,ATT,HV206_1,-0.188474,0.005376
+anemia_oms,2020,2025,0.050000,Logística,ATT,edad_faltante,0.000000,0.000000
+anemia_oms,2020,2025,0.050000,Logística,ATT,HV040_faltante,0.000000,0.000000
+anemia_oms,2020,2025,0.050000,Logística,ATT,HV009_faltante,0.000000,0.000000
+anemia_oms,2020,2025,0.050000,Logística,ATT,V012_faltante,-0.037887,-0.008010
+anemia_oms,2020,2025,0.050000,Logística,ATT,edad,0.047276,0.002298
+anemia_oms,2020,2025,0.050000,Logística,ATT,HV040,0.587801,0.013242
+anemia_oms,2020,2025,0.050000,Logística,ATT,HV009,-0.042344,-0.021689
+anemia_oms,2020,2025,0.050000,Logística,ATT,V012,-0.049516,0.020138
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,anio_2021,-0.028728,-0.017009
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,anio_2022,-0.010846,-0.009060
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,anio_2023,-0.004781,0.010478
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,anio_2024,0.047455,0.022582
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,anio_2025,0.055531,0.034503
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,departamento_Apurímac,0.112743,-0.007196
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,departamento_Arequipa,-0.049198,0.014879
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,departamento_Ayacucho,0.110461,-0.001284
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,departamento_Cajamarca,0.286323,0.033742
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,departamento_Callao,-0.110023,0.038679
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,departamento_Cusco,0.052886,-0.023609
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,departamento_Huancavelica,0.162569,0.021712
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,departamento_Huánuco,0.154136,0.026526
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,departamento_Ica,-0.112958,-0.004159
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,departamento_Junín,0.029180,-0.019609
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,departamento_La Libertad,-0.015389,-0.027148
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,departamento_Lambayeque,-0.107864,-0.031526
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,departamento_Lima,-0.405373,-0.003452
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,departamento_Loreto,0.051839,0.009209
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,departamento_Madre de Dios,-0.065350,-0.038310
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,departamento_Moquegua,-0.024186,0.014512
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,departamento_Pasco,0.082038,0.027310
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,departamento_Piura,0.039171,0.011237
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,departamento_Puno,0.165368,0.003282
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,departamento_San Martín,0.015839,-0.001202
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,departamento_Tacna,-0.051815,-0.029510
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,departamento_Tumbes,-0.074037,-0.008895
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,departamento_Ucayali,-0.105227,-0.037871
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,departamento_Áncash,0.075566,-0.016316
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,area_Urbana,-0.879867,-0.026711
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,HC27_2,0.010872,-0.009802
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,V106_1,0.380635,0.032732
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,V106_2,0.139944,0.021722
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,V106_3,-0.496456,-0.036887
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,V106_Sin dato,-0.045314,-0.030489
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,HV270_2,0.049730,-0.000962
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,HV270_3,-0.269042,-0.026765
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,HV270_4,-0.431653,-0.035263
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,HV270_5,-0.422467,-0.022770
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,HV201_12,0.081080,-0.006924
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,HV201_13,0.046932,0.017852
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,HV201_21,0.041678,-0.025945
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,HV201_22,0.073114,0.014027
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,HV201_41,0.145584,-0.013100
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,HV201_43,0.156923,0.012290
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,HV201_51,0.057917,0.006666
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,HV201_61,-0.040327,-0.009591
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,HV201_71,-0.316351,-0.044487
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,HV201_96,0.103408,-0.005297
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,HV205_12,0.012555,-0.019897
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,HV205_21,0.101507,0.023416
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,HV205_22,0.166691,-0.004012
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,HV205_23,0.383426,0.027425
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,HV205_24,0.002980,-0.006848
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,HV205_31,0.021888,0.007983
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,HV205_32,0.246221,0.016807
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,HV205_96,0.017152,-0.002917
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,HV206_1,-0.188630,0.012638
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,edad_faltante,0.000000,0.000000
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,HV040_faltante,0.000000,0.000000
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,HV009_faltante,0.000000,0.000000
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,V012_faltante,-0.045314,-0.030489
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,edad,0.049611,0.012573
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,HV040,0.598172,0.023014
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,HV009,-0.045294,0.010758
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATE,V012,-0.042025,0.003631
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,anio_2021,-0.028728,-0.008066
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,anio_2022,-0.010846,-0.011600
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,anio_2023,-0.004781,-0.007819
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,anio_2024,0.047455,0.034003
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,anio_2025,0.055531,0.024242
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,departamento_Apurímac,0.112743,-0.007660
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,departamento_Arequipa,-0.049198,-0.010373
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,departamento_Ayacucho,0.110461,-0.007711
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,departamento_Cajamarca,0.286323,0.048373
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,departamento_Callao,-0.110023,0.016283
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,departamento_Cusco,0.052886,-0.029997
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,departamento_Huancavelica,0.162569,0.022607
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,departamento_Huánuco,0.154136,0.036444
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,departamento_Ica,-0.112958,-0.019745
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,departamento_Junín,0.029180,-0.031800
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,departamento_La Libertad,-0.015389,-0.028428
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,departamento_Lambayeque,-0.107864,-0.034191
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,departamento_Lima,-0.405373,-0.022649
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,departamento_Loreto,0.051839,0.017641
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,departamento_Madre de Dios,-0.065350,-0.024910
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,departamento_Moquegua,-0.024186,0.001525
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,departamento_Pasco,0.082038,0.015819
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,departamento_Piura,0.039171,0.020850
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,departamento_Puno,0.165368,-0.010408
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,departamento_San Martín,0.015839,-0.001126
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,departamento_Tacna,-0.051815,-0.023863
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,departamento_Tumbes,-0.074037,-0.010949
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,departamento_Ucayali,-0.105227,-0.026297
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,departamento_Áncash,0.075566,0.022295
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,area_Urbana,-0.879867,-0.017673
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,HC27_2,0.010872,0.005739
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,V106_1,0.380635,0.024454
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,V106_2,0.139944,0.016738
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,V106_3,-0.496456,-0.028539
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,V106_Sin dato,-0.045314,-0.034330
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,HV270_2,0.049730,-0.027665
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,HV270_3,-0.269042,-0.031513
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,HV270_4,-0.431653,-0.029764
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,HV270_5,-0.422467,-0.020684
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,HV201_12,0.081080,-0.001885
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,HV201_13,0.046932,0.012105
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,HV201_21,0.041678,-0.037841
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,HV201_22,0.073114,0.007732
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,HV201_41,0.145584,-0.025736
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,HV201_43,0.156923,0.005444
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,HV201_51,0.057917,0.002103
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,HV201_61,-0.040327,-0.020668
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,HV201_71,-0.316351,-0.025206
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,HV201_96,0.103408,-0.022595
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,HV205_12,0.012555,-0.019894
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,HV205_21,0.101507,0.010914
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,HV205_22,0.166691,-0.000088
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,HV205_23,0.383426,0.012214
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,HV205_24,0.002980,-0.014941
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,HV205_31,0.021888,-0.001107
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,HV205_32,0.246221,-0.003899
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,HV205_96,0.017152,0.002938
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,HV206_1,-0.188630,0.028549
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,edad_faltante,0.000000,0.000000
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,HV040_faltante,0.000000,0.000000
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,HV009_faltante,0.000000,0.000000
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,V012_faltante,-0.045314,-0.034330
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,edad,0.049611,0.006273
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,HV040,0.598172,0.017390
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,HV009,-0.045294,-0.023356
+anemia_oms,2020,2025,0.050000,Gradient boosting,ATT,V012,-0.042025,0.024705
+anemia_oms,2025,2025,0.050000,Logística,ATE,departamento_Apurímac,0.077830,-0.013319
+anemia_oms,2025,2025,0.050000,Logística,ATE,departamento_Arequipa,-0.081963,-0.010368
+anemia_oms,2025,2025,0.050000,Logística,ATE,departamento_Ayacucho,0.097922,-0.007831
+anemia_oms,2025,2025,0.050000,Logística,ATE,departamento_Cajamarca,0.249987,-0.013951
+anemia_oms,2025,2025,0.050000,Logística,ATE,departamento_Callao,-0.138669,-0.009406
+anemia_oms,2025,2025,0.050000,Logística,ATE,departamento_Cusco,0.077601,-0.018383
+anemia_oms,2025,2025,0.050000,Logística,ATE,departamento_Huancavelica,0.164133,-0.007100
+anemia_oms,2025,2025,0.050000,Logística,ATE,departamento_Huánuco,0.164199,-0.014483
+anemia_oms,2025,2025,0.050000,Logística,ATE,departamento_Ica,-0.124424,0.000703
+anemia_oms,2025,2025,0.050000,Logística,ATE,departamento_Junín,0.017185,-0.001828
+anemia_oms,2025,2025,0.050000,Logística,ATE,departamento_La Libertad,-0.008039,-0.019911
+anemia_oms,2025,2025,0.050000,Logística,ATE,departamento_Lambayeque,-0.031104,0.000538
+anemia_oms,2025,2025,0.050000,Logística,ATE,departamento_Lima,-0.414939,0.063091
+anemia_oms,2025,2025,0.050000,Logística,ATE,departamento_Loreto,0.028765,-0.011096
+anemia_oms,2025,2025,0.050000,Logística,ATE,departamento_Madre de Dios,-0.071924,-0.009468
+anemia_oms,2025,2025,0.050000,Logística,ATE,departamento_Moquegua,-0.020477,0.006919
+anemia_oms,2025,2025,0.050000,Logística,ATE,departamento_Pasco,0.078652,-0.005494
+anemia_oms,2025,2025,0.050000,Logística,ATE,departamento_Piura,0.039586,-0.000155
+anemia_oms,2025,2025,0.050000,Logística,ATE,departamento_Puno,0.172490,-0.005051
+anemia_oms,2025,2025,0.050000,Logística,ATE,departamento_San Martín,0.010094,-0.010084
+anemia_oms,2025,2025,0.050000,Logística,ATE,departamento_Tacna,-0.028580,-0.002540
+anemia_oms,2025,2025,0.050000,Logística,ATE,departamento_Tumbes,-0.082906,0.004743
+anemia_oms,2025,2025,0.050000,Logística,ATE,departamento_Ucayali,-0.116009,-0.008025
+anemia_oms,2025,2025,0.050000,Logística,ATE,departamento_Áncash,0.110904,-0.012352
+anemia_oms,2025,2025,0.050000,Logística,ATE,area_Urbana,-0.857897,0.013799
+anemia_oms,2025,2025,0.050000,Logística,ATE,HC27_2,0.014170,-0.013522
+anemia_oms,2025,2025,0.050000,Logística,ATE,V106_1,0.348194,-0.015958
+anemia_oms,2025,2025,0.050000,Logística,ATE,V106_2,0.148158,-0.004606
+anemia_oms,2025,2025,0.050000,Logística,ATE,V106_3,-0.442405,0.019973
+anemia_oms,2025,2025,0.050000,Logística,ATE,V106_Sin dato,-0.062080,-0.004411
+anemia_oms,2025,2025,0.050000,Logística,ATE,HV270_2,0.042665,-0.005575
+anemia_oms,2025,2025,0.050000,Logística,ATE,HV270_3,-0.285844,-0.011348
+anemia_oms,2025,2025,0.050000,Logística,ATE,HV270_4,-0.387759,0.012038
+anemia_oms,2025,2025,0.050000,Logística,ATE,HV270_5,-0.418235,0.032375
+anemia_oms,2025,2025,0.050000,Logística,ATE,HV201_12,0.074059,-0.001701
+anemia_oms,2025,2025,0.050000,Logística,ATE,HV201_13,0.025805,-0.001561
+anemia_oms,2025,2025,0.050000,Logística,ATE,HV201_21,0.047642,-0.005689
+anemia_oms,2025,2025,0.050000,Logística,ATE,HV201_22,0.106638,0.002022
+anemia_oms,2025,2025,0.050000,Logística,ATE,HV201_41,0.108985,-0.014458
+anemia_oms,2025,2025,0.050000,Logística,ATE,HV201_43,0.094727,0.001989
+anemia_oms,2025,2025,0.050000,Logística,ATE,HV201_51,0.078846,-0.007323
+anemia_oms,2025,2025,0.050000,Logística,ATE,HV201_61,-0.049058,0.026156
+anemia_oms,2025,2025,0.050000,Logística,ATE,HV201_71,-0.361424,-0.000070
+anemia_oms,2025,2025,0.050000,Logística,ATE,HV201_96,0.071352,-0.000679
+anemia_oms,2025,2025,0.050000,Logística,ATE,HV205_12,-0.030122,-0.001065
+anemia_oms,2025,2025,0.050000,Logística,ATE,HV205_21,0.083854,-0.000390
+anemia_oms,2025,2025,0.050000,Logística,ATE,HV205_22,0.138396,-0.002079
+anemia_oms,2025,2025,0.050000,Logística,ATE,HV205_23,0.371415,-0.009840
+anemia_oms,2025,2025,0.050000,Logística,ATE,HV205_24,-0.004115,-0.002325
+anemia_oms,2025,2025,0.050000,Logística,ATE,HV205_31,0.014920,-0.004494
+anemia_oms,2025,2025,0.050000,Logística,ATE,HV205_32,0.237015,-0.000964
+anemia_oms,2025,2025,0.050000,Logística,ATE,HV205_96,0.038130,0.017005
+anemia_oms,2025,2025,0.050000,Logística,ATE,HV206_1,-0.117869,-0.005254
+anemia_oms,2025,2025,0.050000,Logística,ATE,edad_faltante,0.000000,0.000000
+anemia_oms,2025,2025,0.050000,Logística,ATE,HV040_faltante,0.000000,0.000000
+anemia_oms,2025,2025,0.050000,Logística,ATE,HV009_faltante,0.000000,0.000000
+anemia_oms,2025,2025,0.050000,Logística,ATE,V012_faltante,-0.062080,-0.004411
+anemia_oms,2025,2025,0.050000,Logística,ATE,edad,0.067433,0.002431
+anemia_oms,2025,2025,0.050000,Logística,ATE,HV040,0.565266,-0.033606
+anemia_oms,2025,2025,0.050000,Logística,ATE,HV009,-0.037691,0.032230
+anemia_oms,2025,2025,0.050000,Logística,ATE,V012,-0.047437,-0.007348
+anemia_oms,2025,2025,0.050000,Logística,ATT,departamento_Apurímac,0.077830,0.011153
+anemia_oms,2025,2025,0.050000,Logística,ATT,departamento_Arequipa,-0.081963,-0.001002
+anemia_oms,2025,2025,0.050000,Logística,ATT,departamento_Ayacucho,0.097922,0.006840
+anemia_oms,2025,2025,0.050000,Logística,ATT,departamento_Cajamarca,0.249987,0.008296
+anemia_oms,2025,2025,0.050000,Logística,ATT,departamento_Callao,-0.138669,-0.003082
+anemia_oms,2025,2025,0.050000,Logística,ATT,departamento_Cusco,0.077601,-0.002443
+anemia_oms,2025,2025,0.050000,Logística,ATT,departamento_Huancavelica,0.164133,-0.009098
+anemia_oms,2025,2025,0.050000,Logística,ATT,departamento_Huánuco,0.164199,0.003090
+anemia_oms,2025,2025,0.050000,Logística,ATT,departamento_Ica,-0.124424,-0.004210
+anemia_oms,2025,2025,0.050000,Logística,ATT,departamento_Junín,0.017185,-0.033393
+anemia_oms,2025,2025,0.050000,Logística,ATT,departamento_La Libertad,-0.008039,-0.017296
+anemia_oms,2025,2025,0.050000,Logística,ATT,departamento_Lambayeque,-0.031104,-0.008799
+anemia_oms,2025,2025,0.050000,Logística,ATT,departamento_Lima,-0.414939,-0.033843
+anemia_oms,2025,2025,0.050000,Logística,ATT,departamento_Loreto,0.028765,-0.010115
+anemia_oms,2025,2025,0.050000,Logística,ATT,departamento_Madre de Dios,-0.071924,-0.003580
+anemia_oms,2025,2025,0.050000,Logística,ATT,departamento_Moquegua,-0.020477,-0.001263
+anemia_oms,2025,2025,0.050000,Logística,ATT,departamento_Pasco,0.078652,-0.009454
+anemia_oms,2025,2025,0.050000,Logística,ATT,departamento_Piura,0.039586,0.037402
+anemia_oms,2025,2025,0.050000,Logística,ATT,departamento_Puno,0.172490,0.007132
+anemia_oms,2025,2025,0.050000,Logística,ATT,departamento_San Martín,0.010094,-0.008849
+anemia_oms,2025,2025,0.050000,Logística,ATT,departamento_Tacna,-0.028580,-0.006669
+anemia_oms,2025,2025,0.050000,Logística,ATT,departamento_Tumbes,-0.082906,-0.002398
+anemia_oms,2025,2025,0.050000,Logística,ATT,departamento_Ucayali,-0.116009,-0.013837
+anemia_oms,2025,2025,0.050000,Logística,ATT,departamento_Áncash,0.110904,0.046167
+anemia_oms,2025,2025,0.050000,Logística,ATT,area_Urbana,-0.857897,-0.012026
+anemia_oms,2025,2025,0.050000,Logística,ATT,HC27_2,0.014170,0.012041
+anemia_oms,2025,2025,0.050000,Logística,ATT,V106_1,0.348194,0.006252
+anemia_oms,2025,2025,0.050000,Logística,ATT,V106_2,0.148158,0.019748
+anemia_oms,2025,2025,0.050000,Logística,ATT,V106_3,-0.442405,-0.031204
+anemia_oms,2025,2025,0.050000,Logística,ATT,V106_Sin dato,-0.062080,-0.001103
+anemia_oms,2025,2025,0.050000,Logística,ATT,HV270_2,0.042665,-0.006917
+anemia_oms,2025,2025,0.050000,Logística,ATT,HV270_3,-0.285844,-0.011560
+anemia_oms,2025,2025,0.050000,Logística,ATT,HV270_4,-0.387759,-0.009096
+anemia_oms,2025,2025,0.050000,Logística,ATT,HV270_5,-0.418235,0.007819
+anemia_oms,2025,2025,0.050000,Logística,ATT,HV201_12,0.074059,0.001427
+anemia_oms,2025,2025,0.050000,Logística,ATT,HV201_13,0.025805,0.007017
+anemia_oms,2025,2025,0.050000,Logística,ATT,HV201_21,0.047642,-0.030945
+anemia_oms,2025,2025,0.050000,Logística,ATT,HV201_22,0.106638,0.011215
+anemia_oms,2025,2025,0.050000,Logística,ATT,HV201_41,0.108985,-0.008487
+anemia_oms,2025,2025,0.050000,Logística,ATT,HV201_43,0.094727,-0.006217
+anemia_oms,2025,2025,0.050000,Logística,ATT,HV201_51,0.078846,-0.011127
+anemia_oms,2025,2025,0.050000,Logística,ATT,HV201_61,-0.049058,-0.012791
+anemia_oms,2025,2025,0.050000,Logística,ATT,HV201_71,-0.361424,0.010462
+anemia_oms,2025,2025,0.050000,Logística,ATT,HV201_96,0.071352,0.007152
+anemia_oms,2025,2025,0.050000,Logística,ATT,HV205_12,-0.030122,0.003675
+anemia_oms,2025,2025,0.050000,Logística,ATT,HV205_21,0.083854,-0.006348
+anemia_oms,2025,2025,0.050000,Logística,ATT,HV205_22,0.138396,-0.026316
+anemia_oms,2025,2025,0.050000,Logística,ATT,HV205_23,0.371415,-0.013752
+anemia_oms,2025,2025,0.050000,Logística,ATT,HV205_24,-0.004115,-0.007231
+anemia_oms,2025,2025,0.050000,Logística,ATT,HV205_31,0.014920,-0.000077
+anemia_oms,2025,2025,0.050000,Logística,ATT,HV205_32,0.237015,0.026124
+anemia_oms,2025,2025,0.050000,Logística,ATT,HV205_96,0.038130,0.033591
+anemia_oms,2025,2025,0.050000,Logística,ATT,HV206_1,-0.117869,0.014550
+anemia_oms,2025,2025,0.050000,Logística,ATT,edad_faltante,0.000000,0.000000
+anemia_oms,2025,2025,0.050000,Logística,ATT,HV040_faltante,0.000000,0.000000
+anemia_oms,2025,2025,0.050000,Logística,ATT,HV009_faltante,0.000000,0.000000
+anemia_oms,2025,2025,0.050000,Logística,ATT,V012_faltante,-0.062080,-0.001103
+anemia_oms,2025,2025,0.050000,Logística,ATT,edad,0.067433,-0.024422
+anemia_oms,2025,2025,0.050000,Logística,ATT,HV040,0.565266,0.017114
+anemia_oms,2025,2025,0.050000,Logística,ATT,HV009,-0.037691,-0.044547
+anemia_oms,2025,2025,0.050000,Logística,ATT,V012,-0.047437,0.007996
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATE,departamento_Apurímac,0.079858,-0.028972
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATE,departamento_Arequipa,-0.077935,-0.035779
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATE,departamento_Ayacucho,0.100603,0.002662
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATE,departamento_Cajamarca,0.253218,0.021688
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATE,departamento_Callao,-0.139279,-0.022599
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATE,departamento_Cusco,0.083251,-0.029876
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATE,departamento_Huancavelica,0.165340,0.029634
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATE,departamento_Huánuco,0.167483,0.013470
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATE,departamento_Ica,-0.133812,-0.023414
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATE,departamento_Junín,0.019900,-0.024951
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATE,departamento_La Libertad,-0.007732,-0.051174
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATE,departamento_Lambayeque,-0.029682,0.001971
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATE,departamento_Lima,-0.429672,0.003923
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATE,departamento_Loreto,0.032235,0.033164
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATE,departamento_Madre de Dios,-0.081595,-0.044377
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATE,departamento_Moquegua,-0.017515,0.019476
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATE,departamento_Pasco,0.080288,0.033702
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATE,departamento_Piura,0.049436,0.035465
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATE,departamento_Puno,0.175119,0.021824
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATE,departamento_San Martín,0.016114,-0.004460
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATE,departamento_Tacna,-0.025320,0.003565
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATE,departamento_Tumbes,-0.082767,-0.010979
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATE,departamento_Ucayali,-0.123111,-0.041764
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATE,departamento_Áncash,0.115128,0.002116
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATE,area_Urbana,-0.867267,-0.027743
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATE,HC27_2,0.018029,-0.002023
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATE,V106_1,0.355072,0.028815
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATE,V106_2,0.162984,0.036767
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATE,V106_3,-0.452889,-0.040866
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATE,V106_Sin dato,-0.086028,-0.036873
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATE,HV270_2,0.053281,0.008263
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATE,HV270_3,-0.277055,-0.034429
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATE,HV270_4,-0.387363,-0.039355
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATE,HV270_5,-0.449207,-0.039020
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATE,HV201_12,0.077920,0.005317
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATE,HV201_13,0.028083,0.019551
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATE,HV201_21,0.048341,-0.024890
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATE,HV201_22,0.107918,0.043348
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATE,HV201_41,0.110720,-0.047887
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATE,HV201_43,0.097016,0.018753
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATE,HV201_51,0.079659,0.018717
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATE,HV201_61,-0.047514,-0.008942
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATE,HV201_71,-0.392431,-0.055857
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATE,HV201_96,0.074178,-0.020117
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATE,HV205_12,-0.025591,-0.025661
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATE,HV205_21,0.087111,0.026329
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATE,HV205_22,0.139375,-0.021928
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATE,HV205_23,0.377219,0.023703
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATE,HV205_24,-0.003903,-0.001417
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATE,HV205_31,0.015564,-0.013469
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATE,HV205_32,0.240893,0.024501
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATE,HV205_96,0.038287,0.022364
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATE,HV206_1,-0.120863,0.007354
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATE,edad_faltante,0.000000,0.000000
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATE,HV040_faltante,0.000000,0.000000
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATE,HV009_faltante,0.000000,0.000000
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATE,V012_faltante,-0.086028,-0.036873
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATE,edad,0.067183,0.006167
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATE,HV040,0.577998,0.004369
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATE,HV009,-0.039633,-0.000716
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATE,V012,-0.044061,0.003436
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATT,departamento_Apurímac,0.079858,-0.021790
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATT,departamento_Arequipa,-0.077935,-0.041969
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATT,departamento_Ayacucho,0.100603,0.008882
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATT,departamento_Cajamarca,0.253218,0.032028
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATT,departamento_Callao,-0.139279,-0.012272
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATT,departamento_Cusco,0.083251,-0.025733
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATT,departamento_Huancavelica,0.165340,0.035360
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATT,departamento_Huánuco,0.167483,0.028001
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATT,departamento_Ica,-0.133812,-0.019756
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATT,departamento_Junín,0.019900,-0.060593
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATT,departamento_La Libertad,-0.007732,-0.059090
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATT,departamento_Lambayeque,-0.029682,-0.007618
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATT,departamento_Lima,-0.429672,-0.033348
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATT,departamento_Loreto,0.032235,0.012953
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATT,departamento_Madre de Dios,-0.081595,-0.029999
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATT,departamento_Moquegua,-0.017515,0.003684
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATT,departamento_Pasco,0.080288,0.021821
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATT,departamento_Piura,0.049436,0.045579
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATT,departamento_Puno,0.175119,0.022810
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATT,departamento_San Martín,0.016114,-0.013042
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATT,departamento_Tacna,-0.025320,-0.003216
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATT,departamento_Tumbes,-0.082767,-0.010738
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATT,departamento_Ucayali,-0.123111,-0.046022
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATT,departamento_Áncash,0.115128,0.039604
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATT,area_Urbana,-0.867267,-0.010709
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATT,HC27_2,0.018029,0.018577
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATT,V106_1,0.355072,0.025763
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATT,V106_2,0.162984,0.023653
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATT,V106_3,-0.452889,-0.027543
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATT,V106_Sin dato,-0.086028,-0.040807
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATT,HV270_2,0.053281,-0.032230
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATT,HV270_3,-0.277055,-0.038984
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATT,HV270_4,-0.387363,-0.037719
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATT,HV270_5,-0.449207,-0.022502
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATT,HV201_12,0.077920,0.002919
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATT,HV201_13,0.028083,0.015136
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATT,HV201_21,0.048341,-0.046931
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATT,HV201_22,0.107918,0.060156
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATT,HV201_41,0.110720,-0.071335
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATT,HV201_43,0.097016,-0.000653
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATT,HV201_51,0.079659,0.021953
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATT,HV201_61,-0.047514,-0.027180
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATT,HV201_71,-0.392431,-0.030375
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATT,HV201_96,0.074178,-0.037444
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATT,HV205_12,-0.025591,-0.027628
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATT,HV205_21,0.087111,0.010382
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATT,HV205_22,0.139375,-0.044018
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATT,HV205_23,0.377219,0.003590
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATT,HV205_24,-0.003903,0.000943
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATT,HV205_31,0.015564,-0.019296
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATT,HV205_32,0.240893,0.017389
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATT,HV205_96,0.038287,0.041413
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATT,HV206_1,-0.120863,0.057259
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATT,edad_faltante,0.000000,0.000000
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATT,HV040_faltante,0.000000,0.000000
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATT,HV009_faltante,0.000000,0.000000
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATT,V012_faltante,-0.086028,-0.040807
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATT,edad,0.067183,0.001013
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATT,HV040,0.577998,0.011994
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATT,HV009,-0.039633,-0.067989
+anemia_oms,2025,2025,0.050000,Gradient boosting,ATT,V012,-0.044061,0.029805
+obesidad,2022,2025,0.050000,Logística,ATE,anio_2023,-0.030004,0.020424
+obesidad,2022,2025,0.050000,Logística,ATE,anio_2024,0.029614,-0.014516
+obesidad,2022,2025,0.050000,Logística,ATE,anio_2025,0.046841,0.010478
+obesidad,2022,2025,0.050000,Logística,ATE,departamento_Apurímac,0.105208,-0.007268
+obesidad,2022,2025,0.050000,Logística,ATE,departamento_Arequipa,-0.064540,-0.005326
+obesidad,2022,2025,0.050000,Logística,ATE,departamento_Ayacucho,0.118399,-0.005154
+obesidad,2022,2025,0.050000,Logística,ATE,departamento_Cajamarca,0.272516,-0.006347
+obesidad,2022,2025,0.050000,Logística,ATE,departamento_Callao,-0.112462,0.004562
+obesidad,2022,2025,0.050000,Logística,ATE,departamento_Cusco,0.048063,-0.017945
+obesidad,2022,2025,0.050000,Logística,ATE,departamento_Huancavelica,0.166113,-0.005674
+obesidad,2022,2025,0.050000,Logística,ATE,departamento_Huánuco,0.149906,-0.008306
+obesidad,2022,2025,0.050000,Logística,ATE,departamento_Ica,-0.117067,0.014699
+obesidad,2022,2025,0.050000,Logística,ATE,departamento_Junín,0.016953,-0.003402
+obesidad,2022,2025,0.050000,Logística,ATE,departamento_La Libertad,-0.009721,-0.005005
+obesidad,2022,2025,0.050000,Logística,ATE,departamento_Lambayeque,-0.076421,0.013903
+obesidad,2022,2025,0.050000,Logística,ATE,departamento_Lima,-0.400693,0.038381
+obesidad,2022,2025,0.050000,Logística,ATE,departamento_Loreto,0.052726,-0.012233
+obesidad,2022,2025,0.050000,Logística,ATE,departamento_Madre de Dios,-0.062171,-0.003114
+obesidad,2022,2025,0.050000,Logística,ATE,departamento_Moquegua,-0.021404,0.002407
+obesidad,2022,2025,0.050000,Logística,ATE,departamento_Pasco,0.075857,-0.004645
+obesidad,2022,2025,0.050000,Logística,ATE,departamento_Piura,0.023739,-0.008110
+obesidad,2022,2025,0.050000,Logística,ATE,departamento_Puno,0.171960,-0.007790
+obesidad,2022,2025,0.050000,Logística,ATE,departamento_San Martín,0.008224,-0.007340
+obesidad,2022,2025,0.050000,Logística,ATE,departamento_Tacna,-0.044809,-0.002126
+obesidad,2022,2025,0.050000,Logística,ATE,departamento_Tumbes,-0.083079,0.004927
+obesidad,2022,2025,0.050000,Logística,ATE,departamento_Ucayali,-0.101966,-0.006291
+obesidad,2022,2025,0.050000,Logística,ATE,departamento_Áncash,0.075860,-0.015879
+obesidad,2022,2025,0.050000,Logística,ATE,area_Urbana,-0.870089,0.006595
+obesidad,2022,2025,0.050000,Logística,ATE,HC27_2,0.009785,-0.008766
+obesidad,2022,2025,0.050000,Logística,ATE,V106_1,0.356348,0.000467
+obesidad,2022,2025,0.050000,Logística,ATE,V106_2,0.161092,0.001817
+obesidad,2022,2025,0.050000,Logística,ATE,V106_3,-0.490969,-0.004811
+obesidad,2022,2025,0.050000,Logística,ATE,V106_Sin dato,-0.038621,0.006085
+obesidad,2022,2025,0.050000,Logística,ATE,HV270_2,0.036516,-0.002468
+obesidad,2022,2025,0.050000,Logística,ATE,HV270_3,-0.265957,-0.001402
+obesidad,2022,2025,0.050000,Logística,ATE,HV270_4,-0.423361,-0.005233
+obesidad,2022,2025,0.050000,Logística,ATE,HV270_5,-0.423899,0.017189
+obesidad,2022,2025,0.050000,Logística,ATE,HV201_12,0.084745,-0.002613
+obesidad,2022,2025,0.050000,Logística,ATE,HV201_13,0.044913,0.000599
+obesidad,2022,2025,0.050000,Logística,ATE,HV201_21,0.051664,-0.007257
+obesidad,2022,2025,0.050000,Logística,ATE,HV201_22,0.060999,0.002570
+obesidad,2022,2025,0.050000,Logística,ATE,HV201_41,0.139530,-0.000704
+obesidad,2022,2025,0.050000,Logística,ATE,HV201_43,0.156412,-0.002579
+obesidad,2022,2025,0.050000,Logística,ATE,HV201_51,0.061733,0.000302
+obesidad,2022,2025,0.050000,Logística,ATE,HV201_61,-0.038355,0.005239
+obesidad,2022,2025,0.050000,Logística,ATE,HV201_71,-0.322111,-0.010913
+obesidad,2022,2025,0.050000,Logística,ATE,HV201_96,0.107885,0.002407
+obesidad,2022,2025,0.050000,Logística,ATE,HV205_12,0.012752,-0.001737
+obesidad,2022,2025,0.050000,Logística,ATE,HV205_21,0.091878,0.001479
+obesidad,2022,2025,0.050000,Logística,ATE,HV205_22,0.152465,-0.001147
+obesidad,2022,2025,0.050000,Logística,ATE,HV205_23,0.372781,-0.002401
+obesidad,2022,2025,0.050000,Logística,ATE,HV205_24,0.013759,-0.001207
+obesidad,2022,2025,0.050000,Logística,ATE,HV205_31,0.017203,0.006157
+obesidad,2022,2025,0.050000,Logística,ATE,HV205_32,0.246240,0.001335
+obesidad,2022,2025,0.050000,Logística,ATE,HV205_96,0.011785,-0.001837
+obesidad,2022,2025,0.050000,Logística,ATE,HV206_1,-0.175983,-0.003260
+obesidad,2022,2025,0.050000,Logística,ATE,edad_faltante,0.000000,0.000000
+obesidad,2022,2025,0.050000,Logística,ATE,HV040_faltante,0.000000,0.000000
+obesidad,2022,2025,0.050000,Logística,ATE,HV009_faltante,0.000000,0.000000
+obesidad,2022,2025,0.050000,Logística,ATE,V012_faltante,-0.038621,0.006085
+obesidad,2022,2025,0.050000,Logística,ATE,edad,0.042283,0.005168
+obesidad,2022,2025,0.050000,Logística,ATE,HV040,0.578599,-0.027941
+obesidad,2022,2025,0.050000,Logística,ATE,HV009,-0.027634,0.047294
+obesidad,2022,2025,0.050000,Logística,ATE,V012,-0.047140,-0.017115
+obesidad,2022,2025,0.050000,Logística,ATT,anio_2023,-0.030004,-0.002515
+obesidad,2022,2025,0.050000,Logística,ATT,anio_2024,0.029614,0.005691
+obesidad,2022,2025,0.050000,Logística,ATT,anio_2025,0.046841,0.001008
+obesidad,2022,2025,0.050000,Logística,ATT,departamento_Apurímac,0.105208,0.009638
+obesidad,2022,2025,0.050000,Logística,ATT,departamento_Arequipa,-0.064540,-0.006490
+obesidad,2022,2025,0.050000,Logística,ATT,departamento_Ayacucho,0.118399,0.004506
+obesidad,2022,2025,0.050000,Logística,ATT,departamento_Cajamarca,0.272516,0.019230
+obesidad,2022,2025,0.050000,Logística,ATT,departamento_Callao,-0.112462,-0.003734
+obesidad,2022,2025,0.050000,Logística,ATT,departamento_Cusco,0.048063,0.006541
+obesidad,2022,2025,0.050000,Logística,ATT,departamento_Huancavelica,0.166113,-0.005626
+obesidad,2022,2025,0.050000,Logística,ATT,departamento_Huánuco,0.149906,0.004282
+obesidad,2022,2025,0.050000,Logística,ATT,departamento_Ica,-0.117067,-0.006190
+obesidad,2022,2025,0.050000,Logística,ATT,departamento_Junín,0.016953,-0.018635
+obesidad,2022,2025,0.050000,Logística,ATT,departamento_La Libertad,-0.009721,-0.000564
+obesidad,2022,2025,0.050000,Logística,ATT,departamento_Lambayeque,-0.076421,-0.017184
+obesidad,2022,2025,0.050000,Logística,ATT,departamento_Lima,-0.400693,-0.020511
+obesidad,2022,2025,0.050000,Logística,ATT,departamento_Loreto,0.052726,0.005603
+obesidad,2022,2025,0.050000,Logística,ATT,departamento_Madre de Dios,-0.062171,-0.000118
+obesidad,2022,2025,0.050000,Logística,ATT,departamento_Moquegua,-0.021404,-0.001398
+obesidad,2022,2025,0.050000,Logística,ATT,departamento_Pasco,0.075857,-0.013384
+obesidad,2022,2025,0.050000,Logística,ATT,departamento_Piura,0.023739,0.010877
+obesidad,2022,2025,0.050000,Logística,ATT,departamento_Puno,0.171960,-0.004198
+obesidad,2022,2025,0.050000,Logística,ATT,departamento_San Martín,0.008224,-0.011787
+obesidad,2022,2025,0.050000,Logística,ATT,departamento_Tacna,-0.044809,-0.003747
+obesidad,2022,2025,0.050000,Logística,ATT,departamento_Tumbes,-0.083079,-0.002767
+obesidad,2022,2025,0.050000,Logística,ATT,departamento_Ucayali,-0.101966,0.002748
+obesidad,2022,2025,0.050000,Logística,ATT,departamento_Áncash,0.075860,0.040927
+obesidad,2022,2025,0.050000,Logística,ATT,area_Urbana,-0.870089,-0.010722
+obesidad,2022,2025,0.050000,Logística,ATT,HC27_2,0.009785,0.008986
+obesidad,2022,2025,0.050000,Logística,ATT,V106_1,0.356348,-0.004476
+obesidad,2022,2025,0.050000,Logística,ATT,V106_2,0.161092,0.012511
+obesidad,2022,2025,0.050000,Logística,ATT,V106_3,-0.490969,-0.005008
+obesidad,2022,2025,0.050000,Logística,ATT,V106_Sin dato,-0.038621,-0.010812
+obesidad,2022,2025,0.050000,Logística,ATT,HV270_2,0.036516,-0.004933
+obesidad,2022,2025,0.050000,Logística,ATT,HV270_3,-0.265957,-0.005638
+obesidad,2022,2025,0.050000,Logística,ATT,HV270_4,-0.423361,-0.002750
+obesidad,2022,2025,0.050000,Logística,ATT,HV270_5,-0.423899,0.004848
+obesidad,2022,2025,0.050000,Logística,ATT,HV201_12,0.084745,0.002771
+obesidad,2022,2025,0.050000,Logística,ATT,HV201_13,0.044913,-0.008493
+obesidad,2022,2025,0.050000,Logística,ATT,HV201_21,0.051664,-0.011297
+obesidad,2022,2025,0.050000,Logística,ATT,HV201_22,0.060999,-0.002231
+obesidad,2022,2025,0.050000,Logística,ATT,HV201_41,0.139530,0.007319
+obesidad,2022,2025,0.050000,Logística,ATT,HV201_43,0.156412,-0.009743
+obesidad,2022,2025,0.050000,Logística,ATT,HV201_51,0.061733,-0.003862
+obesidad,2022,2025,0.050000,Logística,ATT,HV201_61,-0.038355,-0.007789
+obesidad,2022,2025,0.050000,Logística,ATT,HV201_71,-0.322111,0.006370
+obesidad,2022,2025,0.050000,Logística,ATT,HV201_96,0.107885,-0.005696
+obesidad,2022,2025,0.050000,Logística,ATT,HV205_12,0.012752,0.005503
+obesidad,2022,2025,0.050000,Logística,ATT,HV205_21,0.091878,-0.002340
+obesidad,2022,2025,0.050000,Logística,ATT,HV205_22,0.152465,0.009162
+obesidad,2022,2025,0.050000,Logística,ATT,HV205_23,0.372781,-0.010196
+obesidad,2022,2025,0.050000,Logística,ATT,HV205_24,0.013759,-0.003466
+obesidad,2022,2025,0.050000,Logística,ATT,HV205_31,0.017203,-0.005887
+obesidad,2022,2025,0.050000,Logística,ATT,HV205_32,0.246240,-0.006884
+obesidad,2022,2025,0.050000,Logística,ATT,HV205_96,0.011785,-0.001015
+obesidad,2022,2025,0.050000,Logística,ATT,HV206_1,-0.175983,0.004234
+obesidad,2022,2025,0.050000,Logística,ATT,edad_faltante,0.000000,0.000000
+obesidad,2022,2025,0.050000,Logística,ATT,HV040_faltante,0.000000,0.000000
+obesidad,2022,2025,0.050000,Logística,ATT,HV009_faltante,0.000000,0.000000
+obesidad,2022,2025,0.050000,Logística,ATT,V012_faltante,-0.038621,-0.010812
+obesidad,2022,2025,0.050000,Logística,ATT,edad,0.042283,0.000905
+obesidad,2022,2025,0.050000,Logística,ATT,HV040,0.578599,0.018216
+obesidad,2022,2025,0.050000,Logística,ATT,HV009,-0.027634,-0.028583
+obesidad,2022,2025,0.050000,Logística,ATT,V012,-0.047140,0.014848
+obesidad,2022,2025,0.100000,Logística,ATE,anio_2023,-0.034247,-0.006724
+obesidad,2022,2025,0.100000,Logística,ATE,anio_2024,0.036855,0.008389
+obesidad,2022,2025,0.100000,Logística,ATE,anio_2025,0.037425,0.002903
+obesidad,2022,2025,0.100000,Logística,ATE,departamento_Apurímac,0.092343,-0.004195
+obesidad,2022,2025,0.100000,Logística,ATE,departamento_Arequipa,-0.072405,0.007510
+obesidad,2022,2025,0.100000,Logística,ATE,departamento_Ayacucho,0.099619,-0.003944
+obesidad,2022,2025,0.100000,Logística,ATE,departamento_Cajamarca,0.251359,-0.001952
+obesidad,2022,2025,0.100000,Logística,ATE,departamento_Callao,-0.112345,0.007246
+obesidad,2022,2025,0.100000,Logística,ATE,departamento_Cusco,0.033450,-0.007376
+obesidad,2022,2025,0.100000,Logística,ATE,departamento_Huancavelica,0.156936,-0.004759
+obesidad,2022,2025,0.100000,Logística,ATE,departamento_Huánuco,0.133807,-0.004836
+obesidad,2022,2025,0.100000,Logística,ATE,departamento_Ica,-0.114948,0.005327
+obesidad,2022,2025,0.100000,Logística,ATE,departamento_Junín,-0.002693,0.002413
+obesidad,2022,2025,0.100000,Logística,ATE,departamento_La Libertad,0.009634,0.001064
+obesidad,2022,2025,0.100000,Logística,ATE,departamento_Lambayeque,-0.065670,0.020696
+obesidad,2022,2025,0.100000,Logística,ATE,departamento_Lima,-0.365575,-0.002393
+obesidad,2022,2025,0.100000,Logística,ATE,departamento_Loreto,0.031182,-0.002801
+obesidad,2022,2025,0.100000,Logística,ATE,departamento_Madre de Dios,-0.046701,0.004015
+obesidad,2022,2025,0.100000,Logística,ATE,departamento_Moquegua,-0.022788,0.000247
+obesidad,2022,2025,0.100000,Logística,ATE,departamento_Pasco,0.063693,-0.003633
+obesidad,2022,2025,0.100000,Logística,ATE,departamento_Piura,0.007349,-0.003077
+obesidad,2022,2025,0.100000,Logística,ATE,departamento_Puno,0.149401,-0.006114
+obesidad,2022,2025,0.100000,Logística,ATE,departamento_San Martín,-0.000300,0.001543
+obesidad,2022,2025,0.100000,Logística,ATE,departamento_Tacna,-0.042317,0.005435
+obesidad,2022,2025,0.100000,Logística,ATE,departamento_Tumbes,-0.077816,0.001133
+obesidad,2022,2025,0.100000,Logística,ATE,departamento_Ucayali,-0.087605,-0.000635
+obesidad,2022,2025,0.100000,Logística,ATE,departamento_Áncash,0.074769,-0.009206
+obesidad,2022,2025,0.100000,Logística,ATE,area_Urbana,-0.810699,-0.000277
+obesidad,2022,2025,0.100000,Logística,ATE,HC27_2,0.011864,0.002788
+obesidad,2022,2025,0.100000,Logística,ATE,V106_1,0.304756,0.001751
+obesidad,2022,2025,0.100000,Logística,ATE,V106_2,0.047673,-0.003586
+obesidad,2022,2025,0.100000,Logística,ATE,V106_3,-0.346097,0.003676
+obesidad,2022,2025,0.100000,Logística,ATE,V106_Sin dato,-0.032489,-0.003284
+obesidad,2022,2025,0.100000,Logística,ATE,HV270_2,-0.051267,0.001733
+obesidad,2022,2025,0.100000,Logística,ATE,HV270_3,-0.343403,-0.002589
+obesidad,2022,2025,0.100000,Logística,ATE,HV270_4,-0.416328,0.007725
+obesidad,2022,2025,0.100000,Logística,ATE,HV270_5,-0.204493,-0.024598
+obesidad,2022,2025,0.100000,Logística,ATE,HV201_12,0.051488,-0.001453
+obesidad,2022,2025,0.100000,Logística,ATE,HV201_13,0.024153,0.002745
+obesidad,2022,2025,0.100000,Logística,ATE,HV201_21,0.038192,-0.004025
+obesidad,2022,2025,0.100000,Logística,ATE,HV201_22,0.048051,0.001505
+obesidad,2022,2025,0.100000,Logística,ATE,HV201_41,0.127490,0.000594
+obesidad,2022,2025,0.100000,Logística,ATE,HV201_43,0.140422,-0.001059
+obesidad,2022,2025,0.100000,Logística,ATE,HV201_51,0.053463,0.001159
+obesidad,2022,2025,0.100000,Logística,ATE,HV201_61,-0.067699,0.004642
+obesidad,2022,2025,0.100000,Logística,ATE,HV201_71,-0.255166,-0.009141
+obesidad,2022,2025,0.100000,Logística,ATE,HV201_96,0.083657,0.005932
+obesidad,2022,2025,0.100000,Logística,ATE,HV205_12,-0.020202,-0.004107
+obesidad,2022,2025,0.100000,Logística,ATE,HV205_21,0.056187,0.004250
+obesidad,2022,2025,0.100000,Logística,ATE,HV205_22,0.137285,0.003185
+obesidad,2022,2025,0.100000,Logística,ATE,HV205_23,0.324167,-0.000033
+obesidad,2022,2025,0.100000,Logística,ATE,HV205_24,0.010832,-0.001054
+obesidad,2022,2025,0.100000,Logística,ATE,HV205_31,0.008527,-0.003625
+obesidad,2022,2025,0.100000,Logística,ATE,HV205_32,0.215957,0.002585
+obesidad,2022,2025,0.100000,Logística,ATE,HV205_96,0.006238,-0.001584
+obesidad,2022,2025,0.100000,Logística,ATE,HV206_1,-0.147721,-0.003876
+obesidad,2022,2025,0.100000,Logística,ATE,edad_faltante,0.000000,0.000000
+obesidad,2022,2025,0.100000,Logística,ATE,HV040_faltante,0.000000,0.000000
+obesidad,2022,2025,0.100000,Logística,ATE,HV009_faltante,0.000000,0.000000
+obesidad,2022,2025,0.100000,Logística,ATE,V012_faltante,-0.032489,-0.003284
+obesidad,2022,2025,0.100000,Logística,ATE,edad,0.029728,0.002992
+obesidad,2022,2025,0.100000,Logística,ATE,HV040,0.517044,-0.014599
+obesidad,2022,2025,0.100000,Logística,ATE,HV009,-0.039727,0.001724
+obesidad,2022,2025,0.100000,Logística,ATE,V012,-0.010336,0.006743
+obesidad,2022,2025,0.100000,Logística,ATT,anio_2023,-0.034247,-0.008846
+obesidad,2022,2025,0.100000,Logística,ATT,anio_2024,0.036855,0.011491
+obesidad,2022,2025,0.100000,Logística,ATT,anio_2025,0.037425,-0.001388
+obesidad,2022,2025,0.100000,Logística,ATT,departamento_Apurímac,0.092343,0.010708
+obesidad,2022,2025,0.100000,Logística,ATT,departamento_Arequipa,-0.072405,-0.003323
+obesidad,2022,2025,0.100000,Logística,ATT,departamento_Ayacucho,0.099619,0.005089
+obesidad,2022,2025,0.100000,Logística,ATT,departamento_Cajamarca,0.251359,0.020913
+obesidad,2022,2025,0.100000,Logística,ATT,departamento_Callao,-0.112345,-0.003611
+obesidad,2022,2025,0.100000,Logística,ATT,departamento_Cusco,0.033450,0.009371
+obesidad,2022,2025,0.100000,Logística,ATT,departamento_Huancavelica,0.156936,-0.005227
+obesidad,2022,2025,0.100000,Logística,ATT,departamento_Huánuco,0.133807,0.005374
+obesidad,2022,2025,0.100000,Logística,ATT,departamento_Ica,-0.114948,-0.010734
+obesidad,2022,2025,0.100000,Logística,ATT,departamento_Junín,-0.002693,-0.017622
+obesidad,2022,2025,0.100000,Logística,ATT,departamento_La Libertad,0.009634,0.000384
+obesidad,2022,2025,0.100000,Logística,ATT,departamento_Lambayeque,-0.065670,-0.017308
+obesidad,2022,2025,0.100000,Logística,ATT,departamento_Lima,-0.365575,-0.035548
+obesidad,2022,2025,0.100000,Logística,ATT,departamento_Loreto,0.031182,0.007832
+obesidad,2022,2025,0.100000,Logística,ATT,departamento_Madre de Dios,-0.046701,0.002002
+obesidad,2022,2025,0.100000,Logística,ATT,departamento_Moquegua,-0.022788,-0.002132
+obesidad,2022,2025,0.100000,Logística,ATT,departamento_Pasco,0.063693,-0.013203
+obesidad,2022,2025,0.100000,Logística,ATT,departamento_Piura,0.007349,0.012705
+obesidad,2022,2025,0.100000,Logística,ATT,departamento_Puno,0.149401,-0.003535
+obesidad,2022,2025,0.100000,Logística,ATT,departamento_San Martín,-0.000300,-0.009987
+obesidad,2022,2025,0.100000,Logística,ATT,departamento_Tacna,-0.042317,-0.002289
+obesidad,2022,2025,0.100000,Logística,ATT,departamento_Tumbes,-0.077816,-0.004890
+obesidad,2022,2025,0.100000,Logística,ATT,departamento_Ucayali,-0.087605,0.003818
+obesidad,2022,2025,0.100000,Logística,ATT,departamento_Áncash,0.074769,0.043766
+obesidad,2022,2025,0.100000,Logística,ATT,area_Urbana,-0.810699,-0.014270
+obesidad,2022,2025,0.100000,Logística,ATT,HC27_2,0.011864,0.012182
+obesidad,2022,2025,0.100000,Logística,ATT,V106_1,0.304756,-0.003686
+obesidad,2022,2025,0.100000,Logística,ATT,V106_2,0.047673,0.011482
+obesidad,2022,2025,0.100000,Logística,ATT,V106_3,-0.346097,-0.003443
+obesidad,2022,2025,0.100000,Logística,ATT,V106_Sin dato,-0.032489,-0.013687
+obesidad,2022,2025,0.100000,Logística,ATT,HV270_2,-0.051267,-0.003885
+obesidad,2022,2025,0.100000,Logística,ATT,HV270_3,-0.343403,-0.007023
+obesidad,2022,2025,0.100000,Logística,ATT,HV270_4,-0.416328,0.000395
+obesidad,2022,2025,0.100000,Logística,ATT,HV270_5,-0.204493,-0.017524
+obesidad,2022,2025,0.100000,Logística,ATT,HV201_12,0.051488,0.003211
+obesidad,2022,2025,0.100000,Logística,ATT,HV201_13,0.024153,-0.008121
+obesidad,2022,2025,0.100000,Logística,ATT,HV201_21,0.038192,-0.010601
+obesidad,2022,2025,0.100000,Logística,ATT,HV201_22,0.048051,-0.002371
+obesidad,2022,2025,0.100000,Logística,ATT,HV201_41,0.127490,0.007904
+obesidad,2022,2025,0.100000,Logística,ATT,HV201_43,0.140422,-0.009329
+obesidad,2022,2025,0.100000,Logística,ATT,HV201_51,0.053463,-0.003663
+obesidad,2022,2025,0.100000,Logística,ATT,HV201_61,-0.067699,-0.008287
+obesidad,2022,2025,0.100000,Logística,ATT,HV201_71,-0.255166,0.006095
+obesidad,2022,2025,0.100000,Logística,ATT,HV201_96,0.083657,-0.004932
+obesidad,2022,2025,0.100000,Logística,ATT,HV205_12,-0.020202,0.004981
+obesidad,2022,2025,0.100000,Logística,ATT,HV205_21,0.056187,-0.001516
+obesidad,2022,2025,0.100000,Logística,ATT,HV205_22,0.137285,0.010275
+obesidad,2022,2025,0.100000,Logística,ATT,HV205_23,0.324167,-0.009273
+obesidad,2022,2025,0.100000,Logística,ATT,HV205_24,0.010832,-0.003447
+obesidad,2022,2025,0.100000,Logística,ATT,HV205_31,0.008527,-0.008506
+obesidad,2022,2025,0.100000,Logística,ATT,HV205_32,0.215957,-0.006373
+obesidad,2022,2025,0.100000,Logística,ATT,HV205_96,0.006238,-0.000920
+obesidad,2022,2025,0.100000,Logística,ATT,HV206_1,-0.147721,0.003909
+obesidad,2022,2025,0.100000,Logística,ATT,edad_faltante,0.000000,0.000000
+obesidad,2022,2025,0.100000,Logística,ATT,HV040_faltante,0.000000,0.000000
+obesidad,2022,2025,0.100000,Logística,ATT,HV009_faltante,0.000000,0.000000
+obesidad,2022,2025,0.100000,Logística,ATT,V012_faltante,-0.032489,-0.013687
+obesidad,2022,2025,0.100000,Logística,ATT,edad,0.029728,0.000508
+obesidad,2022,2025,0.100000,Logística,ATT,HV040,0.517044,0.023591
+obesidad,2022,2025,0.100000,Logística,ATT,HV009,-0.039727,-0.041103
+obesidad,2022,2025,0.100000,Logística,ATT,V012,-0.010336,0.020283
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,anio_2023,-0.034801,-0.004900
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,anio_2024,0.033558,0.016910
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,anio_2025,0.048201,0.032668
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,departamento_Apurímac,0.105685,-0.016265
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,departamento_Arequipa,-0.061433,0.002007
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,departamento_Ayacucho,0.119106,0.010523
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,departamento_Cajamarca,0.274852,0.027731
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,departamento_Callao,-0.102783,0.036767
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,departamento_Cusco,0.050132,-0.035721
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,departamento_Huancavelica,0.166400,0.024508
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,departamento_Huánuco,0.152556,0.027239
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,departamento_Ica,-0.116440,-0.004942
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,departamento_Junín,0.018364,-0.023324
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,departamento_La Libertad,-0.013780,-0.026034
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,departamento_Lambayeque,-0.084885,-0.025022
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,departamento_Lima,-0.401809,-0.001903
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,departamento_Loreto,0.054139,0.006490
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,departamento_Madre de Dios,-0.074218,-0.039337
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,departamento_Moquegua,-0.017076,0.017563
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,departamento_Pasco,0.076552,0.026372
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,departamento_Piura,0.030608,0.017398
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,departamento_Puno,0.173045,0.006436
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,departamento_San Martín,0.009367,-0.000951
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,departamento_Tacna,-0.045036,-0.021302
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,departamento_Tumbes,-0.087583,-0.022225
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,departamento_Ucayali,-0.118781,-0.037381
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,departamento_Áncash,0.081895,-0.005878
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,area_Urbana,-0.872074,-0.021833
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,HC27_2,0.007962,-0.016167
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,V106_1,0.357596,0.026095
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,V106_2,0.162925,0.026551
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,V106_3,-0.489980,-0.036204
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,V106_Sin dato,-0.048128,-0.028758
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,HV270_2,0.039295,0.000236
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,HV270_3,-0.266688,-0.024348
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,HV270_4,-0.433891,-0.034964
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,HV270_5,-0.416041,-0.027121
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,HV201_12,0.085673,-0.001474
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,HV201_13,0.045551,0.021788
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,HV201_21,0.050605,-0.029627
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,HV201_22,0.061360,-0.000292
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,HV201_41,0.139892,-0.018114
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,HV201_43,0.156888,0.020574
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,HV201_51,0.061977,0.008095
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,HV201_61,-0.037681,-0.011891
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,HV201_71,-0.338351,-0.037993
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,HV201_96,0.108573,0.004566
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,HV205_12,0.013039,-0.020760
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,HV205_21,0.091290,0.019743
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,HV205_22,0.149200,-0.017497
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,HV205_23,0.374012,0.021584
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,HV205_24,0.013843,0.003569
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,HV205_31,0.017395,0.004955
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,HV205_32,0.247150,0.021640
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,HV205_96,0.011943,-0.008557
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,HV206_1,-0.175101,0.014769
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,edad_faltante,0.000000,0.000000
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,HV040_faltante,0.000000,0.000000
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,HV009_faltante,0.000000,0.000000
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,V012_faltante,-0.048128,-0.028758
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,edad,0.046527,0.015947
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,HV040,0.583838,0.010435
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,HV009,-0.031249,0.012334
+obesidad,2022,2025,0.050000,Gradient boosting,ATE,V012,-0.039152,0.009878
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,anio_2023,-0.034801,-0.020397
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,anio_2024,0.033558,0.035635
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,anio_2025,0.048201,0.024378
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,departamento_Apurímac,0.105685,-0.015446
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,departamento_Arequipa,-0.061433,-0.023029
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,departamento_Ayacucho,0.119106,0.011541
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,departamento_Cajamarca,0.274852,0.045449
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,departamento_Callao,-0.102783,0.016974
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,departamento_Cusco,0.050132,-0.030386
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,departamento_Huancavelica,0.166400,0.026939
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,departamento_Huánuco,0.152556,0.033911
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,departamento_Ica,-0.116440,-0.016554
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,departamento_Junín,0.018364,-0.042979
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,departamento_La Libertad,-0.013780,-0.037954
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,departamento_Lambayeque,-0.084885,-0.032154
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,departamento_Lima,-0.401809,-0.021251
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,departamento_Loreto,0.054139,0.020311
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,departamento_Madre de Dios,-0.074218,-0.025629
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,departamento_Moquegua,-0.017076,0.006518
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,departamento_Pasco,0.076552,0.014139
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,departamento_Piura,0.030608,0.017803
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,departamento_Puno,0.173045,-0.000740
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,departamento_San Martín,0.009367,0.000137
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,departamento_Tacna,-0.045036,-0.021376
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,departamento_Tumbes,-0.087583,-0.019393
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,departamento_Ucayali,-0.118781,-0.029599
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,departamento_Áncash,0.081895,0.029761
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,area_Urbana,-0.872074,-0.013754
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,HC27_2,0.007962,-0.002677
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,V106_1,0.357596,0.013952
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,V106_2,0.162925,0.027557
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,V106_3,-0.489980,-0.028836
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,V106_Sin dato,-0.048128,-0.034019
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,HV270_2,0.039295,-0.029301
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,HV270_3,-0.266688,-0.034450
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,HV270_4,-0.433891,-0.030095
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,HV270_5,-0.416041,-0.016985
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,HV201_12,0.085673,-0.002869
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,HV201_13,0.045551,0.014329
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,HV201_21,0.050605,-0.042867
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,HV201_22,0.061360,-0.008615
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,HV201_41,0.139892,-0.028673
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,HV201_43,0.156888,0.021607
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,HV201_51,0.061977,0.006504
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,HV201_61,-0.037681,-0.021473
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,HV201_71,-0.338351,-0.024799
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,HV201_96,0.108573,-0.013407
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,HV205_12,0.013039,-0.019466
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,HV205_21,0.091290,0.008700
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,HV205_22,0.149200,-0.015793
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,HV205_23,0.374012,0.005121
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,HV205_24,0.013843,0.003626
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,HV205_31,0.017395,-0.003396
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,HV205_32,0.247150,0.005920
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,HV205_96,0.011943,-0.005221
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,HV206_1,-0.175101,0.031197
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,edad_faltante,0.000000,0.000000
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,HV040_faltante,0.000000,0.000000
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,HV009_faltante,0.000000,0.000000
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,V012_faltante,-0.048128,-0.034019
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,edad,0.046527,0.006419
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,HV040,0.583838,0.009369
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,HV009,-0.031249,-0.026208
+obesidad,2022,2025,0.050000,Gradient boosting,ATT,V012,-0.039152,0.027803
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,anio_2023,-0.036766,-0.016708
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,anio_2024,0.044501,0.031961
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,anio_2025,0.043435,0.030148
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,departamento_Apurímac,0.098197,-0.016671
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,departamento_Arequipa,-0.050345,0.001486
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,departamento_Ayacucho,0.108130,0.008597
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,departamento_Cajamarca,0.268216,0.027974
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,departamento_Callao,-0.098594,0.028137
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,departamento_Cusco,0.040720,-0.034757
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,departamento_Huancavelica,0.159737,0.024179
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,departamento_Huánuco,0.146510,0.024280
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,departamento_Ica,-0.114189,-0.005561
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,departamento_Junín,0.001081,-0.033434
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,departamento_La Libertad,-0.009969,-0.025229
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,departamento_Lambayeque,-0.089394,-0.019219
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,departamento_Lima,-0.381262,-0.004678
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,departamento_Loreto,0.039051,0.011010
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,departamento_Madre de Dios,-0.072177,-0.035663
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,departamento_Moquegua,-0.013931,0.013766
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,departamento_Pasco,0.066622,0.023041
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,departamento_Piura,0.024755,0.016053
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,departamento_Puno,0.158259,0.005542
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,departamento_San Martín,0.003687,0.003119
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,departamento_Tacna,-0.045079,-0.014923
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,departamento_Tumbes,-0.088401,-0.019587
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,departamento_Ucayali,-0.104297,-0.025764
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,departamento_Áncash,0.082229,-0.006664
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,area_Urbana,-0.815297,-0.008477
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,HC27_2,0.008709,-0.005227
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,V106_1,0.309823,0.015817
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,V106_2,0.051470,0.008310
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,V106_3,-0.343013,-0.010694
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,V106_Sin dato,-0.051726,-0.024370
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,HV270_2,-0.041627,-0.013665
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,HV270_3,-0.326650,-0.027758
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,HV270_4,-0.429238,-0.026312
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,HV270_5,-0.206291,-0.000306
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,HV201_12,0.056755,-0.006427
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,HV201_13,0.027909,0.019789
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,HV201_21,0.036208,-0.032687
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,HV201_22,0.050462,-0.002465
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,HV201_41,0.129130,-0.021970
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,HV201_43,0.142669,0.018267
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,HV201_51,0.054652,0.006919
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,HV201_61,-0.064976,-0.015771
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,HV201_71,-0.263046,-0.013044
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,HV201_96,0.086171,0.000829
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,HV205_12,-0.017218,-0.027439
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,HV205_21,0.057044,0.014806
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,HV205_22,0.135031,-0.019603
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,HV205_23,0.327853,0.012336
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,HV205_24,0.011300,0.003271
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,HV205_31,0.012204,0.004582
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,HV205_32,0.220087,0.016821
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,HV205_96,0.007172,-0.009802
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,HV206_1,-0.148733,0.021181
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,edad_faltante,0.000000,0.000000
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,HV040_faltante,0.000000,0.000000
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,HV009_faltante,0.000000,0.000000
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,V012_faltante,-0.051726,-0.024370
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,edad,0.037412,0.013667
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,HV040,0.554240,0.003481
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,HV009,-0.056132,-0.000074
+obesidad,2022,2025,0.100000,Gradient boosting,ATE,V012,0.011172,0.028129
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,anio_2023,-0.036766,-0.023200
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,anio_2024,0.044501,0.039112
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,anio_2025,0.043435,0.023468
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,departamento_Apurímac,0.098197,-0.016041
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,departamento_Arequipa,-0.050345,-0.023941
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,departamento_Ayacucho,0.108130,0.010907
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,departamento_Cajamarca,0.268216,0.045066
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,departamento_Callao,-0.098594,0.014650
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,departamento_Cusco,0.040720,-0.030688
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,departamento_Huancavelica,0.159737,0.026550
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,departamento_Huánuco,0.146510,0.033216
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,departamento_Ica,-0.114189,-0.016877
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,departamento_Junín,0.001081,-0.045491
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,departamento_La Libertad,-0.009969,-0.037812
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,departamento_Lambayeque,-0.089394,-0.030853
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,departamento_Lima,-0.381262,-0.020991
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,departamento_Loreto,0.039051,0.021282
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,departamento_Madre de Dios,-0.072177,-0.024200
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,departamento_Moquegua,-0.013931,0.005358
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,departamento_Pasco,0.066622,0.013157
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,departamento_Piura,0.024755,0.017557
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,departamento_Puno,0.158259,-0.001508
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,departamento_San Martín,0.003687,0.000933
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,departamento_Tacna,-0.045079,-0.019876
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,departamento_Tumbes,-0.088401,-0.018053
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,departamento_Ucayali,-0.104297,-0.026143
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,departamento_Áncash,0.082229,0.029910
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,area_Urbana,-0.815297,-0.008289
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,HC27_2,0.008709,-0.000420
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,V106_1,0.309823,0.010688
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,V106_2,0.051470,0.023350
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,V106_3,-0.343013,-0.020533
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,V106_Sin dato,-0.051726,-0.033361
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,HV270_2,-0.041627,-0.033021
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,HV270_3,-0.326650,-0.034226
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,HV270_4,-0.429238,-0.025074
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,HV270_5,-0.206291,-0.006265
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,HV201_12,0.056755,-0.004185
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,HV201_13,0.027909,0.013748
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,HV201_21,0.036208,-0.043946
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,HV201_22,0.050462,-0.009323
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,HV201_41,0.129130,-0.029946
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,HV201_43,0.142669,0.020838
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,HV201_51,0.054652,0.006116
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,HV201_61,-0.064976,-0.022437
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,HV201_71,-0.263046,-0.015693
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,HV201_96,0.086171,-0.014688
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,HV205_12,-0.017218,-0.021015
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,HV205_21,0.057044,0.007264
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,HV205_22,0.135031,-0.016710
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,HV205_23,0.327853,0.001982
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,HV205_24,0.011300,0.003538
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,HV205_31,0.012204,-0.003623
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,HV205_32,0.220087,0.004173
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,HV205_96,0.007172,-0.005497
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,HV206_1,-0.148733,0.033266
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,edad_faltante,0.000000,0.000000
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,HV040_faltante,0.000000,0.000000
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,HV009_faltante,0.000000,0.000000
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,V012_faltante,-0.051726,-0.033361
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,edad,0.037412,0.005640
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,HV040,0.554240,0.005905
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,HV009,-0.056132,-0.029378
+obesidad,2022,2025,0.100000,Gradient boosting,ATT,V012,0.011172,0.032309
+obesidad,2020,2025,0.050000,Logística,ATE,anio_2021,-0.026407,-0.003624
+obesidad,2020,2025,0.050000,Logística,ATE,anio_2022,-0.012224,-0.012028
+obesidad,2020,2025,0.050000,Logística,ATE,anio_2023,-0.003073,0.019053
+obesidad,2020,2025,0.050000,Logística,ATE,anio_2024,0.042887,-0.008223
+obesidad,2020,2025,0.050000,Logística,ATE,anio_2025,0.055018,0.013441
+obesidad,2020,2025,0.050000,Logística,ATE,departamento_Apurímac,0.111715,-0.006769
+obesidad,2020,2025,0.050000,Logística,ATE,departamento_Arequipa,-0.053938,-0.008109
+obesidad,2020,2025,0.050000,Logística,ATE,departamento_Ayacucho,0.108744,-0.004803
+obesidad,2020,2025,0.050000,Logística,ATE,departamento_Cajamarca,0.281719,-0.004014
+obesidad,2020,2025,0.050000,Logística,ATE,departamento_Callao,-0.114186,0.007177
+obesidad,2020,2025,0.050000,Logística,ATE,departamento_Cusco,0.047498,-0.010163
+obesidad,2020,2025,0.050000,Logística,ATE,departamento_Huancavelica,0.161682,-0.005673
+obesidad,2020,2025,0.050000,Logística,ATE,departamento_Huánuco,0.152308,-0.006838
+obesidad,2020,2025,0.050000,Logística,ATE,departamento_Ica,-0.112712,0.017394
+obesidad,2020,2025,0.050000,Logística,ATE,departamento_Junín,0.025305,-0.007813
+obesidad,2020,2025,0.050000,Logística,ATE,departamento_La Libertad,-0.005606,-0.001615
+obesidad,2020,2025,0.050000,Logística,ATE,departamento_Lambayeque,-0.093706,0.015732
+obesidad,2020,2025,0.050000,Logística,ATE,departamento_Lima,-0.408623,0.034110
+obesidad,2020,2025,0.050000,Logística,ATE,departamento_Loreto,0.051086,-0.015547
+obesidad,2020,2025,0.050000,Logística,ATE,departamento_Madre de Dios,-0.054842,-0.005463
+obesidad,2020,2025,0.050000,Logística,ATE,departamento_Moquegua,-0.026913,0.004562
+obesidad,2020,2025,0.050000,Logística,ATE,departamento_Pasco,0.081655,-0.004692
+obesidad,2020,2025,0.050000,Logística,ATE,departamento_Piura,0.031871,-0.008336
+obesidad,2020,2025,0.050000,Logística,ATE,departamento_Puno,0.163839,-0.009327
+obesidad,2020,2025,0.050000,Logística,ATE,departamento_San Martín,0.014454,-0.003205
+obesidad,2020,2025,0.050000,Logística,ATE,departamento_Tacna,-0.051049,-0.003691
+obesidad,2020,2025,0.050000,Logística,ATE,departamento_Tumbes,-0.071261,0.004912
+obesidad,2020,2025,0.050000,Logística,ATE,departamento_Ucayali,-0.088061,-0.007536
+obesidad,2020,2025,0.050000,Logística,ATE,departamento_Áncash,0.071250,-0.019507
+obesidad,2020,2025,0.050000,Logística,ATE,area_Urbana,-0.876457,0.005545
+obesidad,2020,2025,0.050000,Logística,ATE,HC27_2,0.010692,-0.008661
+obesidad,2020,2025,0.050000,Logística,ATE,V106_1,0.377677,0.001137
+obesidad,2020,2025,0.050000,Logística,ATE,V106_2,0.139736,0.005236
+obesidad,2020,2025,0.050000,Logística,ATE,V106_3,-0.496950,-0.008062
+obesidad,2020,2025,0.050000,Logística,ATE,V106_Sin dato,-0.037880,0.003245
+obesidad,2020,2025,0.050000,Logística,ATE,HV270_2,0.046578,-0.001202
+obesidad,2020,2025,0.050000,Logística,ATE,HV270_3,-0.270544,-0.002522
+obesidad,2020,2025,0.050000,Logística,ATE,HV270_4,-0.421577,-0.005310
+obesidad,2020,2025,0.050000,Logística,ATE,HV270_5,-0.425606,0.016370
+obesidad,2020,2025,0.050000,Logística,ATE,HV201_12,0.080383,-0.004633
+obesidad,2020,2025,0.050000,Logística,ATE,HV201_13,0.046231,0.000537
+obesidad,2020,2025,0.050000,Logística,ATE,HV201_21,0.040405,-0.006441
+obesidad,2020,2025,0.050000,Logística,ATE,HV201_22,0.072192,-0.002269
+obesidad,2020,2025,0.050000,Logística,ATE,HV201_41,0.145862,0.003124
+obesidad,2020,2025,0.050000,Logística,ATE,HV201_43,0.156170,-0.003868
+obesidad,2020,2025,0.050000,Logística,ATE,HV201_51,0.057657,-0.001756
+obesidad,2020,2025,0.050000,Logística,ATE,HV201_61,-0.041693,0.010583
+obesidad,2020,2025,0.050000,Logística,ATE,HV201_71,-0.293171,-0.010081
+obesidad,2020,2025,0.050000,Logística,ATE,HV201_96,0.101665,0.001694
+obesidad,2020,2025,0.050000,Logística,ATE,HV205_12,0.012186,0.000168
+obesidad,2020,2025,0.050000,Logística,ATE,HV205_21,0.101636,0.000859
+obesidad,2020,2025,0.050000,Logística,ATE,HV205_22,0.168562,-0.000773
+obesidad,2020,2025,0.050000,Logística,ATE,HV205_23,0.381209,-0.001303
+obesidad,2020,2025,0.050000,Logística,ATE,HV205_24,0.002876,0.000007
+obesidad,2020,2025,0.050000,Logística,ATE,HV205_31,0.021674,0.004553
+obesidad,2020,2025,0.050000,Logística,ATE,HV205_32,0.244298,0.000406
+obesidad,2020,2025,0.050000,Logística,ATE,HV205_96,0.016979,-0.002147
+obesidad,2020,2025,0.050000,Logística,ATE,HV206_1,-0.188653,0.000963
+obesidad,2020,2025,0.050000,Logística,ATE,edad_faltante,0.000000,0.000000
+obesidad,2020,2025,0.050000,Logística,ATE,HV040_faltante,0.000000,0.000000
+obesidad,2020,2025,0.050000,Logística,ATE,HV009_faltante,0.000000,0.000000
+obesidad,2020,2025,0.050000,Logística,ATE,V012_faltante,-0.037880,0.003245
+obesidad,2020,2025,0.050000,Logística,ATE,edad,0.049364,0.005718
+obesidad,2020,2025,0.050000,Logística,ATE,HV040,0.587390,-0.025807
+obesidad,2020,2025,0.050000,Logística,ATE,HV009,-0.041190,0.036250
+obesidad,2020,2025,0.050000,Logística,ATE,V012,-0.052312,-0.019921
+obesidad,2020,2025,0.050000,Logística,ATT,anio_2021,-0.026407,0.004182
+obesidad,2020,2025,0.050000,Logística,ATT,anio_2022,-0.012224,-0.006568
+obesidad,2020,2025,0.050000,Logística,ATT,anio_2023,-0.003073,-0.004363
+obesidad,2020,2025,0.050000,Logística,ATT,anio_2024,0.042887,0.003550
+obesidad,2020,2025,0.050000,Logística,ATT,anio_2025,0.055018,-0.001148
+obesidad,2020,2025,0.050000,Logística,ATT,departamento_Apurímac,0.111715,0.005233
+obesidad,2020,2025,0.050000,Logística,ATT,departamento_Arequipa,-0.053938,-0.002893
+obesidad,2020,2025,0.050000,Logística,ATT,departamento_Ayacucho,0.108744,0.001782
+obesidad,2020,2025,0.050000,Logística,ATT,departamento_Cajamarca,0.281719,0.018533
+obesidad,2020,2025,0.050000,Logística,ATT,departamento_Callao,-0.114186,-0.004468
+obesidad,2020,2025,0.050000,Logística,ATT,departamento_Cusco,0.047498,0.000403
+obesidad,2020,2025,0.050000,Logística,ATT,departamento_Huancavelica,0.161682,-0.007333
+obesidad,2020,2025,0.050000,Logística,ATT,departamento_Huánuco,0.152308,0.008624
+obesidad,2020,2025,0.050000,Logística,ATT,departamento_Ica,-0.112712,-0.007517
+obesidad,2020,2025,0.050000,Logística,ATT,departamento_Junín,0.025305,-0.017442
+obesidad,2020,2025,0.050000,Logística,ATT,departamento_La Libertad,-0.005606,0.009143
+obesidad,2020,2025,0.050000,Logística,ATT,departamento_Lambayeque,-0.093706,-0.015083
+obesidad,2020,2025,0.050000,Logística,ATT,departamento_Lima,-0.408623,-0.020251
+obesidad,2020,2025,0.050000,Logística,ATT,departamento_Loreto,0.051086,0.003309
+obesidad,2020,2025,0.050000,Logística,ATT,departamento_Madre de Dios,-0.054842,0.000944
+obesidad,2020,2025,0.050000,Logística,ATT,departamento_Moquegua,-0.026913,-0.000586
+obesidad,2020,2025,0.050000,Logística,ATT,departamento_Pasco,0.081655,-0.013208
+obesidad,2020,2025,0.050000,Logística,ATT,departamento_Piura,0.031871,0.015551
+obesidad,2020,2025,0.050000,Logística,ATT,departamento_Puno,0.163839,-0.014621
+obesidad,2020,2025,0.050000,Logística,ATT,departamento_San Martín,0.014454,-0.009251
+obesidad,2020,2025,0.050000,Logística,ATT,departamento_Tacna,-0.051049,-0.001249
+obesidad,2020,2025,0.050000,Logística,ATT,departamento_Tumbes,-0.071261,-0.003486
+obesidad,2020,2025,0.050000,Logística,ATT,departamento_Ucayali,-0.088061,0.002530
+obesidad,2020,2025,0.050000,Logística,ATT,departamento_Áncash,0.071250,0.040346
+obesidad,2020,2025,0.050000,Logística,ATT,area_Urbana,-0.876457,-0.008292
+obesidad,2020,2025,0.050000,Logística,ATT,HC27_2,0.010692,0.010395
+obesidad,2020,2025,0.050000,Logística,ATT,V106_1,0.377677,0.002163
+obesidad,2020,2025,0.050000,Logística,ATT,V106_2,0.139736,0.001952
+obesidad,2020,2025,0.050000,Logística,ATT,V106_3,-0.496950,-0.002144
+obesidad,2020,2025,0.050000,Logística,ATT,V106_Sin dato,-0.037880,-0.007373
+obesidad,2020,2025,0.050000,Logística,ATT,HV270_2,0.046578,-0.006307
+obesidad,2020,2025,0.050000,Logística,ATT,HV270_3,-0.270544,-0.005457
+obesidad,2020,2025,0.050000,Logística,ATT,HV270_4,-0.421577,-0.003825
+obesidad,2020,2025,0.050000,Logística,ATT,HV270_5,-0.425606,0.006357
+obesidad,2020,2025,0.050000,Logística,ATT,HV201_12,0.080383,0.007958
+obesidad,2020,2025,0.050000,Logística,ATT,HV201_13,0.046231,-0.003551
+obesidad,2020,2025,0.050000,Logística,ATT,HV201_21,0.040405,-0.008885
+obesidad,2020,2025,0.050000,Logística,ATT,HV201_22,0.072192,-0.005391
+obesidad,2020,2025,0.050000,Logística,ATT,HV201_41,0.145862,0.004273
+obesidad,2020,2025,0.050000,Logística,ATT,HV201_43,0.156170,-0.009579
+obesidad,2020,2025,0.050000,Logística,ATT,HV201_51,0.057657,-0.004753
+obesidad,2020,2025,0.050000,Logística,ATT,HV201_61,-0.041693,-0.008737
+obesidad,2020,2025,0.050000,Logística,ATT,HV201_71,-0.293171,0.007828
+obesidad,2020,2025,0.050000,Logística,ATT,HV201_96,0.101665,-0.003016
+obesidad,2020,2025,0.050000,Logística,ATT,HV205_12,0.012186,0.006351
+obesidad,2020,2025,0.050000,Logística,ATT,HV205_21,0.101636,-0.004680
+obesidad,2020,2025,0.050000,Logística,ATT,HV205_22,0.168562,0.008292
+obesidad,2020,2025,0.050000,Logística,ATT,HV205_23,0.381209,-0.008551
+obesidad,2020,2025,0.050000,Logística,ATT,HV205_24,0.002876,-0.010958
+obesidad,2020,2025,0.050000,Logística,ATT,HV205_31,0.021674,-0.008937
+obesidad,2020,2025,0.050000,Logística,ATT,HV205_32,0.244298,-0.008507
+obesidad,2020,2025,0.050000,Logística,ATT,HV205_96,0.016979,0.001662
+obesidad,2020,2025,0.050000,Logística,ATT,HV206_1,-0.188653,0.008032
+obesidad,2020,2025,0.050000,Logística,ATT,edad_faltante,0.000000,0.000000
+obesidad,2020,2025,0.050000,Logística,ATT,HV040_faltante,0.000000,0.000000
+obesidad,2020,2025,0.050000,Logística,ATT,HV009_faltante,0.000000,0.000000
+obesidad,2020,2025,0.050000,Logística,ATT,V012_faltante,-0.037880,-0.007373
+obesidad,2020,2025,0.050000,Logística,ATT,edad,0.049364,0.001927
+obesidad,2020,2025,0.050000,Logística,ATT,HV040,0.587390,0.011183
+obesidad,2020,2025,0.050000,Logística,ATT,HV009,-0.041190,-0.021443
+obesidad,2020,2025,0.050000,Logística,ATT,V012,-0.052312,0.020966
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,anio_2021,-0.027261,-0.015089
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,anio_2022,-0.010944,-0.008769
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,anio_2023,-0.004760,0.011570
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,anio_2024,0.045728,0.021335
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,anio_2025,0.054520,0.032997
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,departamento_Apurímac,0.112754,-0.007292
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,departamento_Arequipa,-0.050591,0.014586
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,departamento_Ayacucho,0.110167,-0.001659
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,departamento_Cajamarca,0.284926,0.032662
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,departamento_Callao,-0.110449,0.034977
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,departamento_Cusco,0.052377,-0.024291
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,departamento_Huancavelica,0.162332,0.021799
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,departamento_Huánuco,0.155219,0.024789
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,departamento_Ica,-0.112475,-0.001646
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,departamento_Junín,0.030297,-0.021288
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,departamento_La Libertad,-0.015338,-0.025522
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,departamento_Lambayeque,-0.107068,-0.030307
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,departamento_Lima,-0.406974,-0.005365
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,departamento_Loreto,0.053050,0.008919
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,departamento_Madre de Dios,-0.065145,-0.037777
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,departamento_Moquegua,-0.023930,0.014828
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,departamento_Pasco,0.082530,0.026207
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,departamento_Piura,0.038418,0.014204
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,departamento_Puno,0.165563,0.005028
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,departamento_San Martín,0.016071,0.000898
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,departamento_Tacna,-0.051188,-0.028242
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,departamento_Tumbes,-0.073755,-0.008282
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,departamento_Ucayali,-0.104219,-0.040926
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,departamento_Áncash,0.077281,-0.014386
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,area_Urbana,-0.880781,-0.025290
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,HC27_2,0.008794,-0.012677
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,V106_1,0.380754,0.032786
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,V106_2,0.144537,0.024161
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,V106_3,-0.500697,-0.038666
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,V106_Sin dato,-0.046255,-0.030943
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,HV270_2,0.052380,0.000373
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,HV270_3,-0.267794,-0.021873
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,HV270_4,-0.430733,-0.035059
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,HV270_5,-0.427466,-0.030547
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,HV201_12,0.082465,-0.007282
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,HV201_13,0.047629,0.018155
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,HV201_21,0.040611,-0.025859
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,HV201_22,0.072932,0.012444
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,HV201_41,0.146569,-0.012714
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,HV201_43,0.157218,0.012043
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,HV201_51,0.058107,0.005968
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,HV201_61,-0.039736,-0.006105
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,HV201_71,-0.316605,-0.042860
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,HV201_96,0.103224,-0.005707
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,HV205_12,0.014059,-0.019917
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,HV205_21,0.103083,0.023614
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,HV205_22,0.167292,-0.004380
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,HV205_23,0.384247,0.027822
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,HV205_24,0.003085,-0.007108
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,HV205_31,0.022081,0.007662
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,HV205_32,0.246222,0.016807
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,HV205_96,0.017310,-0.003300
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,HV206_1,-0.189167,0.012082
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,edad_faltante,0.000000,0.000000
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,HV040_faltante,0.000000,0.000000
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,HV009_faltante,0.000000,0.000000
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,V012_faltante,-0.046255,-0.030943
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,edad,0.053796,0.013913
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,HV040,0.598487,0.021192
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,HV009,-0.045086,0.006758
+obesidad,2020,2025,0.050000,Gradient boosting,ATE,V012,-0.045315,0.001644
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,anio_2021,-0.027261,-0.006878
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,anio_2022,-0.010944,-0.012133
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,anio_2023,-0.004760,-0.006630
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,anio_2024,0.045728,0.033468
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,anio_2025,0.054520,0.024020
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,departamento_Apurímac,0.112754,-0.007615
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,departamento_Arequipa,-0.050591,-0.009082
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,departamento_Ayacucho,0.110167,-0.009569
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,departamento_Cajamarca,0.284926,0.049296
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,departamento_Callao,-0.110449,0.014632
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,departamento_Cusco,0.052377,-0.031422
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,departamento_Huancavelica,0.162332,0.022221
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,departamento_Huánuco,0.155219,0.033295
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,departamento_Ica,-0.112475,-0.018315
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,departamento_Junín,0.030297,-0.038099
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,departamento_La Libertad,-0.015338,-0.026647
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,departamento_Lambayeque,-0.107068,-0.032175
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,departamento_Lima,-0.406974,-0.022106
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,departamento_Loreto,0.053050,0.019436
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,departamento_Madre de Dios,-0.065145,-0.024867
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,departamento_Moquegua,-0.023930,0.001989
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,departamento_Pasco,0.082530,0.015048
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,departamento_Piura,0.038418,0.022226
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,departamento_Puno,0.165563,-0.009082
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,departamento_San Martín,0.016071,-0.001041
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,departamento_Tacna,-0.051188,-0.023102
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,departamento_Tumbes,-0.073755,-0.010960
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,departamento_Ucayali,-0.104219,-0.028212
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,departamento_Áncash,0.077281,0.023660
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,area_Urbana,-0.880781,-0.015470
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,HC27_2,0.008794,0.002570
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,V106_1,0.380754,0.021999
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,V106_2,0.144537,0.017642
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,V106_3,-0.500697,-0.026167
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,V106_Sin dato,-0.046255,-0.033373
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,HV270_2,0.052380,-0.029757
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,HV270_3,-0.267794,-0.029084
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,HV270_4,-0.430733,-0.029461
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,HV270_5,-0.427466,-0.020369
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,HV201_12,0.082465,-0.003591
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,HV201_13,0.047629,0.012714
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,HV201_21,0.040611,-0.038517
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,HV201_22,0.072932,0.010459
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,HV201_41,0.146569,-0.025007
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,HV201_43,0.157218,0.005044
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,HV201_51,0.058107,0.001187
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,HV201_61,-0.039736,-0.019888
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,HV201_71,-0.316605,-0.024633
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,HV201_96,0.103224,-0.021985
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,HV205_12,0.014059,-0.020617
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,HV205_21,0.103083,0.008085
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,HV205_22,0.167292,-0.000762
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,HV205_23,0.384247,0.011771
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,HV205_24,0.003085,-0.014824
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,HV205_31,0.022081,-0.002944
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,HV205_32,0.246222,-0.003679
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,HV205_96,0.017310,0.002283
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,HV206_1,-0.189167,0.029419
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,edad_faltante,0.000000,0.000000
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,HV040_faltante,0.000000,0.000000
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,HV009_faltante,0.000000,0.000000
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,V012_faltante,-0.046255,-0.033373
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,edad,0.053796,0.006927
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,HV040,0.598487,0.012931
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,HV009,-0.045086,-0.025242
+obesidad,2020,2025,0.050000,Gradient boosting,ATT,V012,-0.045315,0.023397
+obesidad,2025,2025,0.050000,Logística,ATE,departamento_Apurímac,0.077023,-0.011712
+obesidad,2025,2025,0.050000,Logística,ATE,departamento_Arequipa,-0.080876,-0.009346
+obesidad,2025,2025,0.050000,Logística,ATE,departamento_Ayacucho,0.098390,-0.002989
+obesidad,2025,2025,0.050000,Logística,ATE,departamento_Cajamarca,0.249216,-0.010842
+obesidad,2025,2025,0.050000,Logística,ATE,departamento_Callao,-0.136515,-0.013419
+obesidad,2025,2025,0.050000,Logística,ATE,departamento_Cusco,0.077257,-0.012268
+obesidad,2025,2025,0.050000,Logística,ATE,departamento_Huancavelica,0.164678,-0.005430
+obesidad,2025,2025,0.050000,Logística,ATE,departamento_Huánuco,0.165121,-0.017944
+obesidad,2025,2025,0.050000,Logística,ATE,departamento_Ica,-0.126996,-0.000356
+obesidad,2025,2025,0.050000,Logística,ATE,departamento_Junín,0.015760,0.001015
+obesidad,2025,2025,0.050000,Logística,ATE,departamento_La Libertad,-0.005360,-0.013144
+obesidad,2025,2025,0.050000,Logística,ATE,departamento_Lambayeque,-0.032028,-0.003503
+obesidad,2025,2025,0.050000,Logística,ATE,departamento_Lima,-0.416309,0.054793
+obesidad,2025,2025,0.050000,Logística,ATE,departamento_Loreto,0.032303,-0.012813
+obesidad,2025,2025,0.050000,Logística,ATE,departamento_Madre de Dios,-0.072363,-0.012318
+obesidad,2025,2025,0.050000,Logística,ATE,departamento_Moquegua,-0.019544,0.007211
+obesidad,2025,2025,0.050000,Logística,ATE,departamento_Pasco,0.079669,-0.007237
+obesidad,2025,2025,0.050000,Logística,ATE,departamento_Piura,0.038931,0.003475
+obesidad,2025,2025,0.050000,Logística,ATE,departamento_Puno,0.174899,-0.010268
+obesidad,2025,2025,0.050000,Logística,ATE,departamento_San Martín,0.011456,-0.010127
+obesidad,2025,2025,0.050000,Logística,ATE,departamento_Tacna,-0.030087,-0.000760
+obesidad,2025,2025,0.050000,Logística,ATE,departamento_Tumbes,-0.082470,0.004126
+obesidad,2025,2025,0.050000,Logística,ATE,departamento_Ucayali,-0.116590,-0.002496
+obesidad,2025,2025,0.050000,Logística,ATE,departamento_Áncash,0.110704,-0.012849
+obesidad,2025,2025,0.050000,Logística,ATE,area_Urbana,-0.857536,0.014289
+obesidad,2025,2025,0.050000,Logística,ATE,HC27_2,0.012796,-0.006728
+obesidad,2025,2025,0.050000,Logística,ATE,V106_1,0.347391,-0.019089
+obesidad,2025,2025,0.050000,Logística,ATE,V106_2,0.158238,0.001672
+obesidad,2025,2025,0.050000,Logística,ATE,V106_3,-0.450045,0.015491
+obesidad,2025,2025,0.050000,Logística,ATE,V106_Sin dato,-0.068248,-0.004848
+obesidad,2025,2025,0.050000,Logística,ATE,HV270_2,0.046291,-0.001827
+obesidad,2025,2025,0.050000,Logística,ATE,HV270_3,-0.283236,-0.002505
+obesidad,2025,2025,0.050000,Logística,ATE,HV270_4,-0.381492,0.011335
+obesidad,2025,2025,0.050000,Logística,ATE,HV270_5,-0.428851,0.015187
+obesidad,2025,2025,0.050000,Logística,ATE,HV201_12,0.071810,-0.001225
+obesidad,2025,2025,0.050000,Logística,ATE,HV201_13,0.032262,-0.009911
+obesidad,2025,2025,0.050000,Logística,ATE,HV201_21,0.049322,-0.013669
+obesidad,2025,2025,0.050000,Logística,ATE,HV201_22,0.107762,0.003690
+obesidad,2025,2025,0.050000,Logística,ATE,HV201_41,0.110911,-0.014848
+obesidad,2025,2025,0.050000,Logística,ATE,HV201_43,0.094430,-0.000146
+obesidad,2025,2025,0.050000,Logística,ATE,HV201_51,0.079084,-0.006989
+obesidad,2025,2025,0.050000,Logística,ATE,HV201_61,-0.049335,0.021980
+obesidad,2025,2025,0.050000,Logística,ATE,HV201_71,-0.368004,-0.009885
+obesidad,2025,2025,0.050000,Logística,ATE,HV201_96,0.072593,0.002333
+obesidad,2025,2025,0.050000,Logística,ATE,HV205_12,-0.031349,0.000617
+obesidad,2025,2025,0.050000,Logística,ATE,HV205_21,0.087114,0.000956
+obesidad,2025,2025,0.050000,Logística,ATE,HV205_22,0.141173,-0.000915
+obesidad,2025,2025,0.050000,Logística,ATE,HV205_23,0.373065,-0.009558
+obesidad,2025,2025,0.050000,Logística,ATE,HV205_24,-0.004007,-0.001647
+obesidad,2025,2025,0.050000,Logística,ATE,HV205_31,0.015197,-0.014476
+obesidad,2025,2025,0.050000,Logística,ATE,HV205_32,0.236763,0.002970
+obesidad,2025,2025,0.050000,Logística,ATE,HV205_96,0.038134,0.017841
+obesidad,2025,2025,0.050000,Logística,ATE,HV206_1,-0.121577,-0.004324
+obesidad,2025,2025,0.050000,Logística,ATE,edad_faltante,0.000000,0.000000
+obesidad,2025,2025,0.050000,Logística,ATE,HV040_faltante,0.000000,0.000000
+obesidad,2025,2025,0.050000,Logística,ATE,HV009_faltante,0.000000,0.000000
+obesidad,2025,2025,0.050000,Logística,ATE,V012_faltante,-0.068248,-0.004848
+obesidad,2025,2025,0.050000,Logística,ATE,edad,0.069536,0.003512
+obesidad,2025,2025,0.050000,Logística,ATE,HV040,0.565609,-0.033254
+obesidad,2025,2025,0.050000,Logística,ATE,HV009,-0.028466,0.035511
+obesidad,2025,2025,0.050000,Logística,ATE,V012,-0.048284,-0.007704
+obesidad,2025,2025,0.050000,Logística,ATT,departamento_Apurímac,0.077023,0.015381
+obesidad,2025,2025,0.050000,Logística,ATT,departamento_Arequipa,-0.080876,-0.000985
+obesidad,2025,2025,0.050000,Logística,ATT,departamento_Ayacucho,0.098390,0.013162
+obesidad,2025,2025,0.050000,Logística,ATT,departamento_Cajamarca,0.249216,0.010718
+obesidad,2025,2025,0.050000,Logística,ATT,departamento_Callao,-0.136515,-0.002773
+obesidad,2025,2025,0.050000,Logística,ATT,departamento_Cusco,0.077257,-0.001087
+obesidad,2025,2025,0.050000,Logística,ATT,departamento_Huancavelica,0.164678,-0.004000
+obesidad,2025,2025,0.050000,Logística,ATT,departamento_Huánuco,0.165121,-0.001079
+obesidad,2025,2025,0.050000,Logística,ATT,departamento_Ica,-0.126996,-0.001360
+obesidad,2025,2025,0.050000,Logística,ATT,departamento_Junín,0.015760,-0.029033
+obesidad,2025,2025,0.050000,Logística,ATT,departamento_La Libertad,-0.005360,-0.017901
+obesidad,2025,2025,0.050000,Logística,ATT,departamento_Lambayeque,-0.032028,-0.008668
+obesidad,2025,2025,0.050000,Logística,ATT,departamento_Lima,-0.416309,-0.033453
+obesidad,2025,2025,0.050000,Logística,ATT,departamento_Loreto,0.032303,-0.017216
+obesidad,2025,2025,0.050000,Logística,ATT,departamento_Madre de Dios,-0.072363,-0.003462
+obesidad,2025,2025,0.050000,Logística,ATT,departamento_Moquegua,-0.019544,-0.002941
+obesidad,2025,2025,0.050000,Logística,ATT,departamento_Pasco,0.079669,-0.013573
+obesidad,2025,2025,0.050000,Logística,ATT,departamento_Piura,0.038931,0.036500
+obesidad,2025,2025,0.050000,Logística,ATT,departamento_Puno,0.174899,-0.000172
+obesidad,2025,2025,0.050000,Logística,ATT,departamento_San Martín,0.011456,-0.011167
+obesidad,2025,2025,0.050000,Logística,ATT,departamento_Tacna,-0.030087,-0.009482
+obesidad,2025,2025,0.050000,Logística,ATT,departamento_Tumbes,-0.082470,-0.003421
+obesidad,2025,2025,0.050000,Logística,ATT,departamento_Ucayali,-0.116590,-0.012442
+obesidad,2025,2025,0.050000,Logística,ATT,departamento_Áncash,0.110704,0.048843
+obesidad,2025,2025,0.050000,Logística,ATT,area_Urbana,-0.857536,-0.007912
+obesidad,2025,2025,0.050000,Logística,ATT,HC27_2,0.012796,0.014691
+obesidad,2025,2025,0.050000,Logística,ATT,V106_1,0.347391,-0.003383
+obesidad,2025,2025,0.050000,Logística,ATT,V106_2,0.158238,0.024596
+obesidad,2025,2025,0.050000,Logística,ATT,V106_3,-0.450045,-0.026280
+obesidad,2025,2025,0.050000,Logística,ATT,V106_Sin dato,-0.068248,-0.004446
+obesidad,2025,2025,0.050000,Logística,ATT,HV270_2,0.046291,-0.006685
+obesidad,2025,2025,0.050000,Logística,ATT,HV270_3,-0.283236,-0.008817
+obesidad,2025,2025,0.050000,Logística,ATT,HV270_4,-0.381492,-0.009985
+obesidad,2025,2025,0.050000,Logística,ATT,HV270_5,-0.428851,0.005116
+obesidad,2025,2025,0.050000,Logística,ATT,HV201_12,0.071810,0.005454
+obesidad,2025,2025,0.050000,Logística,ATT,HV201_13,0.032262,-0.008301
+obesidad,2025,2025,0.050000,Logística,ATT,HV201_21,0.049322,-0.044679
+obesidad,2025,2025,0.050000,Logística,ATT,HV201_22,0.107762,0.009188
+obesidad,2025,2025,0.050000,Logística,ATT,HV201_41,0.110911,-0.010254
+obesidad,2025,2025,0.050000,Logística,ATT,HV201_43,0.094430,-0.010748
+obesidad,2025,2025,0.050000,Logística,ATT,HV201_51,0.079084,-0.009993
+obesidad,2025,2025,0.050000,Logística,ATT,HV201_61,-0.049335,-0.010527
+obesidad,2025,2025,0.050000,Logística,ATT,HV201_71,-0.368004,0.009971
+obesidad,2025,2025,0.050000,Logística,ATT,HV201_96,0.072593,0.012407
+obesidad,2025,2025,0.050000,Logística,ATT,HV205_12,-0.031349,0.006610
+obesidad,2025,2025,0.050000,Logística,ATT,HV205_21,0.087114,-0.006002
+obesidad,2025,2025,0.050000,Logística,ATT,HV205_22,0.141173,-0.027424
+obesidad,2025,2025,0.050000,Logística,ATT,HV205_23,0.373065,-0.013807
+obesidad,2025,2025,0.050000,Logística,ATT,HV205_24,-0.004007,-0.007663
+obesidad,2025,2025,0.050000,Logística,ATT,HV205_31,0.015197,-0.042580
+obesidad,2025,2025,0.050000,Logística,ATT,HV205_32,0.236763,0.030255
+obesidad,2025,2025,0.050000,Logística,ATT,HV205_96,0.038134,0.035106
+obesidad,2025,2025,0.050000,Logística,ATT,HV206_1,-0.121577,0.015744
+obesidad,2025,2025,0.050000,Logística,ATT,edad_faltante,0.000000,0.000000
+obesidad,2025,2025,0.050000,Logística,ATT,HV040_faltante,0.000000,0.000000
+obesidad,2025,2025,0.050000,Logística,ATT,HV009_faltante,0.000000,0.000000
+obesidad,2025,2025,0.050000,Logística,ATT,V012_faltante,-0.068248,-0.004446
+obesidad,2025,2025,0.050000,Logística,ATT,edad,0.069536,-0.020306
+obesidad,2025,2025,0.050000,Logística,ATT,HV040,0.565609,0.015790
+obesidad,2025,2025,0.050000,Logística,ATT,HV009,-0.028466,-0.040990
+obesidad,2025,2025,0.050000,Logística,ATT,V012,-0.048284,0.011569
+obesidad,2025,2025,0.050000,Gradient boosting,ATE,departamento_Apurímac,0.078010,-0.029543
+obesidad,2025,2025,0.050000,Gradient boosting,ATE,departamento_Arequipa,-0.078419,-0.026430
+obesidad,2025,2025,0.050000,Gradient boosting,ATE,departamento_Ayacucho,0.100244,0.006634
+obesidad,2025,2025,0.050000,Gradient boosting,ATE,departamento_Cajamarca,0.251438,0.022292
+obesidad,2025,2025,0.050000,Gradient boosting,ATE,departamento_Callao,-0.136640,-0.022889
+obesidad,2025,2025,0.050000,Gradient boosting,ATE,departamento_Cusco,0.080767,-0.037189
+obesidad,2025,2025,0.050000,Gradient boosting,ATE,departamento_Huancavelica,0.165267,0.030100
+obesidad,2025,2025,0.050000,Gradient boosting,ATE,departamento_Huánuco,0.167404,0.013389
+obesidad,2025,2025,0.050000,Gradient boosting,ATE,departamento_Ica,-0.131206,-0.019852
+obesidad,2025,2025,0.050000,Gradient boosting,ATE,departamento_Junín,0.017154,-0.020583
+obesidad,2025,2025,0.050000,Gradient boosting,ATE,departamento_La Libertad,-0.006480,-0.044111
+obesidad,2025,2025,0.050000,Gradient boosting,ATE,departamento_Lambayeque,-0.030154,0.002896
+obesidad,2025,2025,0.050000,Gradient boosting,ATE,departamento_Lima,-0.428628,0.000296
+obesidad,2025,2025,0.050000,Gradient boosting,ATE,departamento_Loreto,0.035516,0.021422
+obesidad,2025,2025,0.050000,Gradient boosting,ATE,departamento_Madre de Dios,-0.082499,-0.046435
+obesidad,2025,2025,0.050000,Gradient boosting,ATE,departamento_Moquegua,-0.015219,0.022160
+obesidad,2025,2025,0.050000,Gradient boosting,ATE,departamento_Pasco,0.080641,0.032613
+obesidad,2025,2025,0.050000,Gradient boosting,ATE,departamento_Piura,0.046066,0.035609
+obesidad,2025,2025,0.050000,Gradient boosting,ATE,departamento_Puno,0.176175,0.017302
+obesidad,2025,2025,0.050000,Gradient boosting,ATE,departamento_San Martín,0.017200,-0.007566
+obesidad,2025,2025,0.050000,Gradient boosting,ATE,departamento_Tacna,-0.026805,0.007504
+obesidad,2025,2025,0.050000,Gradient boosting,ATE,departamento_Tumbes,-0.081698,-0.009995
+obesidad,2025,2025,0.050000,Gradient boosting,ATE,departamento_Ucayali,-0.121926,-0.038265
+obesidad,2025,2025,0.050000,Gradient boosting,ATE,departamento_Áncash,0.117147,0.001715
+obesidad,2025,2025,0.050000,Gradient boosting,ATE,area_Urbana,-0.862176,-0.022493
+obesidad,2025,2025,0.050000,Gradient boosting,ATE,HC27_2,0.012205,-0.011097
+obesidad,2025,2025,0.050000,Gradient boosting,ATE,V106_1,0.350759,0.016684
+obesidad,2025,2025,0.050000,Gradient boosting,ATE,V106_2,0.164245,0.039535
+obesidad,2025,2025,0.050000,Gradient boosting,ATE,V106_3,-0.451931,-0.034170
+obesidad,2025,2025,0.050000,Gradient boosting,ATE,V106_Sin dato,-0.084675,-0.037454
+obesidad,2025,2025,0.050000,Gradient boosting,ATE,HV270_2,0.051254,0.008893
+obesidad,2025,2025,0.050000,Gradient boosting,ATE,HV270_3,-0.280486,-0.025328
+obesidad,2025,2025,0.050000,Gradient boosting,ATE,HV270_4,-0.382654,-0.037845
+obesidad,2025,2025,0.050000,Gradient boosting,ATE,HV270_5,-0.441410,-0.040136
+obesidad,2025,2025,0.050000,Gradient boosting,ATE,HV201_12,0.073672,0.002075
+obesidad,2025,2025,0.050000,Gradient boosting,ATE,HV201_13,0.033354,0.022806
+obesidad,2025,2025,0.050000,Gradient boosting,ATE,HV201_21,0.048154,-0.032745
+obesidad,2025,2025,0.050000,Gradient boosting,ATE,HV201_22,0.108383,0.030763
+obesidad,2025,2025,0.050000,Gradient boosting,ATE,HV201_41,0.111746,-0.046548
+obesidad,2025,2025,0.050000,Gradient boosting,ATE,HV201_43,0.095541,-0.010820
+obesidad,2025,2025,0.050000,Gradient boosting,ATE,HV201_51,0.079481,0.024188
+obesidad,2025,2025,0.050000,Gradient boosting,ATE,HV201_61,-0.049122,-0.009918
+obesidad,2025,2025,0.050000,Gradient boosting,ATE,HV201_71,-0.381514,-0.053817
+obesidad,2025,2025,0.050000,Gradient boosting,ATE,HV201_96,0.073874,-0.021537
+obesidad,2025,2025,0.050000,Gradient boosting,ATE,HV205_12,-0.029723,-0.029944
+obesidad,2025,2025,0.050000,Gradient boosting,ATE,HV205_21,0.087763,0.026521
+obesidad,2025,2025,0.050000,Gradient boosting,ATE,HV205_22,0.139979,-0.023897
+obesidad,2025,2025,0.050000,Gradient boosting,ATE,HV205_23,0.375563,0.026324
+obesidad,2025,2025,0.050000,Gradient boosting,ATE,HV205_24,-0.003906,-0.000696
+obesidad,2025,2025,0.050000,Gradient boosting,ATE,HV205_31,0.015506,-0.011670
+obesidad,2025,2025,0.050000,Gradient boosting,ATE,HV205_32,0.238648,0.015332
+obesidad,2025,2025,0.050000,Gradient boosting,ATE,HV205_96,0.038212,0.022159
+obesidad,2025,2025,0.050000,Gradient boosting,ATE,HV206_1,-0.122088,0.030196
+obesidad,2025,2025,0.050000,Gradient boosting,ATE,edad_faltante,0.000000,0.000000
+obesidad,2025,2025,0.050000,Gradient boosting,ATE,HV040_faltante,0.000000,0.000000
+obesidad,2025,2025,0.050000,Gradient boosting,ATE,HV009_faltante,0.000000,0.000000
+obesidad,2025,2025,0.050000,Gradient boosting,ATE,V012_faltante,-0.084675,-0.037454
+obesidad,2025,2025,0.050000,Gradient boosting,ATE,edad,0.069565,0.009170
+obesidad,2025,2025,0.050000,Gradient boosting,ATE,HV040,0.573681,0.003345
+obesidad,2025,2025,0.050000,Gradient boosting,ATE,HV009,-0.034613,-0.004506
+obesidad,2025,2025,0.050000,Gradient boosting,ATE,V012,-0.043411,-0.000153
+obesidad,2025,2025,0.050000,Gradient boosting,ATT,departamento_Apurímac,0.078010,-0.020164
+obesidad,2025,2025,0.050000,Gradient boosting,ATT,departamento_Arequipa,-0.078419,-0.031786
+obesidad,2025,2025,0.050000,Gradient boosting,ATT,departamento_Ayacucho,0.100244,0.014204
+obesidad,2025,2025,0.050000,Gradient boosting,ATT,departamento_Cajamarca,0.251438,0.035201
+obesidad,2025,2025,0.050000,Gradient boosting,ATT,departamento_Callao,-0.136640,-0.013763
+obesidad,2025,2025,0.050000,Gradient boosting,ATT,departamento_Cusco,0.080767,-0.034037
+obesidad,2025,2025,0.050000,Gradient boosting,ATT,departamento_Huancavelica,0.165267,0.037856
+obesidad,2025,2025,0.050000,Gradient boosting,ATT,departamento_Huánuco,0.167404,0.027557
+obesidad,2025,2025,0.050000,Gradient boosting,ATT,departamento_Ica,-0.131206,-0.015156
+obesidad,2025,2025,0.050000,Gradient boosting,ATT,departamento_Junín,0.017154,-0.051915
+obesidad,2025,2025,0.050000,Gradient boosting,ATT,departamento_La Libertad,-0.006480,-0.056124
+obesidad,2025,2025,0.050000,Gradient boosting,ATT,departamento_Lambayeque,-0.030154,-0.001090
+obesidad,2025,2025,0.050000,Gradient boosting,ATT,departamento_Lima,-0.428628,-0.047466
+obesidad,2025,2025,0.050000,Gradient boosting,ATT,departamento_Loreto,0.035516,0.007191
+obesidad,2025,2025,0.050000,Gradient boosting,ATT,departamento_Madre de Dios,-0.082499,-0.032031
+obesidad,2025,2025,0.050000,Gradient boosting,ATT,departamento_Moquegua,-0.015219,0.006124
+obesidad,2025,2025,0.050000,Gradient boosting,ATT,departamento_Pasco,0.080641,0.019354
+obesidad,2025,2025,0.050000,Gradient boosting,ATT,departamento_Piura,0.046066,0.053754
+obesidad,2025,2025,0.050000,Gradient boosting,ATT,departamento_Puno,0.176175,0.013856
+obesidad,2025,2025,0.050000,Gradient boosting,ATT,departamento_San Martín,0.017200,-0.020817
+obesidad,2025,2025,0.050000,Gradient boosting,ATT,departamento_Tacna,-0.026805,-0.004529
+obesidad,2025,2025,0.050000,Gradient boosting,ATT,departamento_Tumbes,-0.081698,-0.009549
+obesidad,2025,2025,0.050000,Gradient boosting,ATT,departamento_Ucayali,-0.121926,-0.043152
+obesidad,2025,2025,0.050000,Gradient boosting,ATT,departamento_Áncash,0.117147,0.041586
+obesidad,2025,2025,0.050000,Gradient boosting,ATT,area_Urbana,-0.862176,-0.015159
+obesidad,2025,2025,0.050000,Gradient boosting,ATT,HC27_2,0.012205,0.008559
+obesidad,2025,2025,0.050000,Gradient boosting,ATT,V106_1,0.350759,0.022128
+obesidad,2025,2025,0.050000,Gradient boosting,ATT,V106_2,0.164245,0.026856
+obesidad,2025,2025,0.050000,Gradient boosting,ATT,V106_3,-0.451931,-0.026539
+obesidad,2025,2025,0.050000,Gradient boosting,ATT,V106_Sin dato,-0.084675,-0.040915
+obesidad,2025,2025,0.050000,Gradient boosting,ATT,HV270_2,0.051254,-0.027765
+obesidad,2025,2025,0.050000,Gradient boosting,ATT,HV270_3,-0.280486,-0.038817
+obesidad,2025,2025,0.050000,Gradient boosting,ATT,HV270_4,-0.382654,-0.038200
+obesidad,2025,2025,0.050000,Gradient boosting,ATT,HV270_5,-0.441410,-0.029584
+obesidad,2025,2025,0.050000,Gradient boosting,ATT,HV201_12,0.073672,0.005127
+obesidad,2025,2025,0.050000,Gradient boosting,ATT,HV201_13,0.033354,0.010440
+obesidad,2025,2025,0.050000,Gradient boosting,ATT,HV201_21,0.048154,-0.056737
+obesidad,2025,2025,0.050000,Gradient boosting,ATT,HV201_22,0.108383,0.047393
+obesidad,2025,2025,0.050000,Gradient boosting,ATT,HV201_41,0.111746,-0.069444
+obesidad,2025,2025,0.050000,Gradient boosting,ATT,HV201_43,0.095541,-0.019839
+obesidad,2025,2025,0.050000,Gradient boosting,ATT,HV201_51,0.079481,0.026364
+obesidad,2025,2025,0.050000,Gradient boosting,ATT,HV201_61,-0.049122,-0.020260
+obesidad,2025,2025,0.050000,Gradient boosting,ATT,HV201_71,-0.381514,-0.027818
+obesidad,2025,2025,0.050000,Gradient boosting,ATT,HV201_96,0.073874,-0.039246
+obesidad,2025,2025,0.050000,Gradient boosting,ATT,HV205_12,-0.029723,-0.026578
+obesidad,2025,2025,0.050000,Gradient boosting,ATT,HV205_21,0.087763,0.012409
+obesidad,2025,2025,0.050000,Gradient boosting,ATT,HV205_22,0.139979,-0.046825
+obesidad,2025,2025,0.050000,Gradient boosting,ATT,HV205_23,0.375563,0.004195
+obesidad,2025,2025,0.050000,Gradient boosting,ATT,HV205_24,-0.003906,0.002749
+obesidad,2025,2025,0.050000,Gradient boosting,ATT,HV205_31,0.015506,-0.011498
+obesidad,2025,2025,0.050000,Gradient boosting,ATT,HV205_32,0.238648,0.018752
+obesidad,2025,2025,0.050000,Gradient boosting,ATT,HV205_96,0.038212,0.040866
+obesidad,2025,2025,0.050000,Gradient boosting,ATT,HV206_1,-0.122088,0.066569
+obesidad,2025,2025,0.050000,Gradient boosting,ATT,edad_faltante,0.000000,0.000000
+obesidad,2025,2025,0.050000,Gradient boosting,ATT,HV040_faltante,0.000000,0.000000
+obesidad,2025,2025,0.050000,Gradient boosting,ATT,HV009_faltante,0.000000,0.000000
+obesidad,2025,2025,0.050000,Gradient boosting,ATT,V012_faltante,-0.084675,-0.040915
+obesidad,2025,2025,0.050000,Gradient boosting,ATT,edad,0.069565,0.003918
+obesidad,2025,2025,0.050000,Gradient boosting,ATT,HV040,0.573681,0.014197
+obesidad,2025,2025,0.050000,Gradient boosting,ATT,HV009,-0.034613,-0.067236
+obesidad,2025,2025,0.050000,Gradient boosting,ATT,V012,-0.043411,0.023409
+anemia_previa,2022,2025,0.050000,Logística,ATE,anio_2023,-0.028891,0.020225
+anemia_previa,2022,2025,0.050000,Logística,ATE,anio_2024,0.030787,-0.014129
+anemia_previa,2022,2025,0.050000,Logística,ATE,anio_2025,0.045522,0.008401
+anemia_previa,2022,2025,0.050000,Logística,ATE,departamento_Apurímac,0.105263,-0.006849
+anemia_previa,2022,2025,0.050000,Logística,ATE,departamento_Arequipa,-0.063666,-0.007012
+anemia_previa,2022,2025,0.050000,Logística,ATE,departamento_Ayacucho,0.119400,-0.005300
+anemia_previa,2022,2025,0.050000,Logística,ATE,departamento_Cajamarca,0.273850,-0.006100
+anemia_previa,2022,2025,0.050000,Logística,ATE,departamento_Callao,-0.113032,0.005080
+anemia_previa,2022,2025,0.050000,Logística,ATE,departamento_Cusco,0.048840,-0.018237
+anemia_previa,2022,2025,0.050000,Logística,ATE,departamento_Huancavelica,0.166753,-0.005508
+anemia_previa,2022,2025,0.050000,Logística,ATE,departamento_Huánuco,0.148817,-0.007814
+anemia_previa,2022,2025,0.050000,Logística,ATE,departamento_Ica,-0.117043,0.014142
+anemia_previa,2022,2025,0.050000,Logística,ATE,departamento_Junín,0.017888,-0.002846
+anemia_previa,2022,2025,0.050000,Logística,ATE,departamento_La Libertad,-0.011347,-0.003744
+anemia_previa,2022,2025,0.050000,Logística,ATE,departamento_Lambayeque,-0.077435,0.011943
+anemia_previa,2022,2025,0.050000,Logística,ATE,departamento_Lima,-0.399240,0.039567
+anemia_previa,2022,2025,0.050000,Logística,ATE,departamento_Loreto,0.051814,-0.012425
+anemia_previa,2022,2025,0.050000,Logística,ATE,departamento_Madre de Dios,-0.062932,-0.004640
+anemia_previa,2022,2025,0.050000,Logística,ATE,departamento_Moquegua,-0.021951,0.002712
+anemia_previa,2022,2025,0.050000,Logística,ATE,departamento_Pasco,0.075012,-0.004771
+anemia_previa,2022,2025,0.050000,Logística,ATE,departamento_Piura,0.024063,-0.009055
+anemia_previa,2022,2025,0.050000,Logística,ATE,departamento_Puno,0.173115,-0.006979
+anemia_previa,2022,2025,0.050000,Logística,ATE,departamento_San Martín,0.007719,-0.008290
+anemia_previa,2022,2025,0.050000,Logística,ATE,departamento_Tacna,-0.044992,-0.002401
+anemia_previa,2022,2025,0.050000,Logística,ATE,departamento_Tumbes,-0.084232,0.004292
+anemia_previa,2022,2025,0.050000,Logística,ATE,departamento_Ucayali,-0.103428,-0.004899
+anemia_previa,2022,2025,0.050000,Logística,ATE,departamento_Áncash,0.074661,-0.015240
+anemia_previa,2022,2025,0.050000,Logística,ATE,area_Urbana,-0.871168,0.006648
+anemia_previa,2022,2025,0.050000,Logística,ATE,HC27_2,0.011590,-0.008585
+anemia_previa,2022,2025,0.050000,Logística,ATE,V106_1,0.358202,-0.000429
+anemia_previa,2022,2025,0.050000,Logística,ATE,V106_2,0.157350,0.002002
+anemia_previa,2022,2025,0.050000,Logística,ATE,V106_3,-0.488037,-0.004087
+anemia_previa,2022,2025,0.050000,Logística,ATE,V106_Sin dato,-0.040010,0.005485
+anemia_previa,2022,2025,0.050000,Logística,ATE,HV270_2,0.034188,-0.002594
+anemia_previa,2022,2025,0.050000,Logística,ATE,HV270_3,-0.266194,-0.002543
+anemia_previa,2022,2025,0.050000,Logística,ATE,HV270_4,-0.423785,-0.004309
+anemia_previa,2022,2025,0.050000,Logística,ATE,HV270_5,-0.422715,0.018092
+anemia_previa,2022,2025,0.050000,Logística,ATE,HV201_12,0.084230,-0.003054
+anemia_previa,2022,2025,0.050000,Logística,ATE,HV201_13,0.044237,0.001048
+anemia_previa,2022,2025,0.050000,Logística,ATE,HV201_21,0.052586,-0.007010
+anemia_previa,2022,2025,0.050000,Logística,ATE,HV201_22,0.062635,0.001610
+anemia_previa,2022,2025,0.050000,Logística,ATE,HV201_41,0.139156,-0.000973
+anemia_previa,2022,2025,0.050000,Logística,ATE,HV201_43,0.156338,-0.002792
+anemia_previa,2022,2025,0.050000,Logística,ATE,HV201_51,0.061583,0.001835
+anemia_previa,2022,2025,0.050000,Logística,ATE,HV201_61,-0.038279,0.004804
+anemia_previa,2022,2025,0.050000,Logística,ATE,HV201_71,-0.324649,-0.011495
+anemia_previa,2022,2025,0.050000,Logística,ATE,HV201_96,0.107883,0.002842
+anemia_previa,2022,2025,0.050000,Logística,ATE,HV205_12,0.012160,-0.001828
+anemia_previa,2022,2025,0.050000,Logística,ATE,HV205_21,0.091686,0.001314
+anemia_previa,2022,2025,0.050000,Logística,ATE,HV205_22,0.151938,-0.001662
+anemia_previa,2022,2025,0.050000,Logística,ATE,HV205_23,0.372459,-0.001810
+anemia_previa,2022,2025,0.050000,Logística,ATE,HV205_24,0.013701,0.000341
+anemia_previa,2022,2025,0.050000,Logística,ATE,HV205_31,0.017062,0.006036
+anemia_previa,2022,2025,0.050000,Logística,ATE,HV205_32,0.246977,0.001427
+anemia_previa,2022,2025,0.050000,Logística,ATE,HV205_96,0.011668,-0.001680
+anemia_previa,2022,2025,0.050000,Logística,ATE,HV206_1,-0.175185,-0.004036
+anemia_previa,2022,2025,0.050000,Logística,ATE,edad_faltante,0.000000,0.000000
+anemia_previa,2022,2025,0.050000,Logística,ATE,HV040_faltante,0.000000,0.000000
+anemia_previa,2022,2025,0.050000,Logística,ATE,HV009_faltante,0.000000,0.000000
+anemia_previa,2022,2025,0.050000,Logística,ATE,V012_faltante,-0.040010,0.005485
+anemia_previa,2022,2025,0.050000,Logística,ATE,edad,0.039851,0.003552
+anemia_previa,2022,2025,0.050000,Logística,ATE,HV040,0.579927,-0.026932
+anemia_previa,2022,2025,0.050000,Logística,ATE,HV009,-0.028572,0.045697
+anemia_previa,2022,2025,0.050000,Logística,ATE,V012,-0.046130,-0.017331
+anemia_previa,2022,2025,0.050000,Logística,ATT,anio_2023,-0.028891,-0.002727
+anemia_previa,2022,2025,0.050000,Logística,ATT,anio_2024,0.030787,0.007150
+anemia_previa,2022,2025,0.050000,Logística,ATT,anio_2025,0.045522,0.001624
+anemia_previa,2022,2025,0.050000,Logística,ATT,departamento_Apurímac,0.105263,0.010830
+anemia_previa,2022,2025,0.050000,Logística,ATT,departamento_Arequipa,-0.063666,-0.006292
+anemia_previa,2022,2025,0.050000,Logística,ATT,departamento_Ayacucho,0.119400,0.004386
+anemia_previa,2022,2025,0.050000,Logística,ATT,departamento_Cajamarca,0.273850,0.019244
+anemia_previa,2022,2025,0.050000,Logística,ATT,departamento_Callao,-0.113032,-0.003853
+anemia_previa,2022,2025,0.050000,Logística,ATT,departamento_Cusco,0.048840,0.006181
+anemia_previa,2022,2025,0.050000,Logística,ATT,departamento_Huancavelica,0.166753,-0.005382
+anemia_previa,2022,2025,0.050000,Logística,ATT,departamento_Huánuco,0.148817,0.004895
+anemia_previa,2022,2025,0.050000,Logística,ATT,departamento_Ica,-0.117043,-0.005881
+anemia_previa,2022,2025,0.050000,Logística,ATT,departamento_Junín,0.017888,-0.019743
+anemia_previa,2022,2025,0.050000,Logística,ATT,departamento_La Libertad,-0.011347,0.000232
+anemia_previa,2022,2025,0.050000,Logística,ATT,departamento_Lambayeque,-0.077435,-0.018257
+anemia_previa,2022,2025,0.050000,Logística,ATT,departamento_Lima,-0.399240,-0.020399
+anemia_previa,2022,2025,0.050000,Logística,ATT,departamento_Loreto,0.051814,0.004752
+anemia_previa,2022,2025,0.050000,Logística,ATT,departamento_Madre de Dios,-0.062932,-0.000959
+anemia_previa,2022,2025,0.050000,Logística,ATT,departamento_Moquegua,-0.021951,-0.001008
+anemia_previa,2022,2025,0.050000,Logística,ATT,departamento_Pasco,0.075012,-0.013583
+anemia_previa,2022,2025,0.050000,Logística,ATT,departamento_Piura,0.024063,0.010684
+anemia_previa,2022,2025,0.050000,Logística,ATT,departamento_Puno,0.173115,-0.002503
+anemia_previa,2022,2025,0.050000,Logística,ATT,departamento_San Martín,0.007719,-0.011331
+anemia_previa,2022,2025,0.050000,Logística,ATT,departamento_Tacna,-0.044992,-0.004982
+anemia_previa,2022,2025,0.050000,Logística,ATT,departamento_Tumbes,-0.084232,-0.002997
+anemia_previa,2022,2025,0.050000,Logística,ATT,departamento_Ucayali,-0.103428,0.003414
+anemia_previa,2022,2025,0.050000,Logística,ATT,departamento_Áncash,0.074661,0.040730
+anemia_previa,2022,2025,0.050000,Logística,ATT,area_Urbana,-0.871168,-0.011417
+anemia_previa,2022,2025,0.050000,Logística,ATT,HC27_2,0.011590,0.009391
+anemia_previa,2022,2025,0.050000,Logística,ATT,V106_1,0.358202,-0.006382
+anemia_previa,2022,2025,0.050000,Logística,ATT,V106_2,0.157350,0.014047
+anemia_previa,2022,2025,0.050000,Logística,ATT,V106_3,-0.488037,-0.004973
+anemia_previa,2022,2025,0.050000,Logística,ATT,V106_Sin dato,-0.040010,-0.011325
+anemia_previa,2022,2025,0.050000,Logística,ATT,HV270_2,0.034188,-0.004413
+anemia_previa,2022,2025,0.050000,Logística,ATT,HV270_3,-0.266194,-0.005849
+anemia_previa,2022,2025,0.050000,Logística,ATT,HV270_4,-0.423785,-0.002806
+anemia_previa,2022,2025,0.050000,Logística,ATT,HV270_5,-0.422715,0.004303
+anemia_previa,2022,2025,0.050000,Logística,ATT,HV201_12,0.084230,0.001529
+anemia_previa,2022,2025,0.050000,Logística,ATT,HV201_13,0.044237,-0.008563
+anemia_previa,2022,2025,0.050000,Logística,ATT,HV201_21,0.052586,-0.011185
+anemia_previa,2022,2025,0.050000,Logística,ATT,HV201_22,0.062635,-0.002583
+anemia_previa,2022,2025,0.050000,Logística,ATT,HV201_41,0.139156,0.007549
+anemia_previa,2022,2025,0.050000,Logística,ATT,HV201_43,0.156338,-0.010645
+anemia_previa,2022,2025,0.050000,Logística,ATT,HV201_51,0.061583,-0.001354
+anemia_previa,2022,2025,0.050000,Logística,ATT,HV201_61,-0.038279,-0.007892
+anemia_previa,2022,2025,0.050000,Logística,ATT,HV201_71,-0.324649,0.005897
+anemia_previa,2022,2025,0.050000,Logística,ATT,HV201_96,0.107883,-0.006585
+anemia_previa,2022,2025,0.050000,Logística,ATT,HV205_12,0.012160,0.005583
+anemia_previa,2022,2025,0.050000,Logística,ATT,HV205_21,0.091686,-0.003561
+anemia_previa,2022,2025,0.050000,Logística,ATT,HV205_22,0.151938,0.009220
+anemia_previa,2022,2025,0.050000,Logística,ATT,HV205_23,0.372459,-0.009752
+anemia_previa,2022,2025,0.050000,Logística,ATT,HV205_24,0.013701,-0.003690
+anemia_previa,2022,2025,0.050000,Logística,ATT,HV205_31,0.017062,-0.004896
+anemia_previa,2022,2025,0.050000,Logística,ATT,HV205_32,0.246977,-0.006126
+anemia_previa,2022,2025,0.050000,Logística,ATT,HV205_96,0.011668,-0.001490
+anemia_previa,2022,2025,0.050000,Logística,ATT,HV206_1,-0.175185,0.004483
+anemia_previa,2022,2025,0.050000,Logística,ATT,edad_faltante,0.000000,0.000000
+anemia_previa,2022,2025,0.050000,Logística,ATT,HV040_faltante,0.000000,0.000000
+anemia_previa,2022,2025,0.050000,Logística,ATT,HV009_faltante,0.000000,0.000000
+anemia_previa,2022,2025,0.050000,Logística,ATT,V012_faltante,-0.040010,-0.011325
+anemia_previa,2022,2025,0.050000,Logística,ATT,edad,0.039851,0.000670
+anemia_previa,2022,2025,0.050000,Logística,ATT,HV040,0.579927,0.019078
+anemia_previa,2022,2025,0.050000,Logística,ATT,HV009,-0.028572,-0.029628
+anemia_previa,2022,2025,0.050000,Logística,ATT,V012,-0.046130,0.014437
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,anio_2023,-0.033599,-0.006965
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,anio_2024,0.034905,0.017055
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,anio_2025,0.046081,0.031109
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,departamento_Apurímac,0.105778,-0.015190
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,departamento_Arequipa,-0.060762,0.001289
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,departamento_Ayacucho,0.120328,0.011154
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,departamento_Cajamarca,0.276114,0.028327
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,departamento_Callao,-0.103936,0.036344
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,departamento_Cusco,0.051317,-0.036085
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,departamento_Huancavelica,0.167057,0.023564
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,departamento_Huánuco,0.151261,0.027327
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,departamento_Ica,-0.116645,-0.005637
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,departamento_Junín,0.019512,-0.022634
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,departamento_La Libertad,-0.013404,-0.020779
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,departamento_Lambayeque,-0.087501,-0.030546
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,departamento_Lima,-0.400789,-0.003967
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,departamento_Loreto,0.053137,0.008026
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,departamento_Madre de Dios,-0.074077,-0.039046
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,departamento_Moquegua,-0.017170,0.017387
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,departamento_Pasco,0.075740,0.026493
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,departamento_Piura,0.030909,0.019279
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,departamento_Puno,0.174254,0.009078
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,departamento_San Martín,0.009230,-0.002756
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,departamento_Tacna,-0.045138,-0.021101
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,departamento_Tumbes,-0.087948,-0.021095
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,departamento_Ucayali,-0.119501,-0.035617
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,departamento_Áncash,0.079334,-0.009727
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,area_Urbana,-0.873288,-0.026207
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,HC27_2,0.010982,-0.012884
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,V106_1,0.359577,0.028883
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,V106_2,0.159657,0.027583
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,V106_3,-0.488018,-0.040586
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,V106_Sin dato,-0.048393,-0.025897
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,HV270_2,0.037172,-0.001774
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,HV270_3,-0.266290,-0.025167
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,HV270_4,-0.433413,-0.035387
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,HV270_5,-0.416533,-0.028334
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,HV201_12,0.085246,-0.002004
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,HV201_13,0.044932,0.021575
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,HV201_21,0.051900,-0.027816
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,HV201_22,0.063023,0.000119
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,HV201_41,0.139546,-0.017183
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,HV201_43,0.156853,0.022498
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,HV201_51,0.061848,0.008311
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,HV201_61,-0.037517,-0.011526
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,HV201_71,-0.341909,-0.040674
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,HV201_96,0.108715,0.004761
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,HV205_12,0.012763,-0.021769
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,HV205_21,0.091127,0.020583
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,HV205_22,0.148839,-0.016960
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,HV205_23,0.373699,0.022444
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,HV205_24,0.013793,0.002647
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,HV205_31,0.017273,0.005164
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,HV205_32,0.247961,0.025426
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,HV205_96,0.011841,-0.008579
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,HV206_1,-0.174597,0.012841
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,edad_faltante,0.000000,0.000000
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,HV040_faltante,0.000000,0.000000
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,HV009_faltante,0.000000,0.000000
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,V012_faltante,-0.048393,-0.025897
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,edad,0.043712,0.013305
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,HV040,0.585563,0.013264
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,HV009,-0.032222,0.017167
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATE,V012,-0.037883,0.007587
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,anio_2023,-0.033599,-0.022098
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,anio_2024,0.034905,0.035095
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,anio_2025,0.046081,0.026228
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,departamento_Apurímac,0.105778,-0.013704
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,departamento_Arequipa,-0.060762,-0.023116
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,departamento_Ayacucho,0.120328,0.011802
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,departamento_Cajamarca,0.276114,0.046704
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,departamento_Callao,-0.103936,0.015228
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,departamento_Cusco,0.051317,-0.030926
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,departamento_Huancavelica,0.167057,0.024518
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,departamento_Huánuco,0.151261,0.034037
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,departamento_Ica,-0.116645,-0.017710
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,departamento_Junín,0.019512,-0.043360
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,departamento_La Libertad,-0.013404,-0.030721
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,departamento_Lambayeque,-0.087501,-0.039818
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,departamento_Lima,-0.400789,-0.025200
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,departamento_Loreto,0.053137,0.024325
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,departamento_Madre de Dios,-0.074077,-0.025896
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,departamento_Moquegua,-0.017170,0.005910
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,departamento_Pasco,0.075740,0.013081
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,departamento_Piura,0.030909,0.022678
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,departamento_Puno,0.174254,0.002264
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,departamento_San Martín,0.009230,-0.002110
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,departamento_Tacna,-0.045138,-0.021004
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,departamento_Tumbes,-0.087948,-0.018124
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,departamento_Ucayali,-0.119501,-0.030359
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,departamento_Áncash,0.079334,0.025093
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,area_Urbana,-0.873288,-0.018196
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,HC27_2,0.010982,0.000454
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,V106_1,0.359577,0.017207
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,V106_2,0.159657,0.027648
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,V106_3,-0.488018,-0.032363
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,V106_Sin dato,-0.048393,-0.033782
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,HV270_2,0.037172,-0.030606
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,HV270_3,-0.266290,-0.034991
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,HV270_4,-0.433413,-0.031754
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,HV270_5,-0.416533,-0.019877
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,HV201_12,0.085246,-0.005632
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,HV201_13,0.044932,0.012757
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,HV201_21,0.051900,-0.042136
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,HV201_22,0.063023,-0.009509
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,HV201_41,0.139546,-0.027786
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,HV201_43,0.156853,0.023131
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,HV201_51,0.061848,0.008054
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,HV201_61,-0.037517,-0.019196
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,HV201_71,-0.341909,-0.027475
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,HV201_96,0.108715,-0.013290
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,HV205_12,0.012763,-0.020862
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,HV205_21,0.091127,0.011058
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,HV205_22,0.148839,-0.015641
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,HV205_23,0.373699,0.004407
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,HV205_24,0.013793,0.002413
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,HV205_31,0.017273,-0.004315
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,HV205_32,0.247961,0.009606
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,HV205_96,0.011841,-0.004866
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,HV206_1,-0.174597,0.028923
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,edad_faltante,0.000000,0.000000
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,HV040_faltante,0.000000,0.000000
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,HV009_faltante,0.000000,0.000000
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,V012_faltante,-0.048393,-0.033782
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,edad,0.043712,0.007513
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,HV040,0.585563,0.012845
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,HV009,-0.032222,-0.021419
+anemia_previa,2022,2025,0.050000,Gradient boosting,ATT,V012,-0.037883,0.026697

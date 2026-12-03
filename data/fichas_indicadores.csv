@@ -1,0 +1,8 @@
+﻿indicador,fuentes,variables,poblacion,ponderador,regla,salida
+anemia_oms,RECH6 + RECH0 + RECH1,"HC1, HC53, HC55, HV040, HV015, HV103",6–35 / 6–59 meses,"HV005A 2020, HV005 2021–2025","HC53/10 con ajuste a partir de 500 m; <10.5 para 6–23, <11 para 24–59",prevalencias.csv
+anemia_previa,RECH6 + RECH0 + RECH1,"HC1, HC53, HC55, HV040, HV015, HV103",6–35 / 6–59 meses,"HV005A 2020, HV005 2021–2025",Corte <11 g/dL y ajuste convencional a partir de 1000 m,prevalencias.csv
+obesidad y exceso de peso,RECH6 + RECH0 + RECH1,"HC1, HC13, HC72, HV015, HV103",6–59 meses,"HV005A 2020, HV005 2021–2025",Peso/talla z válido de −5 a +5; >3 obesidad y >2 exceso,prevalencias.csv
+talla baja,RECH6 + RECH0 + RECH1,"HC1, HC13, HC70, HV015, HV103",6–59 meses,"HV005A 2020, HV005 2021–2025",Talla/edad z válido de −6 a +6; <−2,prevalencias.csv
+cobertura,Programas Sociales x Hogar + RECH0,"QH101, QH103, HV015",Hogares completos con sí/no,HV005,Fracción de respuestas sí dentro de las clasificables,cobertura_hogar.csv
+grupos de programas,RECH6 + Programas Sociales x Hogar + PS_VL + PS_COMEDOR,"HC0, HVIDX, QH101, QH103",6–35 / 6–59 meses,Sin ponderar,Beneficiario individual por listado y confirmación del hogar,flujo_programas.csv
+AIPW y balance,RECH6 + RECH0 + RECH1 + RECH23 + REC0111 + Programas Sociales x Hogar + PS_VL,"Exposición individual, resultados y covariables",6–59 meses dentro de soporte,"HV005A 2020, HV005 2021–2025",Logística y gradient boosting. ATE y ATT según soporte,asociaciones_vl.csv; balance.csv
