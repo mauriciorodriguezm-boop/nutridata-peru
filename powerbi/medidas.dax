@@ -1,0 +1,12 @@
+-- Crear como medidas individuales. Formatear Tasa ENDES como porcentaje (2 decimales).
+Tasa ENDES =
+    IF(COUNTROWS(prevalencias) = 1, DIVIDE(SELECTEDVALUE(prevalencias[pct]), 100))
+
+n ENDES =
+    IF(COUNTROWS(prevalencias) = 1, SELECTEDVALUE(prevalencias[n]))
+
+Tasa hogares =
+    IF(COUNTROWS(cobertura_hogar) = 1, DIVIDE(SELECTEDVALUE(cobertura_hogar[pct]), 100))
+
+Diferencia ajustada pp =
+    IF(COUNTROWS(asociaciones_vl) = 1, SELECTEDVALUE(asociaciones_vl[ajustada_pp]))
